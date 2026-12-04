@@ -1,0 +1,26 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex">
+<title>応募さん 案2 締切カウントダウン主役型</title><link rel="icon" href="../assets/fav32.png"><link rel="apple-touch-icon" href="../assets/fav180.png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300..900&family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/base.css"><style>:root{--r:#C4021C;--gd:#D09B1F;--ink:#221916}
+
+:root{--bg:#fff}#nav{background:var(--ink);color:#fff}#nav button{opacity:.6}#nav [aria-current=page]{opacity:1;color:#fff;box-shadow:inset 0 -3px 0 var(--r)}
+.hd{display:flex;justify-content:space-between;align-items:center;padding:16px 0 12px}.hd small{font-size:12px;font-weight:700}
+.cd{background:var(--r);color:#fff;padding:20px 20px 18px;margin:0 -18px}.cd p{margin:0;font-size:13px;font-weight:700}
+.cd .big{font-size:96px;font-weight:900;line-height:.95;letter-spacing:-.04em}.cd .big small{font-size:28px;margin-left:6px;letter-spacing:0}
+.cd h2{font-size:20px;font-weight:900;margin:10px 0 2px}.cd .s{font-size:13px}.cd button{margin-top:14px;width:100%;border:0;background:#fff;color:var(--r);font-weight:900;font-size:15px;padding:13px}
+.dl{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #EEE7E1}.dl .d{width:60px;flex:none;text-align:center;border:2px solid var(--ink);font:900 18px/1.1 Archivo;padding:6px 0}
+.dl .d small{display:block;font:700 12px "Noto Sans JP"}.dl.hot .d{background:var(--ink);color:#fff}.dl .m{flex:1;min-width:0}.dl .m b{display:block}.dl .m small{font-size:12px;opacity:.75}
+.stat{display:flex;justify-content:space-between;font-size:13px;padding:12px 0;border-top:2px solid var(--ink);margin-top:26px}.stat b{font:900 20px Archivo}
+.bot{display:flex;gap:8px;align-items:center;font-size:13px;padding:10px 0}.dot{width:8px;height:8px;border-radius:50%;background:#2E8B57}</style></head><body><main id="main"></main>
+<script src="../shared/data.js"></script><script>
+const LOGO='<img class="logo" src="../assets/lockup.png" alt="応募さん">',ICON='<img class="icon" src="../assets/icon.png" alt="">';
+const S={ap:D.applied.length,wait:D.applied.filter(a=>a.st==='結果待ち').length,win:D.won.length,left:D.cap-D.applied.length,next:D.ok.slice().sort((a,b)=>a.dl-b.dl)[0]};
+const BOT=`<span class="dot"></span>${D.bot.on?'稼働中':'停止中'}・前回 ${D.bot.last}・次回 ${D.bot.next}`;
+const WAIT='<p class="empty">結果待ちはまだありません。応募すると、発表日が近い順にここへ並びます。</p>';
+function DASH(){const x=S.next,d=D.days(x.dl);
+return `<div class="hd">${LOGO}<small>${md(D.today)} 金</small></div>
+<section class="cd"><p>応募できる候補で いちばん近い締切</p><div class="big num">${d}<small>日</small></div><h2>${x.name}</h2><p class="s">${x.prize}・${x.how}・締切 ${md(x.dl)}</p><button>この候補に応募する</button></section>
+<section class="sec"><h3>締切が近い順（禁止は除く）</h3>${D.soon.slice(0,6).map(c=>`<div class="dl${D.days(c.dl)<=7?' hot':''}"><div class="d">D-${D.days(c.dl)}<small>${md(c.dl)}</small></div><div class="m"><b>${c.name}</b><small>${c.prize}・${c.how}</small></div>${chip(c)}</div>`).join('')}</section>
+<section class="sec"><h3>結果待ち（発表が近い順）</h3>${WAIT}</section>
+<div class="stat"><span>応募 <b>${S.ap}</b>/${D.cap}</span><span>結果待ち <b>${S.wait}</b></span><span>当選 <b>${S.win}</b></span></div><div class="bot">${BOT}</div>`}
+</script><script src="../shared/app.js"></script></body></html>

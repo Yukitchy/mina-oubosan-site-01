@@ -1,0 +1,27 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex">
+<title>応募さん 案4 台帳リスト型</title><link rel="icon" href="../assets/fav32.png"><link rel="apple-touch-icon" href="../assets/fav180.png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300..900&family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/base.css"><style>:root{--r:#C4021C;--gd:#D09B1F;--ink:#221916}
+
+:root{--bg:#fff}#nav{background:#fff;border-top:1px solid var(--ink)}#nav [aria-current=page]{color:#fff;background:var(--ink)}
+.hd{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:3px double var(--ink)}.hd time{font:600 13px Archivo}
+.led{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;border-bottom:1px solid var(--ink)}.led div{padding:10px 0 8px 10px;font-size:12px;font-weight:700}.led div:first-child{padding-left:0}.led div+div{border-left:1px solid #D8D0C9}
+.led .num{display:block;font-size:26px;font-weight:800;line-height:1.2}.led .num small{font-size:13px;opacity:.6}.led .rd .num{color:var(--r)}
+.bar{display:flex;height:12px;margin:12px 0 6px}.bar i{display:block}.leg{display:flex;gap:14px;font-size:12px;font-weight:700}.leg i{display:inline-block;width:10px;height:10px;margin-right:4px;vertical-align:-1px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;font-size:12px;font-weight:700;opacity:.65;border-bottom:1px solid var(--ink);padding:6px 4px}td{padding:9px 4px;border-bottom:1px solid #E7E0DA;vertical-align:top}
+td.n{font:700 14px Archivo;white-space:nowrap}td b{display:block;font-size:14px}td small{font-size:12px;opacity:.7}tr.r-ng td{opacity:.5}
+.bot{display:flex;gap:8px;align-items:center;font:500 13px Archivo,"Noto Sans JP";padding:10px 0;border-bottom:1px solid var(--ink)}.dot{width:8px;height:8px;background:#2E8B57;border-radius:50%}</style></head><body><main id="main"></main>
+<script src="../shared/data.js"></script><script>
+const LOGO='<img class="logo" src="../assets/lockup.png" alt="応募さん">',ICON='<img class="icon" src="../assets/icon.png" alt="">';
+const S={ap:D.applied.length,wait:D.applied.filter(a=>a.st==='結果待ち').length,win:D.won.length,left:D.cap-D.applied.length,next:D.ok.slice().sort((a,b)=>a.dl-b.dl)[0]};
+const BOT=`<span class="dot"></span>${D.bot.on?'稼働中':'停止中'}・前回 ${D.bot.last}・次回 ${D.bot.next}`;
+const WAIT='<p class="empty">結果待ちはまだありません。応募すると、発表日が近い順にここへ並びます。</p>';
+function DASH(){const T=D.C.length,bar=[['ok',D.ok.length,'var(--ink)'],['un',D.un.length,'#BDB3AA'],['ng',D.ng.length,'var(--r)']];
+return `<div class="hd">${LOGO}<time>${md(D.today)} 金</time></div>
+<div class="led"><div class="rd">応募済み<span class="num">${S.ap}<small>/${D.cap}</small></span></div><div>結果待ち<span class="num">${S.wait}</span></div><div>当選<span class="num">${S.win}</span></div><div>候補<span class="num">${T}</span></div></div>
+<div class="bot">${BOT}</div>
+<section class="sec"><h3>候補台帳の規約チェック</h3><div class="bar">${bar.map(([k,v,c])=>`<i style="flex:${v};background:${c}"></i>`).join('')}</div>
+<div class="leg">${bar.map(([k,v,c])=>`<span><i style="background:${c}"></i>${R[k]} ${v}</span>`).join('')}</div></section>
+<section class="sec"><h3>結果待ち（発表が近い順）</h3><table><tr><th>発表</th><th>懸賞</th><th>状態</th></tr><tr><td colspan="3"><small>まだ0件</small></td></tr></table></section>
+<section class="sec"><h3>締切が近い新規候補</h3><table><tr><th>締切</th><th>懸賞</th><th>規約</th></tr>${D.soon.slice(0,7).map(c=>`<tr class="r-${c.rule}"><td class="n">${md(c.dl)}</td><td><b>${c.name}</b><small>${c.prize}・${c.how}</small></td><td>${chip(c)}</td></tr>`).join('')}</table></section>`}
+</script><script src="../shared/app.js"></script></body></html>

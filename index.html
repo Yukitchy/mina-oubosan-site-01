@@ -1,0 +1,47 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>応募さん サイトデザイン5案 | 見比べボード</title>
+<meta property="og:title" content="応募さん サイトデザイン5案"><meta property="og:description" content="応募ダッシュボードと5タブの実物モックで、方向性の違う5案を比べる。">
+<meta property="og:type" content="website"><meta property="og:url" content="https://yukitchy.github.io/mina-oubosan-site-01/"><meta property="og:image" content="https://yukitchy.github.io/mina-oubosan-site-01/shots/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/fav32.png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}body{margin:0;background:#F3F1EC;color:#221916;font:15px/1.7 "Noto Sans JP",sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+header{display:grid;grid-template-columns:150px 1fr;gap:26px;align-items:end;padding:30px 0 22px;border-bottom:4px solid #221916}
+header>img{width:150px;display:block}.tag{display:inline-block;background:#221916;color:#fff;font:700 12px/1 "Noto Sans JP";padding:6px 9px;letter-spacing:.06em}
+.lg{height:40px;display:block;margin:12px 0 4px}h1{font:900 clamp(26px,4.4vw,40px)/1.2 "Noto Sans JP";margin:6px 0 12px}
+.say{background:#fff;border:2px solid #221916;padding:14px 18px;max-width:860px;position:relative;margin:0}
+.say::before{content:"";position:absolute;left:-12px;bottom:22px;border:10px solid transparent;border-right-color:#221916;border-left:0}
+.brief{display:grid;grid-template-columns:1fr 1.7fr 1.3fr .8fr;border-bottom:1px solid #221916}.brief div{padding:14px 16px 14px 0;font-size:14px}.brief b{display:block;font:700 12px "Noto Sans JP";color:#77716A;letter-spacing:.08em}
+.sw{display:inline-block;width:12px;height:12px;border:1px solid #221916;vertical-align:-1px;margin-right:4px}
+article{display:grid;grid-template-columns:1fr 330px;gap:40px;padding:40px 0;border-bottom:1px solid #221916}
+.h{display:flex;gap:14px;align-items:flex-end;margin-bottom:12px}.h b{font:900 72px/.8 Archivo;color:#C4021C}
+h2{font:900 22px/1.3 "Noto Sans JP";margin:0}.tx>p{margin:0 0 14px;font-size:14px}
+.u{color:#6E695F;border-top:2px solid #221916;padding-top:12px}.op{display:block;text-align:center;background:#221916;color:#fff;text-decoration:none;font-weight:700;padding:14px}.op:hover{background:#C4021C}
+.subs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}.subs a{color:#221916;text-decoration:none;font-size:13px;font-weight:700;text-align:center}
+.subs img{width:100%;display:block;border:2px solid #221916;border-radius:12px;margin-bottom:4px}
+.ph{width:330px;height:676px;border:10px solid #221916;border-radius:44px;overflow:hidden;background:#221916;box-shadow:0 0 0 2px #221916}
+.ph iframe{width:390px;height:800px;border:0;border-radius:34px;transform:scale(.796);transform-origin:0 0;display:block;background:#fff}
+.notes{padding:24px 0 60px;font-size:14px}.notes h3{font:900 16px "Noto Sans JP";margin:0 0 8px}.notes ul{margin:0;padding-left:1.2em}
+@media(max-width:900px){article{grid-template-columns:1fr}.ph{margin:0 auto}header{display:block}header>img{width:84px;float:left;margin:0 14px 6px 0}.say{clear:both;margin-top:14px}.say::before{display:none}.brief{grid-template-columns:1fr 1fr}}
+</style></head><body><div class="w">
+<header><img src="mina.webp" alt="赤瀬ミナ"><div><span class="tag">デザインコンサル 赤瀬ミナ</span><img class="lg" src="assets/lockup.png" alt="応募さん"><h1>サイトデザイン 5案</h1>
+<p class="say">承認済みの5タブ構成で、方向性の違う5案を作りました。右のスマホ枠は本物のページなので、下のメニューを押せば5タブとも動きます。色はロゴ案1「走る応募さん」の正本から拾った赤・金・墨の3色だけで、ロゴは正本の外側の白だけを抜いた透過版をそのまま載せています。どの番号で本実装に進むか教えてください。</p></div></header>
+<div class="brief"><div><b>対象</b>懸賞応募Bot「応募さん」</div><div><b>タブ</b>ダッシュボード／候補／応募／当選品／設定（下固定）</div><div><b>色</b><i class="sw" style="background:#C4021C"></i>#C4021C <i class="sw" style="background:#D09B1F"></i>#D09B1F <i class="sw" style="background:#221916"></i>#221916</div><div><b>本実装</b>番号が決まってから</div></div>
+<main><article><div class="tx"><div class="h"><b>1</b><h2>数字ドーンの管理型</h2></div><p>いちばん上に「応募済み 0／50件」を76pxで置き、その下に50マスのメーターを敷く。続けて結果待ち・当選・候補の3マス、Botの稼働状況、結果待ち一覧、締切が近い候補の順で並べる。</p><p class="u">向き: 上限50件の残りを毎回まず確かめたい人</p>
+<a class="op" href="1/" target="_blank" rel="noopener">案1をスマホで開く →</a>
+<div class="subs"><a href="1/#cand" target="_blank" rel="noopener"><img src="shots/1-cand.jpg" alt="案1 候補タブ" loading="lazy"><span>候補</span></a><a href="1/#apply" target="_blank" rel="noopener"><img src="shots/1-apply.jpg" alt="案1 応募タブ" loading="lazy"><span>応募</span></a><a href="1/#won" target="_blank" rel="noopener"><img src="shots/1-won.jpg" alt="案1 当選品タブ" loading="lazy"><span>当選品</span></a><a href="1/#set" target="_blank" rel="noopener"><img src="shots/1-set.jpg" alt="案1 設定タブ" loading="lazy"><span>設定</span></a></div></div>
+<div class="ph"><iframe src="1/" title="案1 ダッシュボード" loading="lazy"></iframe></div></article><article><div class="tx"><div class="h"><b>2</b><h2>締切カウントダウン主役型</h2></div><p>応募できる候補のうち締切がいちばん近い1件を、赤い札に「7日」の大きな数字で載せる。応募ボタンつき。下に禁止を除いた候補をD-◯の札で近い順に並べ、件数とBotの状態は最後に小さく置く。</p><p class="u">向き: 締切の取りこぼしを0にしたい人</p>
+<a class="op" href="2/" target="_blank" rel="noopener">案2をスマホで開く →</a>
+<div class="subs"><a href="2/#cand" target="_blank" rel="noopener"><img src="shots/2-cand.jpg" alt="案2 候補タブ" loading="lazy"><span>候補</span></a><a href="2/#apply" target="_blank" rel="noopener"><img src="shots/2-apply.jpg" alt="案2 応募タブ" loading="lazy"><span>応募</span></a><a href="2/#won" target="_blank" rel="noopener"><img src="shots/2-won.jpg" alt="案2 当選品タブ" loading="lazy"><span>当選品</span></a><a href="2/#set" target="_blank" rel="noopener"><img src="shots/2-set.jpg" alt="案2 設定タブ" loading="lazy"><span>設定</span></a></div></div>
+<div class="ph"><iframe src="2/" title="案2 ダッシュボード" loading="lazy"></iframe></div></article><article><div class="tx"><div class="h"><b>3</b><h2>当選を祝うゲーム型</h2></div><p>赤い帯に獲得賞品の合計額と走る応募さん。50マスの応募スタンプカード、金の点線で囲った「当選の棚」、締切が近い候補を横に流れるカードで見せる。応募するほど画面が埋まっていく作り。</p><p class="u">向き: 毎日開く理由がほしい人。当選の手応えを楽しみたい人</p>
+<a class="op" href="3/" target="_blank" rel="noopener">案3をスマホで開く →</a>
+<div class="subs"><a href="3/#cand" target="_blank" rel="noopener"><img src="shots/3-cand.jpg" alt="案3 候補タブ" loading="lazy"><span>候補</span></a><a href="3/#apply" target="_blank" rel="noopener"><img src="shots/3-apply.jpg" alt="案3 応募タブ" loading="lazy"><span>応募</span></a><a href="3/#won" target="_blank" rel="noopener"><img src="shots/3-won.jpg" alt="案3 当選品タブ" loading="lazy"><span>当選品</span></a><a href="3/#set" target="_blank" rel="noopener"><img src="shots/3-set.jpg" alt="案3 設定タブ" loading="lazy"><span>設定</span></a></div></div>
+<div class="ph"><iframe src="3/" title="案3 ダッシュボード" loading="lazy"></iframe></div></article><article><div class="tx"><div class="h"><b>4</b><h2>台帳リスト型</h2></div><p>見出しの下に4列の帳簿欄（応募済み／結果待ち／当選／候補）。規約チェックの内訳を1本の帯（OK・未確認・禁止）で見せ、結果待ちと締切が近い候補を罫線の表で並べる。</p><p class="u">向き: 台帳の中身を表で一気に確かめたい人</p>
+<a class="op" href="4/" target="_blank" rel="noopener">案4をスマホで開く →</a>
+<div class="subs"><a href="4/#cand" target="_blank" rel="noopener"><img src="shots/4-cand.jpg" alt="案4 候補タブ" loading="lazy"><span>候補</span></a><a href="4/#apply" target="_blank" rel="noopener"><img src="shots/4-apply.jpg" alt="案4 応募タブ" loading="lazy"><span>応募</span></a><a href="4/#won" target="_blank" rel="noopener"><img src="shots/4-won.jpg" alt="案4 当選品タブ" loading="lazy"><span>当選品</span></a><a href="4/#set" target="_blank" rel="noopener"><img src="shots/4-set.jpg" alt="案4 設定タブ" loading="lazy"><span>設定</span></a></div></div>
+<div class="ph"><iframe src="4/" title="案4 ダッシュボード" loading="lazy"></iframe></div></article><article><div class="tx"><div class="h"><b>5</b><h2>ミニマル型</h2></div><p>白地と細い数字だけ。応募済みを細い書体で大きく、残りは同じ形の行で縦に並べる。赤は締切7日以内の日数と、選んでいるタブの下線だけに使う。</p><p class="u">向き: 飾りを嫌う人。情報は全部あるが静か</p>
+<a class="op" href="5/" target="_blank" rel="noopener">案5をスマホで開く →</a>
+<div class="subs"><a href="5/#cand" target="_blank" rel="noopener"><img src="shots/5-cand.jpg" alt="案5 候補タブ" loading="lazy"><span>候補</span></a><a href="5/#apply" target="_blank" rel="noopener"><img src="shots/5-apply.jpg" alt="案5 応募タブ" loading="lazy"><span>応募</span></a><a href="5/#won" target="_blank" rel="noopener"><img src="shots/5-won.jpg" alt="案5 当選品タブ" loading="lazy"><span>当選品</span></a><a href="5/#set" target="_blank" rel="noopener"><img src="shots/5-set.jpg" alt="案5 設定タブ" loading="lazy"><span>設定</span></a></div></div>
+<div class="ph"><iframe src="5/" title="案5 ダッシュボード" loading="lazy"></iframe></div></article></main>
+<div class="notes"><h3>5案に共通の決まりごと</h3><ul><li>件数は12/4時点の実数です（応募0件・候補台帳23件＝規約OK 3／禁止 3／未確認 17・試験運用の上限50件）。懸賞の名前・賞品・締切はサンプルです。</li><li>応募と当選品はまだ0件なので、空の状態をそのまま見せています。灰色の「見本」の行は、応募後にどう並ぶかを示すためのものです。</li><li>規約で禁止の候補は取り消し線と「対象外」で表示し、締切一覧には出しません。スイッチやボタンは押せますが保存はしません。</li></ul></div>
+</div></body></html>
