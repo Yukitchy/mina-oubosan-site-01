@@ -1,0 +1,84 @@
+// 応募さん 本番（案2 締切カウントダウン主役型）。中身は data.json だけ差し替える
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const I={dash:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
+cand:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/>',
+apply:'<rect x="3" y="6" width="18" height="13" rx="1"/><path d="M3 7l9 6 9-6"/>',
+won:'<path d="M4 10h16v10H4zM3 7h18v3H3zM12 7v13M12 7c-2-4-6-4-6-1s6 1 6 1c0 0 6 2 6-1s-4-3-6 1"/>',
+set:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>'};
+const TABS=[['dash','ダッシュボード'],['cand','候補'],['apply','応募'],['won','当選品'],['set','設定']];
+const RULE={ok:'規約OK',un:'規約未確認',ng:'規約で禁止'},LV={auto:'完全自動',semi:'半自動',off:'対象外'};
+const jst=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Tokyo'}));
+const TODAY=(d=>new Date(d.getFullYear(),d.getMonth(),d.getDate()))(jst());
+const day=s=>{const [y,m,d]=s.split('-').map(Number);return Math.round((new Date(y,m-1,d)-TODAY)/864e5)};
+const md=s=>s.slice(5).replace('-','/').replace(/^0/,'').replace('/0','/');
+let D,C,tab='dash';const going=new Set();
+// ponytail: 応募履歴は端末の localStorage に持つ（見た目用）。Bot本体とつなぐ時は data.json の applied を正にする
+const KEY='oubosan-applied',saved=()=>JSON.parse(localStorage.getItem(KEY)||'[]');
+const applied=()=>[...D.applied,...saved()],isApplied=c=>applied().some(a=>a.name===c.name);
+const canGo=c=>c.lv==='auto'&&c.rule==='ok'&&day(c.dl)>=0&&!isApplied(c)&&!going.has(c.name);
+const live=c=>day(c.dl)>=0;
+const dtag=c=>{const d=day(c.dl);return `<div class="d${d<=3?' hot':''}">${d<0?'済':d===0?'今日':'D-'+d}<small>${md(c.dl)}</small></div>`};
+function act(c){const i=C.indexOf(c);
+ if(isApplied(c))return '<span class="st done">応募済み</span>';
+ if(going.has(c.name))return '<span class="st ing">申し込み中</span>';
+ if(canGo(c))return `<button class="go" data-go="${i}">GO</button>`;
+ if(c.rule==='ng')return '<span class="st off">対象外</span>';
+ if(c.rule==='un')return '<span class="st">規約確認中</span>';
+ return '<span class="st">素材待ち</span>'}
+const row=c=>`<div class="dl r-${c.rule} l-${c.lv}">${dtag(c)}<div class="m"><b>${esc(c.name)}</b><small>${esc(c.org)}・${esc(c.how)}</small>
+<p class="tg"><i class="lv-${c.lv}">${LV[c.lv]}</i><i class="ru-${c.rule}">${RULE[c.rule]}</i>${c.need&&c.lv==='semi'?`<span>要るもの：${esc(c.need)}</span>`:''}${c.note?`<em>${esc(c.note)}</em>`:''}</p></div>${act(c)}</div>`;
+const goList=()=>C.filter(canGo);
+const allGo=()=>{const n=goList().length;return `<div class="auto"><div><p>自動で申し込めるもの</p><b class="num">${n}</b><span>件</span></div><button class="allgo" data-allgo ${n?'':'disabled'}>全部GO${n?'（'+n+'件）':''}</button>
+<small>GOが出るのは「完全自動」かつ「規約OK」の候補だけ。${n?'':'いまは0件：規約OKの3件はレシート等が要る半自動で、ほかは規約を確認中です。'}</small></div>`};
+function DASH(){const ok=C.filter(c=>c.rule==='ok'&&live(c)&&!isApplied(c)).sort((a,b)=>a.dl.localeCompare(b.dl)),x=ok[0];
+ const ap=applied().length,list=C.filter(c=>c.rule!=='ng'&&live(c)).sort((a,b)=>a.dl.localeCompare(b.dl));
+ const cnt=k=>C.filter(c=>c.rule===k).length,d=x&&day(x.dl);
+ const hero=x?`<section class="cd"><p>応募できる候補で いちばん近い締切</p><div class="big num">${d===0?'今日<small>締切</small>':d+'<small>日</small>'}</div><h2>${esc(x.name)}</h2><p class="s">${esc(x.org)}・${esc(x.how)}・締切 ${md(x.dl)}</p>
+ ${canGo(x)?`<button class="hgo" data-go="${C.indexOf(x)}">GO この候補に申し込む</button>`:going.has(x.name)?'<button class="hgo" disabled>申し込み中…</button>':`<button class="hgo" disabled>素材待ち：${esc(x.need||'')}</button>`}</section>`
+ :'<section class="cd"><p>応募できる候補はいまありません</p><h2>規約の確認が済むと、ここに締切がいちばん近い1件が出ます</h2></section>';
+ return `<header class="hd"><img class="logo" src="img/lockup.png" alt="応募さん" width="119" height="34"><small>${TODAY.getMonth()+1}/${TODAY.getDate()} ${'日月火水木金土'[TODAY.getDay()]}</small><button class="help" data-about aria-label="このサービスについて">?</button></header>
+${hero}${allGo()}
+<section class="sec"><h3>締切が近い順（規約で禁止のものは除く）</h3>${list.map(row).join('')}</section>
+<div class="stat"><span>応募 <b>${ap}</b>/${D.cap}</span><span>候補 <b>${C.length}</b></span><span>OK ${cnt('ok')}・禁止 ${cnt('ng')}・未確認 ${cnt('un')}</span></div>
+<div class="bot"><span class="dot${D.bot.on?' on':''}"></span>Bot ${D.bot.on?'稼働中':'停止中'}・${esc(D.bot.note)}</div>`}
+const SEC=[['go','GO対象（完全自動・規約OK）',c=>c.lv==='auto'&&c.rule==='ok','いまは0件です。Botが登録プロフィールだけで申し込みまで完結できる候補が見つかると、ここに並びます。'],
+ ['semi','素材待ち（半自動・規約OK）',c=>c.lv==='semi'&&c.rule==='ok'],['un','規約を確認中（確認が済むまでGOは出ません）',c=>c.rule==='un'],['ng','対象外（規約で自動応募が禁止）',c=>c.rule==='ng']];
+const V={
+cand:()=>{const n=k=>C.filter(SEC.find(s=>s[0]===k)[2]).length;
+ return `<h2 class="ttl">候補</h2><p class="lead">候補 ${C.length}件・規約 OK ${C.filter(c=>c.rule==='ok').length}／禁止 ${C.filter(c=>c.rule==='ng').length}／未確認 ${C.filter(c=>c.rule==='un').length}</p>${allGo()}
+<div class="seg"><button aria-pressed="true" data-k="all">すべて ${C.length}</button>${SEC.map(s=>`<button aria-pressed="false" data-k="${s[0]}">${s[1].split('（')[0]} ${n(s[0])}</button>`).join('')}</div>
+${SEC.map(([k,h,f,e])=>{const r=C.filter(f).sort((a,b)=>a.dl.localeCompare(b.dl));return `<section class="sec${k==='ng'?' off':''}" data-k="${k}"><h3>${h}</h3>${r.length?r.map(row).join(''):`<p class="empty">${e}</p>`}</section>`}).join('')}`},
+apply:()=>{const a=applied();return `<h2 class="ttl">応募</h2><p class="lead">応募済み ${a.length}件・試験運用の上限 ${D.cap}件まで あと${D.cap-a.length}件</p>
+<div class="flow"><span>GO</span><span>申し込み中</span><span>応募済み</span><span>結果待ち</span></div>
+<section class="sec"><h3>応募履歴（新しい順）</h3>${a.length?a.slice().reverse().map(x=>`<div class="dl"><div class="d">${md(x.at)}<small>応募</small></div><div class="m"><b>${esc(x.name)}</b><small>${esc(x.org||'')}・締切 ${md(x.dl)}</small></div><span class="st done">応募済み</span></div>`).join(''):'<p class="empty">まだ応募はありません。候補でGOを押すと、ここに状態つきで並びます。</p>'}</section>`},
+won:()=>`<h2 class="ttl">当選品</h2><p class="lead">当選 ${D.won.length}件</p>
+<section class="sec"><h3>注文期限のある当選品</h3><p class="empty">期限つきの当選品はありません。</p></section>
+<section class="sec"><h3>受け取り状況</h3><p class="empty">当選すると、受け取り済み／注文が必要／発送待ち で並びます。</p></section>`,
+set:()=>`<h2 class="ttl">設定</h2>
+<section class="sec"><h3>応募用プロフィール</h3>${D.profile.map(([k,v])=>`<div class="row kv"><span class="k">${esc(k)}</span><span class="m">${esc(v)}</span></div>`).join('')}<p class="note">住所と電話番号はこのページには載せません。Bot本体が別の場所から読みます。</p></section>
+<section class="sec"><h3>応募ルール</h3><div class="row kv"><span class="k">上限件数</span><span class="m"><b class="num">${D.cap}</b>件（試験運用）</span></div>
+<div class="row kv"><span class="k">自動で申し込む</span><span class="m">完全自動 かつ 規約OK の候補だけ</span></div>
+<div class="row kv"><span class="k">規約が未確認</span><span class="m">確認が済むまで申し込まない</span></div></section>
+<section class="sec"><h3>線引き</h3><div class="line"><div class="do"><b>応募さんがやること</b><ul><li>懸賞の候補を集めて規約を読む</li><li>完全自動で申し込めるものはGOで申し込む</li><li>結果待ちと当選品の期限を見張る</li></ul></div>
+<div class="dont"><b>やらないこと</b><ul><li>規約で自動応募が禁止されているものへの応募</li><li>上限${D.cap}件を超える応募</li><li>レシートやコードの代わりになるものの作成</li></ul></div></div></section>`};
+function draw(){const m=$('#main');m.dataset.tab=tab;m.innerHTML=tab==='dash'?DASH():V[tab]()}
+function go(t){tab=t;document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.t===t?'page':'false'));draw();scrollTo(0,0);history.replaceState(0,'','#'+t)}
+function apply1(c){if(!canGo(c))return;going.add(c.name);draw();
+ setTimeout(()=>{going.delete(c.name);localStorage.setItem(KEY,JSON.stringify([...saved(),{name:c.name,org:c.org,dl:c.dl,at:`${TODAY.getFullYear()}-${String(TODAY.getMonth()+1).padStart(2,'0')}-${String(TODAY.getDate()).padStart(2,'0')}`,st:'応募済み'}]));draw()},1200)}
+function about(){const d=$('#about');
+ d.innerHTML=`<div class="in"><div class="top"><img src="img/icon.png" alt=""><h2 id="ab-h">応募さんについて</h2></div>
+<p>懸賞の申し込みを代わりにこなす係です。</p><ul><li>懸賞の候補を集めて、規約を読んで応募してよいかを判定する</li><li>登録プロフィールだけで申し込めるものは、GOで申し込む</li><li>結果待ちと当選品の受け取り期限を見張る</li></ul>
+<h3>線引き</h3><div class="rule">規約で自動応募が禁止されているものには、絶対に応募しません。<br>試験運用の上限は${D.cap}件です。</div>
+<button class="close" data-close>閉じる</button></div>`;d.showModal()}
+document.addEventListener('click',e=>{const g=k=>e.target.closest('['+k+']');let b;
+ if(g('data-about'))return about();
+ if(g('data-close')||e.target===$('#about'))return $('#about').close();
+ if(b=g('data-go'))return apply1(C[b.dataset.go]);
+ if(g('data-allgo'))return goList().forEach(apply1);
+ if((b=e.target.closest('#nav button')))return go(b.dataset.t);
+ if((b=e.target.closest('.seg button'))){b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('[data-tab=cand] .sec').forEach(s=>s.hidden=!(b.dataset.k==='all'||s.dataset.k===b.dataset.k))}});
+addEventListener('hashchange',()=>{const t=location.hash.slice(1);if(t!==tab&&(t==='dash'||t in V))go(t)});
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;C=d.cands;
+ $('#nav').innerHTML=TABS.map(([k,l])=>`<button data-t="${k}"><svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg><span>${l}</span></button>`).join('');
+ go(location.hash.slice(1)in V?location.hash.slice(1):'dash')});
