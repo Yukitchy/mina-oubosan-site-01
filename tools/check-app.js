@@ -4,9 +4,9 @@ const U=process.env.U||'http://localhost:8796/app/',T=['dash','cand','apply','wo
 (async()=>{const b=await chromium.launch({channel:'chrome'});let bad=0;const ok=(c,m)=>{console.log((c?'✅ ':'❌ ')+m);if(!c)bad++};
 for(const vw of [[390,844,'sp'],[1280,800,'pc']]){const p=await b.newPage({viewport:{width:vw[0],height:vw[1]},deviceScaleFactor:2});const errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(U);await p.waitForSelector('#nav button');await p.waitForLoadState('networkidle');
- ok(await p.locator('.go,[data-go]:not([disabled])').count()===0,`${vw[2]} 実データ: 完全自動0件なのでGOは出ない`);
- ok((await p.textContent('.auto')).includes('0'),`${vw[2]} 自動で申し込めるもの 0件表示`);
- ok(await p.isDisabled('[data-allgo]'),`${vw[2]} 全部GOは0件で押せない`);
+ const N=await p.evaluate(async()=>{const j=await (await fetch('data.json')).json(),t=new Date().toISOString().slice(0,10);return j.cands.filter(c=>c.lv==='auto'&&c.rule==='ok'&&c.dl>=t).length});
+ ok((await p.textContent('.auto .num')).trim()===String(N),`${vw[2]} 自動で申し込めるもの ${N}件表示（data.jsonの完全自動×規約OK×締切内）`);
+ ok(await p.isDisabled('[data-allgo]')===(N===0),`${vw[2]} 全部GOは${N?'押せる':'押せない'}`);
  for(const t of T){await p.click(`#nav button[data-t=${t}]`);await p.waitForTimeout(150);
   ok(await p.getAttribute(`#nav button[data-t=${t}]`,'aria-current')==='page',`${vw[2]} ${t} 切替`);
   const g=await p.evaluate(()=>{scrollTo(0,1e6);const nv=document.querySelector('#nav').getBoundingClientRect();
@@ -22,7 +22,7 @@ for(const vw of [[390,844,'sp'],[1280,800,'pc']]){const p=await b.newPage({viewp
  ok(!errs.length,`${vw[2]} JSエラーなし ${errs}`);await p.close()}
 // GOの動き: data.json を差し替えて完全自動×規約OKを2件作って確かめる（本番データは触らない）
 const p=await b.newPage({viewport:{width:390,height:844},deviceScaleFactor:2});
-await p.route('**/data.json',async r=>{const j=await (await r.fetch()).json();j.cands[2].lv='auto';j.cands[3].lv='auto';j.cands[4].lv='auto';r.fulfill({json:j})});
+await p.route('**/data.json',async r=>{const j=await (await r.fetch()).json();j.cands.forEach(c=>{if(c.lv==='auto')c.lv='semi'});j.cands[2].lv='auto';j.cands[3].lv='auto';j.cands[4].lv='auto';r.fulfill({json:j})});
 await p.goto(U);await p.waitForSelector('#nav button');await p.evaluate(()=>localStorage.clear());await p.reload();await p.waitForSelector('#nav button');
 ok(await p.locator('.go').count()===2,'試験: 完全自動×規約OKの2件だけGO（未確認の1件は出ない）');
 await p.click('.go >> nth=0');ok(await p.locator('.st.ing').count()>=1,'GO→申し込み中');await p.screenshot({path:'shots/app-go-ing.png'});

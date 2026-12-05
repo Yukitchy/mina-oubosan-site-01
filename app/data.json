@@ -1,39 +1,395 @@
 {
-  "_": "応募さん 本番データ。差し替えはこのファイルだけ。rule: ok=規約OK / un=未確認 / ng=禁止。lv: auto=完全自動 / semi=半自動 / off=対象外。GOが出るのは lv=auto かつ rule=ok だけ",
-  "updated": "2026-12-04",
-  "cap": 50,
-  "applied": [],
-  "won": [],
-  "bot": {"on": false, "note": "Bot本体へ反映待ち（試験運用の開始前）"},
-  "profile": [
-    ["氏名", "●● ●●（非公開）"],
-    ["住所", "〒●●●-●●●● 東京都●●区●●（非公開）"],
-    ["電話", "090-●●●●-●●●●（非公開）"],
-    ["メール", "japantour@muse.ai"]
+ "_": "応募さん 本番データ。差し替えはこのファイルだけ。rule: ok=規約OK / un=未確認 / ng=禁止。lv: auto=完全自動 / semi=半自動 / off=対象外。GOが出るのは lv=auto かつ rule=ok だけ",
+ "updated": "2026-12-05",
+ "cap": 50,
+ "applied": [],
+ "won": [],
+ "bot": {
+  "on": false,
+  "note": "Bot本体へ反映待ち（試験運用の開始前）"
+ },
+ "profile": [
+  [
+   "氏名",
+   "●● ●●（非公開）"
   ],
-  "cands": [
-    {"name": "FIRE飲んで毎日抽選でチャンス！", "org": "キリンビバレッジ", "dl": "2026-12-14", "how": "Web（レシート・即時抽選）", "rule": "un", "lv": "semi", "need": "レシート"},
-    {"name": "キリングッドエール 大好評御礼キャンペーン", "org": "キリン", "dl": "2026-12-04", "how": "LINE（購入不要）", "rule": "ok", "lv": "semi", "need": "LINEで応募（Botの自動操作は未検証）"},
-    {"name": "本搾り 選べるグルメギフト&ポイント 第3弾", "org": "キリン", "dl": "2026-12-08", "how": "LINE（レシート・即時抽選）", "rule": "ok", "lv": "semi", "need": "レシート"},
-    {"name": "辛ラーメン発売40周年キャンペーン", "org": "農心ジャパン", "dl": "2026-12-11", "how": "LINE（レシート・即時抽選）", "rule": "ok", "lv": "semi", "need": "レシート"},
-    {"name": "ネイチャーメイド アサチル&ヨルチル", "org": "大塚製薬", "dl": "2026-12-14", "how": "LINE（レシート）", "rule": "un", "lv": "semi", "need": "レシート"},
-    {"name": "PLUSカルピス えらべるPayキャンペーン", "org": "アサヒ飲料", "dl": "2026-12-15", "how": "LINE（レシート）", "rule": "un", "lv": "semi", "need": "レシート"},
-    {"name": "すみっコぐらし 農園つくるんです 第1弾", "org": "サントリー", "dl": "2026-12-15", "how": "自販機QR＋LINE", "rule": "un", "lv": "semi", "need": "自販機のQR"},
-    {"name": "ウマ娘 プリティーダービー 第2弾", "org": "サントリー", "dl": "2026-12-15", "how": "自販機QR＋LINE", "rule": "un", "lv": "semi", "need": "自販機のQR"},
-    {"name": "翠ジンソーダ×ぐるナイ 全国一斉ゴチになります", "org": "サントリー", "dl": "2026-12-24", "how": "LINE（レシート）", "rule": "un", "lv": "semi", "need": "レシート"},
-    {"name": "ZONe・NOPE 超課金支援2026", "org": "サントリー", "dl": "2026-12-24", "how": "QR＋LINE", "rule": "un", "lv": "semi", "need": "商品のQR"},
-    {"name": "HINODE みんなで乾杯！おうちでパーティー", "org": "日の出", "dl": "2026-12-25", "how": "LINE（シリアル）", "rule": "un", "lv": "semi", "need": "シリアルコード"},
-    {"name": "グルメスタンプツアー", "org": "サントリー", "dl": "2026-12-25", "how": "自販機QR＋LINE", "rule": "un", "lv": "semi", "need": "自販機のQR"},
-    {"name": "森永おいしい牛乳 PayPayポイント", "org": "森永乳業", "dl": "2026-12-25", "how": "LINE", "rule": "un", "lv": "semi", "need": "LINEで応募（Botの自動操作は未検証）", "note": "終了済みの可能性あり"},
-    {"name": "キノコのお肉を買って当てよう！", "org": "ユキグニファクトリー", "dl": "2026-12-31", "how": "LINE（レシート）", "rule": "ng", "lv": "off"},
-    {"name": "ロングセラー袋麺 たまごくじ", "org": "日清食品", "dl": "2027-02-28", "how": "Web（抽選券コード）", "rule": "un", "lv": "semi", "need": "抽選券コード"},
-    {"name": "新菱冷熱 さわやかキャンペーン", "org": "新菱冷熱工業", "dl": "2026-12-04", "how": "Webフォーム（購入不要）", "rule": "un", "lv": "semi", "need": "Botで完結できるか確認中"},
-    {"name": "デリッシュキッチン店内モニター コーヒー体験", "org": "キーコーヒー×東急ストア", "dl": "2026-12-04", "how": "店頭応募のみ", "rule": "un", "lv": "semi", "need": "店頭で応募"},
-    {"name": "麻雀一番街 Amazonギフト券プレゼント", "org": "麻雀一番街", "dl": "2026-12-06", "how": "X応募", "rule": "un", "lv": "semi", "need": "Botで完結できるか確認中"},
-    {"name": "ゴディバ ホリデーキャンペーン", "org": "ゴディバ", "dl": "2026-12-08", "how": "X応募", "rule": "un", "lv": "semi", "need": "Botで完結できるか確認中"},
-    {"name": "Lemon8 Amazonギフトカードプレゼント", "org": "Lemon8", "dl": "2026-12-14", "how": "X応募", "rule": "un", "lv": "semi", "need": "Botで完結できるか確認中"},
-    {"name": "美的 UNMIX プレゼント", "org": "小学館", "dl": "2026-12-14", "how": "X応募", "rule": "un", "lv": "semi", "need": "Botで完結できるか確認中"},
-    {"name": "綾鷹×葬送のフリーレン", "org": "コカ・コーラ", "dl": "2026-12-13", "how": "Coke ONアプリ", "rule": "ng", "lv": "off"},
-    {"name": "やかんの麦茶 Coke ONキャンペーン", "org": "コカ・コーラ", "dl": "2026-12-13", "how": "Coke ONアプリ", "rule": "ng", "lv": "off"}
+  [
+   "住所",
+   "〒●●●-●●●● 東京都●●区●●（非公開）"
+  ],
+  [
+   "電話",
+   "090-●●●●-●●●●（非公開）"
+  ],
+  [
+   "メール",
+   "japantour@muse.ai"
   ]
+ ],
+ "cands": [
+  {
+   "name": "FIRE飲んで毎日抽選でチャンス！",
+   "org": "キリンビバレッジ",
+   "dl": "2026-12-14",
+   "how": "Web（レシート・即時抽選）",
+   "rule": "un",
+   "lv": "semi",
+   "need": "レシート"
+  },
+  {
+   "name": "キリングッドエール 大好評御礼キャンペーン",
+   "org": "キリン",
+   "dl": "2026-12-04",
+   "how": "LINE（購入不要）",
+   "rule": "ok",
+   "lv": "semi",
+   "need": "LINEで応募（Botの自動操作は未検証）"
+  },
+  {
+   "name": "本搾り 選べるグルメギフト&ポイント 第3弾",
+   "org": "キリン",
+   "dl": "2026-12-08",
+   "how": "LINE（レシート・即時抽選）",
+   "rule": "ok",
+   "lv": "semi",
+   "need": "レシート"
+  },
+  {
+   "name": "辛ラーメン発売40周年キャンペーン",
+   "org": "農心ジャパン",
+   "dl": "2026-12-11",
+   "how": "LINE（レシート・即時抽選）",
+   "rule": "ok",
+   "lv": "semi",
+   "need": "レシート"
+  },
+  {
+   "name": "ネイチャーメイド アサチル&ヨルチル",
+   "org": "大塚製薬",
+   "dl": "2026-12-14",
+   "how": "LINE（レシート）",
+   "rule": "un",
+   "lv": "semi",
+   "need": "レシート"
+  },
+  {
+   "name": "PLUSカルピス えらべるPayキャンペーン",
+   "org": "アサヒ飲料",
+   "dl": "2026-12-15",
+   "how": "LINE（レシート）",
+   "rule": "un",
+   "lv": "semi",
+   "need": "レシート"
+  },
+  {
+   "name": "すみっコぐらし 農園つくるんです 第1弾",
+   "org": "サントリー",
+   "dl": "2026-12-15",
+   "how": "自販機QR＋LINE",
+   "rule": "un",
+   "lv": "semi",
+   "need": "自販機のQR"
+  },
+  {
+   "name": "ウマ娘 プリティーダービー 第2弾",
+   "org": "サントリー",
+   "dl": "2026-12-15",
+   "how": "自販機QR＋LINE",
+   "rule": "un",
+   "lv": "semi",
+   "need": "自販機のQR"
+  },
+  {
+   "name": "翠ジンソーダ×ぐるナイ 全国一斉ゴチになります",
+   "org": "サントリー",
+   "dl": "2026-12-24",
+   "how": "LINE（レシート）",
+   "rule": "un",
+   "lv": "semi",
+   "need": "レシート"
+  },
+  {
+   "name": "ZONe・NOPE 超課金支援2026",
+   "org": "サントリー",
+   "dl": "2026-12-24",
+   "how": "QR＋LINE",
+   "rule": "un",
+   "lv": "semi",
+   "need": "商品のQR"
+  },
+  {
+   "name": "HINODE みんなで乾杯！おうちでパーティー",
+   "org": "日の出",
+   "dl": "2026-12-25",
+   "how": "LINE（シリアル）",
+   "rule": "un",
+   "lv": "semi",
+   "need": "シリアルコード"
+  },
+  {
+   "name": "グルメスタンプツアー",
+   "org": "サントリー",
+   "dl": "2026-12-25",
+   "how": "自販機QR＋LINE",
+   "rule": "un",
+   "lv": "semi",
+   "need": "自販機のQR"
+  },
+  {
+   "name": "森永おいしい牛乳 PayPayポイント",
+   "org": "森永乳業",
+   "dl": "2026-12-25",
+   "how": "LINE",
+   "rule": "un",
+   "lv": "semi",
+   "need": "LINEで応募（Botの自動操作は未検証）",
+   "note": "終了済みの可能性あり"
+  },
+  {
+   "name": "キノコのお肉を買って当てよう！",
+   "org": "ユキグニファクトリー",
+   "dl": "2026-12-31",
+   "how": "LINE（レシート）",
+   "rule": "ng",
+   "lv": "off"
+  },
+  {
+   "name": "ロングセラー袋麺 たまごくじ",
+   "org": "日清食品",
+   "dl": "2027-02-28",
+   "how": "Web（抽選券コード）",
+   "rule": "un",
+   "lv": "semi",
+   "need": "抽選券コード"
+  },
+  {
+   "name": "新菱冷熱 さわやかキャンペーン",
+   "org": "新菱冷熱工業",
+   "dl": "2026-12-04",
+   "how": "Webフォーム（購入不要）",
+   "rule": "un",
+   "lv": "semi",
+   "need": "Botで完結できるか確認中"
+  },
+  {
+   "name": "デリッシュキッチン店内モニター コーヒー体験",
+   "org": "キーコーヒー×東急ストア",
+   "dl": "2026-12-04",
+   "how": "店頭応募のみ",
+   "rule": "un",
+   "lv": "semi",
+   "need": "店頭で応募"
+  },
+  {
+   "name": "麻雀一番街 Amazonギフト券プレゼント",
+   "org": "麻雀一番街",
+   "dl": "2026-12-06",
+   "how": "X応募",
+   "rule": "un",
+   "lv": "semi",
+   "need": "Botで完結できるか確認中"
+  },
+  {
+   "name": "ゴディバ ホリデーキャンペーン",
+   "org": "ゴディバ",
+   "dl": "2026-12-08",
+   "how": "X応募",
+   "rule": "un",
+   "lv": "semi",
+   "need": "Botで完結できるか確認中"
+  },
+  {
+   "name": "Lemon8 Amazonギフトカードプレゼント",
+   "org": "Lemon8",
+   "dl": "2026-12-14",
+   "how": "X応募",
+   "rule": "un",
+   "lv": "semi",
+   "need": "Botで完結できるか確認中"
+  },
+  {
+   "name": "美的 UNMIX プレゼント",
+   "org": "小学館",
+   "dl": "2026-12-14",
+   "how": "X応募",
+   "rule": "un",
+   "lv": "semi",
+   "need": "Botで完結できるか確認中"
+  },
+  {
+   "name": "綾鷹×葬送のフリーレン",
+   "org": "コカ・コーラ",
+   "dl": "2026-12-13",
+   "how": "Coke ONアプリ",
+   "rule": "ng",
+   "lv": "off"
+  },
+  {
+   "name": "やかんの麦茶 Coke ONキャンペーン",
+   "org": "コカ・コーラ",
+   "dl": "2026-12-13",
+   "how": "Coke ONアプリ",
+   "rule": "ng",
+   "lv": "off"
+  },
+  {
+   "name": "博多和牛のステーキが当たる！クイズキャンペーン",
+   "org": "博多和牛販売促進協議会",
+   "dl": "2026-12-31",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "auto",
+   "url": "https://i-moni.jp/enquete/1000800104/"
+  },
+  {
+   "name": "クリスマスにおもちゃが届く！サンタプレゼント",
+   "org": "東京玩具人形協同組合",
+   "dl": "2026-12-13",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "auto",
+   "url": "https://www.toynes.jp/enquete/enquete_santa.htm"
+  },
+  {
+   "name": "セメダインC 米寿記念キャンペーン",
+   "org": "セメダイン",
+   "dl": "2027-01-18",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "auto",
+   "url": "https://www.cemedine.co.jp/special/corp/campaign/c88.html"
+  },
+  {
+   "name": "周年お祝い SUPER抽選会",
+   "org": "ソフトバンク",
+   "dl": "2027-02-28",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "auto",
+   "url": "https://mcdm.ent.mb.softbank.jp/promo/721810"
+  },
+  {
+   "name": "マリンフード 毎月のプレゼント（12月）",
+   "org": "マリンフード",
+   "dl": "2026-12-24",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "auto",
+   "url": "https://www.marinfood.co.jp/forms/present/"
+  },
+  {
+   "name": "すき焼のたれ＆しゃぶしゃぶ プレゼント",
+   "org": "モランボン",
+   "dl": "2027-01-05",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "auto",
+   "url": "https://www.moranbong.co.jp/inquiry/campaign20261201.html"
+  },
+  {
+   "name": "おいしい山形 12月プレゼント",
+   "org": "おいしい山形推進機構",
+   "dl": "2026-12-31",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "auto",
+   "url": "https://ss.nmai.org/enquete_pre_0812.html"
+  },
+  {
+   "name": "万歩計の山佐 今月のアンケート（12月）",
+   "org": "山佐時計計器",
+   "dl": "2027-01-04",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "auto",
+   "url": "https://forms.gle/j6u9fzeGUxHDFoCP8"
+  },
+  {
+   "name": "日本ハムふるさと納税 12月プレゼント",
+   "org": "日本ハム",
+   "dl": "2026-12-28",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "semi",
+   "url": "https://www.nipponham-furusato.jp/cp/202612_001",
+   "need": "reCAPTCHAあり（Botお断りの仕掛け）"
+  },
+  {
+   "name": "福島県大玉村のお米キャンペーン",
+   "org": "宮城読売IS",
+   "dl": "2026-12-19",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "semi",
+   "url": "https://form.run/@ootama-campaign26",
+   "need": "reCAPTCHAあり（Botお断りの仕掛け）"
+  },
+  {
+   "name": "JAグループ熊本 プレゼント企画",
+   "org": "熊本県農業協同組合中央会",
+   "dl": "2026-12-30",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "semi",
+   "url": "https://form.ja-group.or.jp/ja-gp-kumamoto/present",
+   "need": "reCAPTCHAあり（Botお断りの仕掛け）"
+  },
+  {
+   "name": "1899プレゼントクイズ（12月）",
+   "org": "龍名館",
+   "dl": "2026-12-22",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "semi",
+   "url": "https://willap.jp/p/1899/chachacha_kensyou/",
+   "need": "reCAPTCHAあり（Botお断りの仕掛け）"
+  },
+  {
+   "name": "電池月間PRキャンペーンクイズ",
+   "org": "電池工業会",
+   "dl": "2026-12-31",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "semi",
+   "url": "https://baj.or.jp/public_relations/battery-quiz/index.php",
+   "need": "reCAPTCHAあり（Botお断りの仕掛け）"
+  },
+  {
+   "name": "KEIBA♡CHIKUSAN キャンペーン 第5期",
+   "org": "馬事畜産振興協議会",
+   "dl": "2027-01-28",
+   "how": "Webフォーム（購入不要）",
+   "rule": "un",
+   "lv": "semi",
+   "url": "https://www.keibalovechikusan.com/lp/klc2026cp/",
+   "need": "応募フォームの場所が未確認（締切も公式未記載）"
+  },
+  {
+   "name": "JAしまね 懸賞生活（12月）原木乾椎茸",
+   "org": "JAしまね",
+   "dl": "2026-12-23",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "auto",
+   "url": "https://pro.form-mailer.jp/fms/78a648d6358611"
+  },
+  {
+   "name": "中央区ブランドプレゼント 三井記念美術館ペア鑑賞券",
+   "org": "東京中央ネット",
+   "dl": "2026-12-19",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "auto",
+   "url": "https://www.tokyochuo.net/news/present/entry/entry02_mitsui.html"
+  },
+  {
+   "name": "ゆたか倶楽部 今月のプレゼント（12月）",
+   "org": "ユタカファーマシー",
+   "dl": "2026-12-25",
+   "how": "Webフォーム（購入不要）",
+   "rule": "ok",
+   "lv": "auto",
+   "url": "https://reg18.smp.ne.jp/regist/is?SMPFORM=nimc-mbsbla-3042692b096823618bb6d1530d764f5f"
+  }
+ ]
 }
