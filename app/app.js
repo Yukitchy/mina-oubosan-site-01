@@ -12,15 +12,16 @@ const TODAY=(d=>new Date(d.getFullYear(),d.getMonth(),d.getDate()))(jst());
 const day=s=>{const [y,m,d]=s.split('-').map(Number);return Math.round((new Date(y,m-1,d)-TODAY)/864e5)};
 const md=s=>s.slice(5).replace('-','/').replace(/^0/,'').replace('/0','/');
 let D,C,tab='dash';const going=new Set();
-// ponytail: 応募履歴は端末の localStorage に持つ（見た目用）。Bot本体とつなぐ時は data.json の applied を正にする
+// 応募済みは data.json の applied だけが正。端末の localStorage はGOを押した記録（Bot待ち）
 const KEY='oubosan-applied',saved=()=>JSON.parse(localStorage.getItem(KEY)||'[]');
-const applied=()=>[...D.applied,...saved()],isApplied=c=>applied().some(a=>a.name===c.name);
-const canGo=c=>c.lv==='auto'&&c.rule==='ok'&&day(c.dl)>=0&&!isApplied(c)&&!going.has(c.name);
+const applied=()=>D.applied,goed=c=>saved().some(a=>a.name===c.name),isApplied=c=>applied().some(a=>a.name===c.name);
+const canGo=c=>c.lv==='auto'&&c.rule==='ok'&&day(c.dl)>=0&&!isApplied(c)&&!goed(c)&&!going.has(c.name);
 const live=c=>day(c.dl)>=0;
 const dtag=c=>{const d=day(c.dl);return `<div class="d${d<=3?' hot':''}">${d<0?'済':d===0?'今日':'D-'+d}<small>${md(c.dl)}</small></div>`};
 function act(c){const i=C.indexOf(c);
  if(isApplied(c))return '<span class="st done">応募済み</span>';
  if(going.has(c.name))return '<span class="st ing">申し込み中</span>';
+ if(goed(c))return '<span class="st ing">GO済み・Bot待ち</span>';
  if(canGo(c))return `<button class="go" data-go="${i}">GO</button>`;
  if(c.rule==='ng')return '<span class="st off">対象外</span>';
  if(c.rule==='un')return '<span class="st">規約確認中</span>';
@@ -64,7 +65,7 @@ set:()=>`<h2 class="ttl">設定</h2>
 function draw(){const m=$('#main');m.dataset.tab=tab;m.innerHTML=tab==='dash'?DASH():V[tab]()}
 function go(t){tab=t;document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.t===t?'page':'false'));draw();scrollTo(0,0);history.replaceState(0,'','#'+t)}
 function apply1(c){if(!canGo(c))return;going.add(c.name);draw();
- setTimeout(()=>{going.delete(c.name);localStorage.setItem(KEY,JSON.stringify([...saved(),{name:c.name,org:c.org,dl:c.dl,at:`${TODAY.getFullYear()}-${String(TODAY.getMonth()+1).padStart(2,'0')}-${String(TODAY.getDate()).padStart(2,'0')}`,st:'応募済み'}]));draw()},1200)}
+ setTimeout(()=>{going.delete(c.name);localStorage.setItem(KEY,JSON.stringify([...saved(),{name:c.name,org:c.org,dl:c.dl,at:`${TODAY.getFullYear()}-${String(TODAY.getMonth()+1).padStart(2,'0')}-${String(TODAY.getDate()).padStart(2,'0')}`,st:'Bot待ち'}]));draw()},1200)}
 function about(){const d=$('#about');
  d.innerHTML=`<div class="in"><div class="top"><img src="img/icon.png" alt=""><h2 id="ab-h">応募さんについて</h2></div>
 <p>懸賞の申し込みを代わりにこなす係です。</p><ul><li>懸賞の候補を集めて、規約を読んで応募してよいかを判定する</li><li>登録プロフィールだけで申し込めるものは、GOで申し込む</li><li>結果待ちと当選品の受け取り期限を見張る</li></ul>

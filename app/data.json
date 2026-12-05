@@ -1,12 +1,41 @@
 {
  "_": "応募さん 本番データ。差し替えはこのファイルだけ。rule: ok=規約OK / un=未確認 / ng=禁止。lv: auto=完全自動 / semi=半自動 / off=対象外。GOが出るのは lv=auto かつ rule=ok だけ",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "cap": 50,
- "applied": [],
+ "applied": [
+  {
+   "name": "博多和牛のステーキが当たる！クイズキャンペーン",
+   "org": "博多和牛販売促進協議会",
+   "dl": "2026-12-31",
+   "at": "2026-12-06",
+   "st": "応募済み"
+  },
+  {
+   "name": "クリスマスにおもちゃが届く！サンタプレゼント",
+   "org": "東京玩具人形協同組合",
+   "dl": "2026-12-13",
+   "at": "2026-12-06",
+   "st": "応募済み"
+  },
+  {
+   "name": "マリンフード 毎月のプレゼント（12月）",
+   "org": "マリンフード",
+   "dl": "2026-12-24",
+   "at": "2026-12-06",
+   "st": "応募済み"
+  },
+  {
+   "name": "すき焼のたれ＆しゃぶしゃぶ プレゼント",
+   "org": "モランボン",
+   "dl": "2027-01-05",
+   "at": "2026-12-06",
+   "st": "応募済み"
+  }
+ ],
  "won": [],
  "bot": {
-  "on": false,
-  "note": "Bot本体へ反映待ち（試験運用の開始前）"
+  "on": true,
+  "note": "2026-12-06 初回実行：4件応募完了・7件は追加の入力が要るか規約NGで見送り"
  },
  "profile": [
   [
@@ -255,9 +284,10 @@
    "org": "セメダイン",
    "dl": "2027-01-18",
    "how": "Webフォーム（購入不要）",
-   "rule": "ok",
+   "rule": "ng",
    "lv": "auto",
-   "url": "https://www.cemedine.co.jp/special/corp/campaign/c88.html"
+   "url": "https://www.cemedine.co.jp/special/corp/campaign/c88.html",
+   "need": "年齢が必須・規約で自動プログラムでの応募を禁止・CAPTCHAあり"
   },
   {
    "name": "周年お祝い SUPER抽選会",
@@ -265,8 +295,9 @@
    "dl": "2027-02-28",
    "how": "Webフォーム（購入不要）",
    "rule": "ok",
-   "lv": "auto",
-   "url": "https://mcdm.ent.mb.softbank.jp/promo/721810"
+   "lv": "semi",
+   "url": "https://mcdm.ent.mb.softbank.jp/promo/721810",
+   "need": "携帯会社・機種・世帯構成など本人の回答が必須"
   },
   {
    "name": "マリンフード 毎月のプレゼント（12月）",
@@ -292,8 +323,9 @@
    "dl": "2026-12-31",
    "how": "Webフォーム（購入不要）",
    "rule": "ok",
-   "lv": "auto",
-   "url": "https://ss.nmai.org/enquete_pre_0812.html"
+   "lv": "semi",
+   "url": "https://ss.nmai.org/enquete_pre_0812.html",
+   "need": "年齢が必須"
   },
   {
    "name": "万歩計の山佐 今月のアンケート（12月）",
@@ -301,8 +333,9 @@
    "dl": "2027-01-04",
    "how": "Webフォーム（購入不要）",
    "rule": "ok",
-   "lv": "auto",
-   "url": "https://forms.gle/j6u9fzeGUxHDFoCP8"
+   "lv": "semi",
+   "url": "https://forms.gle/j6u9fzeGUxHDFoCP8",
+   "need": "性別・年齢が必須"
   },
   {
    "name": "日本ハムふるさと納税 12月プレゼント",
@@ -370,8 +403,9 @@
    "dl": "2026-12-23",
    "how": "Webフォーム（購入不要）",
    "rule": "ok",
-   "lv": "auto",
-   "url": "https://pro.form-mailer.jp/fms/78a648d6358611"
+   "lv": "semi",
+   "url": "https://pro.form-mailer.jp/fms/78a648d6358611",
+   "need": "職業・性別・年齢・応援メッセージが必須"
   },
   {
    "name": "中央区ブランドプレゼント 三井記念美術館ペア鑑賞券",
@@ -379,8 +413,9 @@
    "dl": "2026-12-19",
    "how": "Webフォーム（購入不要）",
    "rule": "ok",
-   "lv": "auto",
-   "url": "https://www.tokyochuo.net/news/present/entry/entry02_mitsui.html"
+   "lv": "semi",
+   "url": "https://www.tokyochuo.net/news/present/entry/entry02_mitsui.html",
+   "need": "性別・年齢の入力欄あり（性別は初期値が男性）"
   },
   {
    "name": "ゆたか倶楽部 今月のプレゼント（12月）",
@@ -388,8 +423,9 @@
    "dl": "2026-12-25",
    "how": "Webフォーム（購入不要）",
    "rule": "ok",
-   "lv": "auto",
-   "url": "https://reg18.smp.ne.jp/regist/is?SMPFORM=nimc-mbsbla-3042692b096823618bb6d1530d764f5f"
+   "lv": "semi",
+   "url": "https://reg18.smp.ne.jp/regist/is?SMPFORM=nimc-mbsbla-3042692b096823618bb6d1530d764f5f",
+   "need": "性別・職業が必須"
   },
   {
    "name": "Coke ON サンリオキャラクターズキャンペーン",
