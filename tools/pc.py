@@ -160,6 +160,7 @@ A.append((5, '表形式', '締切・残り日数・主催・応募方法・自�
 .tbl th:first-child,.tbl td:first-child{padding-left:0}.tbl th:last-child,.tbl td:last-child{padding-right:0;text-align:right}
 .tbl .dt0{white-space:nowrap}.tbl .dt0 small{font-size:12px;color:var(--sub);margin-left:4px}
 .tbl .dn{display:inline-block;min-width:56px;text-align:center;border:2px solid var(--ink);font:900 15px/1.2 Archivo;padding:4px 6px}.tbl .dn.hot{background:var(--ink);color:#fff}
+.tbl .hw{white-space:nowrap}.tbl .hw small{display:block;font-size:12px;color:var(--sub)}
 .tbl .nm{font-weight:700;line-height:1.45;width:25%}.tbl .nm .nt{display:block;color:var(--r);font-size:12px}
 .tbl .tg{margin:0;flex-wrap:nowrap}.tbl .tg i{white-space:nowrap}.tbl .nd{color:var(--sub);font-size:13px}
 .tbl tr.r-ng{opacity:.55}.tbl tr.r-ng .nm{text-decoration:line-through}
@@ -170,7 +171,7 @@ return `<div class="kb"><div><span>応募</span><b class="num">${ap}<small>/${D.
 <div class="rs"><span>規約</span><b>OK<i>${cnt('ok')}</i>未確認<i>${cnt('un')}</i>禁止<i>${cnt('ng')}</i></b></div><div class="bt"><span>Bot</span><b><span class="dot${D.bot.on?' on':''}"></span> ${D.bot.on?'稼働中':'停止中'}</b><span style="font-weight:400">${esc(D.bot.note)}</span></div></div>
 <div class="bar"><h3>候補 ${l.length}件・締切が近い順（締切を過ぎたものは除く）</h3>${allGo()}</div>
 <table class="tbl"><thead><tr><th>締切</th><th>残り</th><th>候補名</th><th>主催</th><th>応募方法</th><th>自動度</th><th>規約</th><th>要るもの</th><th>アクション</th></tr></thead><tbody>
-${l.map(c=>{const d=day(c.dl);return `<tr class="r-${c.rule}"><td class="dt0 num">${md(c.dl)}<small>${wd(c.dl)}</small></td><td><span class="dn${d<=3?' hot':''}">${d===0?'今日':'D-'+d}</span></td><td class="nm">${esc(c.name)}${c.note?`<span class="nt">${esc(c.note)}</span>`:''}</td><td>${esc(c.org)}</td><td>${esc(c.how)}</td>
+${l.map(c=>{const d=day(c.dl);return `<tr class="r-${c.rule}"><td class="dt0 num">${md(c.dl)}<small>${wd(c.dl)}</small></td><td><span class="dn${d<=3?' hot':''}">${d===0?'今日':'D-'+d}</span></td><td class="nm">${esc(c.name)}${c.note?`<span class="nt">${esc(c.note)}</span>`:''}</td><td>${esc(c.org)}</td><td class="hw">${esc(c.how).replace(/（(.+)）$/,'<small>$1</small>')}</td>
 <td><p class="tg"><i class="lv-${c.lv}">${LV[c.lv]}</i></p></td><td><p class="tg"><i class="ru-${c.rule}">${RULE[c.rule]}</i></p></td><td class="nd">${c.need?esc(c.need):'—'}</td><td>${act(c)}</td></tr>`}).join('')}</tbody></table>`};
 '''))
 
