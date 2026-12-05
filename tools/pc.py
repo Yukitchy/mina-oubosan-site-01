@@ -57,7 +57,7 @@ A.append((1, 'カードグリッド', '上段に締切カウントダウンの�
 .kp>div{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--sub)}.kp>div>span{display:block;font-weight:700}
 .kp b{display:block;font:900 28px/1.2 Archivo;color:var(--ink)}.kp b small{font-size:13px;font-weight:700;color:var(--sub);margin-left:2px}
 .kp .rs b{font-size:15px;font-weight:700;margin-top:6px}.kp .rs i{font:900 18px Archivo;font-style:normal;margin:0 8px 0 2px}
-.kp .bt b{font-size:15px;font-weight:700;margin-top:8px;display:flex;align-items:center;gap:8px}.kp .bt small{display:block;margin:0;font-weight:400}
+.kp .bt b{font-size:15px;font-weight:700;margin-top:8px;display:flex;align-items:center;gap:8px}.kp .bt small{display:block;margin:0;font-weight:400;font-size:12px}
 .g1{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:8px}
 .g1 .dl{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:12px;align-items:start;padding:16px;border:2px solid var(--ink)}
 .g1 .dl .d{width:auto;justify-self:start;display:flex;gap:8px;align-items:baseline;padding:4px 10px}
