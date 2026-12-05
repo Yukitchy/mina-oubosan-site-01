@@ -36,7 +36,7 @@ function DASH(){const ok=C.filter(c=>c.rule==='ok'&&live(c)&&!isApplied(c)).sort
  const hero=x?`<section class="cd"><p>応募できる候補で いちばん近い締切</p><div class="big num">${d===0?'今日<small>締切</small>':d+'<small>日</small>'}</div><h2>${esc(x.name)}</h2><p class="s">${esc(x.org)}・${esc(x.how)}・締切 ${md(x.dl)}</p>
  ${canGo(x)?`<button class="hgo" data-go="${C.indexOf(x)}">GO この候補に申し込む</button>`:going.has(x.name)?'<button class="hgo" disabled>申し込み中…</button>':`<button class="hgo" disabled>素材待ち：${esc(x.need||'')}</button>`}</section>`
  :'<section class="cd"><p>応募できる候補はいまありません</p><h2>規約の確認が済むと、ここに締切がいちばん近い1件が出ます</h2></section>';
- return `<header class="hd"><img class="logo" src="img/lockup.png" alt="応募さん" width="119" height="34"><small>${TODAY.getMonth()+1}/${TODAY.getDate()} ${'日月火水木金土'[TODAY.getDay()]}</small><button class="help" data-about aria-label="このサービスについて">?</button></header>
+ return `<header class="hd"><img class="logo" src="img/lockup.png" alt="応募さん" width="119" height="34"><small>${TODAY.getMonth()+1}/${TODAY.getDate()} ${'日月火水木金土'[TODAY.getDay()]}</small><button class="help reload" data-reload aria-label="最新に更新"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M18.5 3.5v4h-4"/></svg></button><button class="help" data-about aria-label="このサービスについて">?</button></header>
 ${hero}${allGo()}
 <section class="sec"><h3>締切が近い順（規約で禁止のものは除く）</h3>${list.map(row).join('')}</section>
 <div class="stat"><span>応募 <b>${ap}</b>/${D.cap}</span><span>候補 <b>${C.length}</b></span><span>OK ${cnt('ok')}・禁止 ${cnt('ng')}・未確認 ${cnt('un')}</span></div>
@@ -70,7 +70,9 @@ function about(){const d=$('#about');
 <p>懸賞の申し込みを代わりにこなす係です。</p><ul><li>懸賞の候補を集めて、規約を読んで応募してよいかを判定する</li><li>登録プロフィールだけで申し込めるものは、GOで申し込む</li><li>結果待ちと当選品の受け取り期限を見張る</li></ul>
 <h3>線引き</h3><div class="rule">規約で自動応募が禁止されているものには、絶対に応募しません。<br>試験運用の上限は${D.cap}件です。</div>
 <button class="close" data-close>閉じる</button></div>`;d.showModal()}
+const reload=()=>{document.body.classList.add('rl');Promise.all(['./','app.js','app.css','data.json'].map(u=>fetch(u,{cache:'reload'}).catch(()=>0))).finally(()=>location.replace(location.pathname+'?r='+Date.now()+location.hash))}; // キャッシュを取り直してから読み込み直す
 document.addEventListener('click',e=>{const g=k=>e.target.closest('['+k+']');let b;
+ if(g('data-reload'))return reload();
  if(g('data-about'))return about();
  if(g('data-close')||e.target===$('#about'))return $('#about').close();
  if(b=g('data-go'))return apply1(C[b.dataset.go]);
