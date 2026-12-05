@@ -47,3 +47,14 @@ h2,h3{margin:0}h2,.m b{word-break:auto-phrase;text-wrap:pretty}button{font:inher
 @media (min-width:600px){#about{margin:auto}}
 
 .reload svg{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.reload+.help{margin-left:-4px}.rl .reload svg{animation:rl .8s linear infinite}@keyframes rl{to{transform:rotate(360deg)}}
+
+/* 設定タブ 応募用プロフィール（端末保存） */
+.pf h3{display:flex;align-items:baseline;gap:10px}.pf .pc{font-size:12px;font-weight:700;letter-spacing:0;color:var(--r)}
+.pv{margin:6px 0 4px;padding:10px 12px;border:1.5px solid var(--ink);font-size:13px;line-height:1.6}
+.fr{align-items:flex-start}.fr .k{padding-top:9px;position:relative}
+.fr.miss .k::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--r);margin-left:6px;vertical-align:2px}
+.fr.miss .k{color:var(--ink);font-weight:700}
+.fr input,.fr select,.fr textarea{width:100%;min-height:40px;border:1.5px solid var(--line);border-radius:0;background:#fff;color:var(--ink);font:16px/1.5 "Noto Sans JP",sans-serif;padding:7px 10px}
+.fr textarea{resize:vertical}.fr input:focus,.fr select:focus,.fr textarea:focus{outline:none;border-color:var(--ink)}
+.fr .ao{display:block;padding:9px 0;font-size:15px}.fr.miss .ao{font-size:13px;color:var(--sub)}
+.cp{display:block;width:100%;margin-top:16px;border:0;background:var(--ink);color:#fff;font-weight:900;font-size:15px;padding:13px;min-height:44px}.cp.ok{background:var(--r)}

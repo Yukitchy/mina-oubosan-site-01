@@ -44,6 +44,28 @@ ${hero}${allGo()}
 <div class="bot"><span class="dot${D.bot.on?' on':''}"></span>Bot ${D.bot.on?'稼働中':'停止中'}・${esc(D.bot.note)}</div>`}
 const SEC=[['go','GO対象（完全自動・規約OK）',c=>c.lv==='auto'&&c.rule==='ok','いまは0件です。Botが登録プロフィールだけで申し込みまで完結できる候補が見つかると、ここに並びます。'],
  ['semi','素材待ち（半自動・規約OK）',c=>c.lv==='semi'&&c.rule==='ok'],['un','規約を確認中（確認が済むまでGOは出ません）',c=>c.rule==='un'],['ng','対象外（規約で自動応募が禁止）',c=>c.rule==='ng']];
+// 設定タブの応募用プロフィール。個人情報なので端末の localStorage だけに置く（送信・data.json 混入は禁止）
+const PK='oubosan-profile',pf=()=>JSON.parse(localStorage.getItem(PK)||'{}');
+const PF=[['name','氏名','autocomplete="name"'],['kana','ふりがな'],['sex','性別','sel:男性,女性,回答しない'],['birth','生年月日','type="date" autocomplete="bday"'],['age','年齢','auto'],['gen','年代','auto'],
+ ['zip','郵便番号','inputmode="numeric" autocomplete="postal-code" placeholder="123-4567"'],['addr','住所','autocomplete="street-address"'],['tel','電話番号','type="tel" autocomplete="tel"'],['mail','メールアドレス','type="email" autocomplete="email"'],
+ ['job','職業','list="pf-job"'],['work','屋号・勤務先'],['carrier','携帯会社','list="pf-car"'],['msg','応援メッセージ（定型文）','area'],['memo','自由メモ','area']];
+const ageOf=b=>{if(!b)return '';const [y,m,d]=b.split('-').map(Number);let a=TODAY.getFullYear()-y;if(TODAY.getMonth()+1<m||(TODAY.getMonth()+1===m&&TODAY.getDate()<d))a--;return a>=0&&a<130?a:''};
+const pfVal=(k,o=pf())=>{const a=ageOf(o.birth);return k==='age'?(a===''?'':a+'歳'):k==='gen'?(a===''?'':Math.floor(a/10)*10+'代'):(o[k]||'').trim()};
+function pfRow([k,l,a='']){const v=esc(pf()[k]||''),id='pf-'+k;
+ const f=a==='auto'?`<output id="${id}" class="ao">${esc(pfVal(k))||'生年月日から自動で入ります'}</output>`
+ :a==='area'?`<textarea id="${id}" data-pf="${k}" rows="3">${v}</textarea>`
+ :a.startsWith('sel:')?`<select id="${id}" data-pf="${k}"><option value="">選んでください</option>${a.slice(4).split(',').map(o=>`<option${o===pf()[k]?' selected':''}>${o}</option>`).join('')}</select>`
+ :`<input id="${id}" data-pf="${k}" value="${v}" ${a}>`;
+ return `<div class="row kv fr${pfVal(k)?'':' miss'}" data-row="${k}"><label class="k" for="${id}">${l}</label><div class="m">${f}</div></div>`}
+const pfLists='<datalist id="pf-job"><option>会社員<option>自営業<option>経営者・役員<option>公務員<option>パート・アルバイト<option>学生<option>専業主婦・主夫<option>無職<option>その他</datalist><datalist id="pf-car"><option>docomo<option>au<option>SoftBank<option>楽天モバイル<option>ahamo<option>povo<option>LINEMO<option>UQ mobile<option>Y!mobile<option>その他</datalist>';
+function pfMark(){const o=pf();let n=0;PF.forEach(([k])=>{const v=pfVal(k,o),r=document.querySelector(`[data-row=${k}]`);if(!v)n++;if(!r)return;r.classList.toggle('miss',!v);const out=r.querySelector('output');if(out)out.textContent=v||'生年月日から自動で入ります'});
+ const e=$('#pf-n');if(e)e.textContent=n?`未入力 ${n}/${PF.length}`:'すべて入力済み'}
+const pfText=()=>{const o=pf();return PF.map(([k,l])=>`${l}：${pfVal(k,o)||'（未入力）'}`).join('\n')};
+async function pfCopy(){const t=pfText(),m=$('#pf-out'),b=$('[data-copy]');
+ try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove()}
+ b.textContent='コピーしました';b.classList.add('ok');m.textContent=`${PF.length}項目をコピーしました（未入力 ${PF.filter(([k])=>!pfVal(k)).length}件）。チャットに貼り付けてください。`;
+ clearTimeout(pfCopy.t);pfCopy.t=setTimeout(()=>{b.textContent='プロフィールをコピー';b.classList.remove('ok')},2000)}
+document.addEventListener('input',e=>{const k=e.target.dataset&&e.target.dataset.pf;if(!k)return;const o=pf();o[k]=e.target.value;localStorage.setItem(PK,JSON.stringify(o));pfMark()});
 const V={
 cand:()=>{const n=k=>C.filter(SEC.find(s=>s[0]===k)[2]).length;
  return `<h2 class="ttl">候補</h2><p class="lead">候補 ${C.length}件・規約 OK ${C.filter(c=>c.rule==='ok').length}／禁止 ${C.filter(c=>c.rule==='ng').length}／未確認 ${C.filter(c=>c.rule==='un').length}</p>${allGo()}
@@ -56,13 +78,16 @@ won:()=>`<h2 class="ttl">当選品</h2><p class="lead">当選 ${D.won.length}件
 <section class="sec"><h3>注文期限のある当選品</h3><p class="empty">期限つきの当選品はありません。</p></section>
 <section class="sec"><h3>受け取り状況</h3><p class="empty">当選すると、受け取り済み／注文が必要／発送待ち で並びます。</p></section>`,
 set:()=>`<h2 class="ttl">設定</h2>
-<section class="sec"><h3>応募用プロフィール</h3>${D.profile.map(([k,v])=>`<div class="row kv"><span class="k">${esc(k)}</span><span class="m">${esc(v)}</span></div>`).join('')}<p class="note">住所と電話番号はこのページには載せません。Bot本体が別の場所から読みます。</p></section>
+<section class="sec pf"><h3>応募用プロフィール <span class="pc" id="pf-n"></span></h3>
+<p class="pv">ここに入れた内容は<b>この端末のブラウザ（localStorage）だけ</b>に保存します。サーバーへの送信・公開リポジトリや data.json への書き込みはしません。</p>
+${PF.map(pfRow).join('')}
+<button class="cp" data-copy>プロフィールをコピー</button><p class="note" id="pf-out" aria-live="polite">項目名：値 の形でコピーします。チャットに貼って渡してください。</p></section>
 <section class="sec"><h3>応募ルール</h3><div class="row kv"><span class="k">上限件数</span><span class="m"><b class="num">${D.cap}</b>件（試験運用）</span></div>
 <div class="row kv"><span class="k">自動で申し込む</span><span class="m">完全自動 かつ 規約OK の候補だけ</span></div>
 <div class="row kv"><span class="k">規約が未確認</span><span class="m">確認が済むまで申し込まない</span></div></section>
 <section class="sec"><h3>線引き</h3><div class="line"><div class="do"><b>応募さんがやること</b><ul><li>懸賞の候補を集めて規約を読む</li><li>完全自動で申し込めるものはGOで申し込む</li><li>結果待ちと当選品の期限を見張る</li></ul></div>
 <div class="dont"><b>やらないこと</b><ul><li>規約で自動応募が禁止されているものへの応募</li><li>上限${D.cap}件を超える応募</li><li>レシートやコードの代わりになるものの作成</li></ul></div></div></section>`};
-function draw(){const m=$('#main');m.dataset.tab=tab;m.innerHTML=tab==='dash'?DASH():V[tab]()}
+function draw(){const m=$('#main');m.dataset.tab=tab;m.innerHTML=tab==='dash'?DASH():V[tab]();if(tab==='set'){m.insertAdjacentHTML('beforeend',pfLists);pfMark()}}
 function go(t){tab=t;document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.t===t?'page':'false'));draw();scrollTo(0,0);history.replaceState(0,'','#'+t)}
 function apply1(c){if(!canGo(c))return;going.add(c.name);draw();
  setTimeout(()=>{going.delete(c.name);localStorage.setItem(KEY,JSON.stringify([...saved(),{name:c.name,org:c.org,dl:c.dl,at:`${TODAY.getFullYear()}-${String(TODAY.getMonth()+1).padStart(2,'0')}-${String(TODAY.getDate()).padStart(2,'0')}`,st:'Bot待ち'}]));draw()},1200)}
@@ -74,6 +99,7 @@ function about(){const d=$('#about');
 const reload=()=>{document.body.classList.add('rl');Promise.all(['./','app.js','app.css','data.json'].map(u=>fetch(u,{cache:'reload'}).catch(()=>0))).finally(()=>location.replace(location.pathname+'?r='+Date.now()+location.hash))}; // キャッシュを取り直してから読み込み直す
 document.addEventListener('click',e=>{const g=k=>e.target.closest('['+k+']');let b;
  if(g('data-reload'))return reload();
+ if(g('data-copy'))return pfCopy();
  if(g('data-about'))return about();
  if(g('data-close')||e.target===$('#about'))return $('#about').close();
  if(b=g('data-go'))return apply1(C[b.dataset.go]);
