@@ -1,0 +1,75 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex">
+<base href="../../app/"><title>案2 リスト＋詳細ペイン | 応募さん PC表示</title><meta name="theme-color" content="#ffffff"><link rel="icon" href="img/fav32.png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"><style>@media (min-width:1024px){
+#main{padding:32px 40px 72px}
+#nav{overflow:visible;gap:0}
+#nav .nr{display:flex;align-items:center;gap:12px}
+#nav .nd{font-size:13px;font-weight:700}
+#nav .nr .help{display:grid;min-height:32px;width:32px;padding:0;opacity:1;border:2px solid var(--ink);color:var(--ink);font:900 16px/1 Archivo}
+#nav .nr svg{width:16px;height:16px}
+#nav .nlg{display:block;height:34px;width:auto}
+.ttl{padding-top:0}
+.cd{margin:0;padding:32px 36px;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"p p" "big h2" "big s" "big b";column-gap:40px;align-content:start}
+.cd>p:first-child{grid-area:p;font-size:14px}.cd .big{grid-area:big;margin-top:6px}.cd h2{grid-area:h2;align-self:end;font-size:26px}.cd .s{grid-area:s;align-self:start;font-size:14px}
+.cd .hgo{grid-area:b;width:fit-content;padding:13px 28px;margin-top:16px}
+.cd:not(:has(.big)) h2{grid-area:auto;grid-column:1/-1}
+.seg{margin:14px 0 0;padding:0;flex-wrap:wrap}
+main[data-tab=cand] .sec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;align-content:start}
+main[data-tab=cand] .sec>h3,main[data-tab=cand] .sec>.empty{grid-column:1/-1}
+main[data-tab=cand] .auto{max-width:560px}
+main[data-tab=apply]>*,main[data-tab=won]>*,main[data-tab=set]>*{max-width:720px}
+main[data-tab=apply] .flow{max-width:560px}
+
+#nav{position:fixed;top:0;left:0;bottom:0;right:auto;width:232px;max-width:none;margin:0;display:flex;flex-direction:column;align-items:stretch;padding:32px 0 24px;background:#fff;color:var(--ink);border-right:2px solid var(--ink)}
+#nav .nlg{margin:0 24px 32px}
+#nav button[data-t]{flex-direction:row;justify-content:flex-start;gap:12px;min-height:52px;padding:0 24px;font-size:15px;letter-spacing:0}
+#nav [aria-current=page]{box-shadow:inset 4px 0 0 var(--r)}
+#nav .nr{margin-top:auto;padding:0 24px}
+#main{margin:0 0 0 232px;max-width:1320px}
+
+.sp{display:grid;grid-template-columns:400px minmax(0,1fr);gap:56px;align-items:start}
+.lp .auto{padding:0 0 16px}.lp .auto small{display:none}
+.lp .sec{margin-top:18px}
+.li{cursor:pointer}.li .dl{padding:12px 12px 12px 14px;gap:12px}
+.li.on{background:var(--line);box-shadow:inset 4px 0 0 var(--r)}
+.li .tg,.li .go,.li .st{display:none}
+.dt{position:sticky;top:32px}
+.dt .cd{grid-template-areas:"p p" "big h2" "big s";padding:32px 36px}.dt .cd .big{font-size:128px}.dt .cd h2{font-size:28px}
+.dt .row.kv .k{width:140px}.dt .row.kv .m b{font-size:17px}.dt .row.kv .m{font-size:15px}
+.dt .why{margin:16px 0 0;font-size:14px}
+.dt .dact{margin-top:20px}.dt .dact .go{min-height:56px;min-width:240px;font-size:18px}.dt .dact .st{display:inline-block;text-align:left;font-size:14px;padding:12px 0}
+.dt .stat{margin-top:32px}
+}</style></head><body>
+<main id="main"></main><nav id="nav" aria-label="メニュー"></nav><dialog id="about" aria-labelledby="ab-h"></dialog>
+<script src="app.js"></script><script>
+history.replaceState=((r)=>(a,b,u)=>r(a,b,location.pathname+u))(history.replaceState.bind(history));
+(()=>{const MQ='(min-width:1024px)';if(!matchMedia(MQ).matches)return;matchMedia(MQ).addEventListener('change',()=>location.reload());
+const WD='日月火水木金土',srt=a=>a.slice().sort((a,b)=>a.dl.localeCompare(b.dl)),wd=s=>{const[y,m,d]=s.split('-').map(Number);return WD[new Date(y,m-1,d).getDay()]};
+const near=()=>srt(C.filter(c=>c.rule==='ok'&&live(c)&&!isApplied(c)))[0],shown=()=>srt(C.filter(c=>c.rule!=='ng'&&live(c))),cnt=k=>C.filter(c=>c.rule===k).length;
+const hero=x=>{const d=x&&day(x.dl);return x?`<section class="cd"><p>応募できる候補で いちばん近い締切</p><div class="big num">${d===0?'今日<small>締切</small>':d+'<small>日</small>'}</div><h2>${esc(x.name)}</h2><p class="s">${esc(x.org)}・${esc(x.how)}・締切 ${md(x.dl)}</p>
+${canGo(x)?`<button class="hgo" data-go="${C.indexOf(x)}">GO この候補に申し込む</button>`:going.has(x.name)?'<button class="hgo" disabled>申し込み中…</button>':`<button class="hgo" disabled>素材待ち：${esc(x.need||'')}</button>`}</section>`
+ :'<section class="cd"><p>応募できる候補はいまありません</p><h2>規約の確認が済むと、ここに締切がいちばん近い1件が出ます</h2></section>'};
+const deco=()=>{const n=$('#nav');if(n.querySelector('.nr'))return;
+ n.insertAdjacentHTML('afterbegin','<img class="nlg" src="img/lockup.png" alt="応募さん" width="119" height="34">');
+ n.insertAdjacentHTML('beforeend',`<div class="nr"><span class="nd">${TODAY.getMonth()+1}/${TODAY.getDate()} ${WD[TODAY.getDay()]}</span><button class="help reload" data-reload aria-label="最新に更新"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M18.5 3.5v4h-4"/></svg></button><button class="help" data-about aria-label="このサービスについて">?</button></div>`)};
+const d0=draw;draw=function(){d0();deco()};
+
+let sel=null;
+const why=c=>canGo(c)?'完全自動かつ規約OK。GOで申し込めます。':c.rule==='ng'?'規約で自動応募が禁止されています。':c.rule==='un'?'規約の確認が済むまでGOは出ません。':isApplied(c)?'応募済みです。':'半自動：要るものが揃うまでGOは出ません。';
+const detail=c=>{const d=day(c.dl);return `<section class="cd"><p>${c===near()?'応募できる候補で いちばん近い締切':'この候補の締切まで'}</p><div class="big num">${d===0?'今日<small>締切</small>':d+'<small>日</small>'}</div><h2>${esc(c.name)}</h2><p class="s">締切 ${md(c.dl)}（${wd(c.dl)}）</p></section>
+<div class="row kv"><span class="k">主催</span><span class="m"><b>${esc(c.org)}</b></span></div><div class="row kv"><span class="k">応募方法</span><span class="m"><b>${esc(c.how)}</b></span></div>
+<div class="row kv"><span class="k">要るもの</span><span class="m"><b>${c.need?esc(c.need):'なし'}</b></span></div>
+<div class="row kv"><span class="k">規約</span><span class="m"><b>${RULE[c.rule]}</b></span></div><div class="row kv"><span class="k">自動度</span><span class="m"><b>${LV[c.lv]}</b></span></div>
+${c.note?`<div class="row kv"><span class="k">メモ</span><span class="m"><b>${esc(c.note)}</b></span></div>`:''}
+<p class="why">${why(c)}</p><div class="dact">${act(c)}</div>`};
+const foot=()=>`<div class="stat"><span>応募 <b>${applied().length}</b>/${D.cap}</span><span>候補 <b>${C.length}</b></span><span>OK ${cnt('ok')}・禁止 ${cnt('ng')}・未確認 ${cnt('un')}</span></div>
+<div class="bot"><span class="dot${D.bot.on?' on':''}"></span>Bot ${D.bot.on?'稼働中':'停止中'}・${esc(D.bot.note)}</div>`;
+DASH=()=>{const l=shown(),x=near()||l[0];if(!l.some(c=>c.name===sel))sel=x&&x.name;const c=l.find(c=>c.name===sel);
+return `<div class="sp"><div class="lp">${allGo()}<section class="sec"><h3>締切が近い順（規約で禁止のものは除く）</h3>${l.map(c=>`<div class="li${c.name===sel?' on':''}" data-sel="${C.indexOf(c)}">${row(c)}</div>`).join('')}</section></div>
+<div class="dt">${c?detail(c):'<p class="empty">応募できる候補はいまありません</p>'}${foot()}</div></div>`};
+document.addEventListener('click',e=>{const l=e.target.closest('[data-sel]');if(!l||e.target.closest('button'))return;const c=C[l.dataset.sel];sel=c.name;
+ document.querySelectorAll('.li').forEach(x=>x.classList.toggle('on',x===l));$('.dt').innerHTML=detail(c)+foot()});
+
+})();
+</script></body></html>

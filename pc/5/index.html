@@ -1,0 +1,71 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex">
+<base href="../../app/"><title>案5 表形式 | 応募さん PC表示</title><meta name="theme-color" content="#ffffff"><link rel="icon" href="img/fav32.png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"><style>@media (min-width:1024px){
+#main{padding:32px 40px 72px}
+#nav{overflow:visible;gap:0}
+#nav .nr{display:flex;align-items:center;gap:12px}
+#nav .nd{font-size:13px;font-weight:700}
+#nav .nr .help{display:grid;min-height:32px;width:32px;padding:0;opacity:1;border:2px solid var(--ink);color:var(--ink);font:900 16px/1 Archivo}
+#nav .nr svg{width:16px;height:16px}
+#nav .nlg{display:block;height:34px;width:auto}
+.ttl{padding-top:0}
+.cd{margin:0;padding:32px 36px;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"p p" "big h2" "big s" "big b";column-gap:40px;align-content:start}
+.cd>p:first-child{grid-area:p;font-size:14px}.cd .big{grid-area:big;margin-top:6px}.cd h2{grid-area:h2;align-self:end;font-size:26px}.cd .s{grid-area:s;align-self:start;font-size:14px}
+.cd .hgo{grid-area:b;width:fit-content;padding:13px 28px;margin-top:16px}
+.cd:not(:has(.big)) h2{grid-area:auto;grid-column:1/-1}
+.seg{margin:14px 0 0;padding:0;flex-wrap:wrap}
+main[data-tab=cand] .sec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;align-content:start}
+main[data-tab=cand] .sec>h3,main[data-tab=cand] .sec>.empty{grid-column:1/-1}
+main[data-tab=cand] .auto{max-width:560px}
+main[data-tab=apply]>*,main[data-tab=won]>*,main[data-tab=set]>*{max-width:720px}
+main[data-tab=apply] .flow{max-width:560px}
+
+body{display:flex;flex-direction:column;min-height:100vh}
+#nav{position:static;order:-1;display:flex;align-items:stretch;max-width:none;margin:0;padding:0 max(40px,calc((100vw - 1440px)/2 + 40px));background:#fff;color:var(--ink);border-bottom:2px solid var(--ink)}
+#nav .nlg{align-self:center;margin-right:40px}
+#nav button{flex-direction:row;gap:8px;min-height:64px;padding:0 20px;font-size:14px;letter-spacing:0}
+#nav button[data-t]{box-shadow:none}#nav [aria-current=page]{box-shadow:inset 0 -4px 0 var(--r)}
+#nav .nr{margin-left:auto}
+#main{width:100%;max-width:1440px;margin:0 auto}
+
+.kb{display:grid;grid-template-columns:1fr 1fr 2fr 2fr;border:2px solid var(--ink)}
+.kb>div{padding:10px 16px;border-left:1px solid var(--line);display:flex;align-items:baseline;gap:12px;font-size:13px;color:var(--sub);min-height:56px}.kb>div:first-child{border-left:0}
+.kb>div>span{font-weight:700;white-space:nowrap}.kb b{font:900 24px/1 Archivo;color:var(--ink)}.kb b small{font-size:13px;color:var(--sub);margin-left:2px}
+.kb .rs i{font:900 16px Archivo;font-style:normal;color:var(--ink);margin:0 10px 0 3px}.kb .bt{align-items:center;flex-wrap:wrap;gap:4px 10px}.kb .bt b{font:700 14px "Noto Sans JP"}
+.bar{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;margin-top:28px}.bar h3{margin:0;font-size:13px}.bar .auto{border:0;padding:0;width:460px;gap:4px 16px}.bar .auto small{display:none}
+.tbl{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+.tbl th{position:sticky;top:0;background:#fff;text-align:left;font-size:12px;font-weight:700;color:var(--sub);letter-spacing:.06em;padding:10px 12px;border-bottom:2px solid var(--ink);white-space:nowrap}
+.tbl td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl th:first-child,.tbl td:first-child{padding-left:0}.tbl th:last-child,.tbl td:last-child{padding-right:0;text-align:right}
+.tbl .dt0{white-space:nowrap}.tbl .dt0 small{font-size:12px;color:var(--sub);margin-left:4px}
+.tbl .dn{display:inline-block;min-width:56px;text-align:center;border:2px solid var(--ink);font:900 15px/1.2 Archivo;padding:4px 6px}.tbl .dn.hot{background:var(--ink);color:#fff}
+.tbl .nm{font-weight:700;line-height:1.45;width:25%}.tbl .nm .nt{display:block;color:var(--r);font-size:12px}
+.tbl .tg{margin:0;flex-wrap:nowrap}.tbl .tg i{white-space:nowrap}.tbl .nd{color:var(--sub);font-size:13px}
+.tbl tr.r-ng{opacity:.55}.tbl tr.r-ng .nm{text-decoration:line-through}
+.tbl .go{min-height:36px;min-width:64px;font-size:15px}.tbl .st{display:inline-block;min-width:0;text-align:right}
+}</style></head><body>
+<main id="main"></main><nav id="nav" aria-label="メニュー"></nav><dialog id="about" aria-labelledby="ab-h"></dialog>
+<script src="app.js"></script><script>
+history.replaceState=((r)=>(a,b,u)=>r(a,b,location.pathname+u))(history.replaceState.bind(history));
+(()=>{const MQ='(min-width:1024px)';if(!matchMedia(MQ).matches)return;matchMedia(MQ).addEventListener('change',()=>location.reload());
+const WD='日月火水木金土',srt=a=>a.slice().sort((a,b)=>a.dl.localeCompare(b.dl)),wd=s=>{const[y,m,d]=s.split('-').map(Number);return WD[new Date(y,m-1,d).getDay()]};
+const near=()=>srt(C.filter(c=>c.rule==='ok'&&live(c)&&!isApplied(c)))[0],shown=()=>srt(C.filter(c=>c.rule!=='ng'&&live(c))),cnt=k=>C.filter(c=>c.rule===k).length;
+const hero=x=>{const d=x&&day(x.dl);return x?`<section class="cd"><p>応募できる候補で いちばん近い締切</p><div class="big num">${d===0?'今日<small>締切</small>':d+'<small>日</small>'}</div><h2>${esc(x.name)}</h2><p class="s">${esc(x.org)}・${esc(x.how)}・締切 ${md(x.dl)}</p>
+${canGo(x)?`<button class="hgo" data-go="${C.indexOf(x)}">GO この候補に申し込む</button>`:going.has(x.name)?'<button class="hgo" disabled>申し込み中…</button>':`<button class="hgo" disabled>素材待ち：${esc(x.need||'')}</button>`}</section>`
+ :'<section class="cd"><p>応募できる候補はいまありません</p><h2>規約の確認が済むと、ここに締切がいちばん近い1件が出ます</h2></section>'};
+const deco=()=>{const n=$('#nav');if(n.querySelector('.nr'))return;
+ n.insertAdjacentHTML('afterbegin','<img class="nlg" src="img/lockup.png" alt="応募さん" width="119" height="34">');
+ n.insertAdjacentHTML('beforeend',`<div class="nr"><span class="nd">${TODAY.getMonth()+1}/${TODAY.getDate()} ${WD[TODAY.getDay()]}</span><button class="help reload" data-reload aria-label="最新に更新"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M18.5 3.5v4h-4"/></svg></button><button class="help" data-about aria-label="このサービスについて">?</button></div>`)};
+const d0=draw;draw=function(){d0();deco()};
+
+DASH=()=>{const l=srt(C.filter(live)),ap=applied().length;
+return `<div class="kb"><div><span>応募</span><b class="num">${ap}<small>/${D.cap}</small></b></div><div><span>候補</span><b class="num">${C.length}<small>件</small></b></div>
+<div class="rs"><span>規約</span><b>OK<i>${cnt('ok')}</i>未確認<i>${cnt('un')}</i>禁止<i>${cnt('ng')}</i></b></div><div class="bt"><span>Bot</span><b><span class="dot${D.bot.on?' on':''}"></span> ${D.bot.on?'稼働中':'停止中'}</b><span style="font-weight:400">${esc(D.bot.note)}</span></div></div>
+<div class="bar"><h3>候補 ${l.length}件・締切が近い順（締切を過ぎたものは除く）</h3>${allGo()}</div>
+<table class="tbl"><thead><tr><th>締切</th><th>残り</th><th>候補名</th><th>主催</th><th>応募方法</th><th>自動度</th><th>規約</th><th>要るもの</th><th>アクション</th></tr></thead><tbody>
+${l.map(c=>{const d=day(c.dl);return `<tr class="r-${c.rule}"><td class="dt0 num">${md(c.dl)}<small>${wd(c.dl)}</small></td><td><span class="dn${d<=3?' hot':''}">${d===0?'今日':'D-'+d}</span></td><td class="nm">${esc(c.name)}${c.note?`<span class="nt">${esc(c.note)}</span>`:''}</td><td>${esc(c.org)}</td><td>${esc(c.how)}</td>
+<td><p class="tg"><i class="lv-${c.lv}">${LV[c.lv]}</i></p></td><td><p class="tg"><i class="ru-${c.rule}">${RULE[c.rule]}</i></p></td><td class="nd">${c.need?esc(c.need):'—'}</td><td>${act(c)}</td></tr>`}).join('')}</tbody></table>`};
+
+})();
+</script></body></html>
