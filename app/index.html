@@ -20,7 +20,7 @@
 main[data-tab=cand] .sec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;align-content:start}
 main[data-tab=cand] .sec>h3,main[data-tab=cand] .sec>.empty{grid-column:1/-1}
 main[data-tab=cand] .auto{max-width:560px}
-main[data-tab=apply]>*,main[data-tab=won]>*,main[data-tab=set]>*{max-width:720px}
+main[data-tab=apply]>*,main[data-tab=won]>*,main[data-tab=q]>*,main[data-tab=set]>*{max-width:720px}
 main[data-tab=apply] .flow{max-width:560px}
 
 body{display:flex;flex-direction:column;min-height:100vh}
@@ -29,6 +29,7 @@ body{display:flex;flex-direction:column;min-height:100vh}
 #nav button{flex-direction:row;gap:8px;min-height:64px;padding:0 20px;font-size:14px;letter-spacing:0}
 #nav button[data-t]{box-shadow:none}#nav [aria-current=page]{box-shadow:inset 0 -4px 0 var(--r)}
 #nav .nr{margin-left:auto}
+#nav .bd{position:static;margin-left:-2px}
 #main{width:100%;max-width:1440px;margin:0 auto}
 
 .top1{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:stretch}
