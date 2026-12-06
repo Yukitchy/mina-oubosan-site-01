@@ -1,0 +1,50 @@
+<!doctype html><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+:root{--r:#C4021C;--ink:#221916;--sub:#6E655F}
+body{width:1200px;height:630px;overflow:hidden;position:relative;font-family:Archivo,"Noto Sans JP",sans-serif;color:var(--ink);background:#FAF7F2}
+.l{position:absolute;left:72px;top:0;bottom:0;width:520px;display:flex;flex-direction:column;justify-content:center}
+.logo{width:400px;display:block;margin-left:-6px}
+h1{font-size:50px;font-weight:900;line-height:1.32;letter-spacing:.01em;margin-top:40px}
+ul{list-style:none;padding:0;margin-top:32px;display:grid;gap:16px}
+li{font-size:24px;font-weight:700;display:flex;align-items:center;gap:14px}
+li:before{content:"";width:28px;height:28px;border-radius:50%;flex:none;background:var(--r) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.shot{position:absolute;overflow:hidden;background:#fff;border-radius:28px;box-shadow:0 2px 6px rgba(34,25,22,.08),0 24px 56px rgba(34,25,22,.18)}
+.shot img{display:block;width:100%}
+.p{position:absolute;inset:0}
+.flow{display:flex;gap:8px;margin-top:28px;font-size:18px;font-weight:700}
+.flow span{border:2px solid var(--ink);border-radius:8px;padding:6px 12px}
+.flow i{font-style:normal;color:var(--sub);align-self:center}
+/* 1 食べメモ直系 */
+.n1 .shot{width:400px;height:560px;left:690px;top:42px;transform:rotate(-4deg)}
+/* 2 赤パネル */
+.n2{background:#fff}.n2 .p{left:auto;width:500px;background:var(--r)}
+.n2 .l{width:560px}
+.n2 .shot{width:360px;height:640px;left:770px;top:60px;transform:rotate(-5deg);border:10px solid var(--ink);border-radius:44px}
+/* 3 2画面重ね */
+.n3{background:#F4EFEA}
+.n3 .logo{width:460px}.n3 h1{font-size:42px;margin-top:36px}
+.n3 .shot{width:330px;height:620px;transform:rotate(-6deg)}
+.n3 .a{left:640px;top:70px}.n3 .b{left:850px;top:20px}
+/* 4 情報多め */
+.n4{background:#fff}.n4 .logo{width:330px}
+.n4 h1{font-size:44px;margin-top:30px}.n4 ul{margin-top:24px;gap:12px}.n4 li{font-size:22px}
+.n4 .shot{width:390px;height:640px;left:735px;top:50px;transform:rotate(3deg);border:1px solid #EEE7E1}
+/* 5 クローズアップ */
+.n5{background:#fff}.n5 .logo{width:430px}
+.n5 h1{font-size:44px}
+.n5 .shot{width:620px;height:760px;left:640px;top:60px;transform:rotate(-3deg);border-radius:32px}
+</style>
+<body><div class="p"></div><div class="l"><img class="logo" src="../app/img/lockup.png" alt=""><h1></h1><ul></ul></div>
+<script>
+const n=+location.hash.slice(1)||1;document.body.className='n'+n;
+const H='懸賞の候補集めから<br>応募までおまかせ';
+const C=['懸賞の候補を毎日あつめる','規約を読んで応募できるか判定','申し込める分はまとめて応募'];
+const S={1:['dash'],2:['dash'],3:['dash','cand'],4:['cand'],5:['dash']}[n];
+const P={1:[H,C],2:[H,C],3:['懸賞の応募をまかせる係',[]],4:[H,[...C,'当選品と受け取り期限を管理']],5:[H,[]]}[n];
+document.querySelector('h1').innerHTML=P[0];document.querySelector('ul').innerHTML=P[1].map(c=>`<li>${c}</li>`).join('');
+if(n==4)document.querySelector('ul').insertAdjacentHTML('afterend','');
+S.forEach((s,i)=>document.body.insertAdjacentHTML('beforeend',`<div class="shot ${'ab'[i]}"><img src="src/${s}.png"></div>`));
+if(n==3)document.body.append(document.querySelector('.shot.a'));
+</script>
