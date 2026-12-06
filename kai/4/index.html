@@ -1,0 +1,38 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../../app/img/fav32.png"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="../shared/base.css">
+<title>案4 棚 | 応募さん かいどき寄せ</title><style>
+.shelf{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,42%);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -16px;padding:0 16px 4px;scroll-padding:0 16px}
+.shelf::-webkit-scrollbar{display:none}
+@media(min-width:700px){.shelf{grid-auto-columns:200px}}
+.sc{scroll-snap-align:start;min-width:0}
+.sc .th{position:relative;aspect-ratio:4/5;border-radius:12px;background:var(--tile);padding:12px;display:flex;flex-direction:column}
+.sc .th .nm{font-size:14px;-webkit-line-clamp:4;margin-top:auto}
+.sc .th .top{display:flex;justify-content:space-between;align-items:baseline}
+.sc .th .top b{font:800 34px/1 Archivo,sans-serif}.sc .th .top b small{font:700 13px "Hiragino Sans",sans-serif;margin-left:1px}
+.sc .th.u .top b{color:var(--r)}.sc .th .today{font-size:20px;font-weight:900;color:var(--r)}
+.sc .meta{margin-top:8px}.sc .ft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;margin-top:4px}
+.sc.done .th{opacity:.5}
+.sh{margin-top:30px}
+.hi{margin-top:18px;border-radius:14px;padding:20px;background:var(--tile);display:grid;grid-template-columns:1fr auto;align-items:end;gap:6px 12px;text-decoration:none}
+.hi span{font-size:12px;font-weight:700;color:var(--sub)}.hi b{grid-column:1;font:900 52px/1 Archivo,sans-serif;color:var(--r)}.hi p{grid-column:1;font-size:13px;font-weight:700}
+.hi .btn{grid-row:2/4;grid-column:2}
+.lst .rw{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.lst .rw .nm{-webkit-line-clamp:1}
+</style></head><body><script src="../shared/core.js"></script><script>
+const {E,md,wd,day,ck,open,memo,lvTag,ruleTag,MAN,mDone,chips,fl,stat,isApplied,canGo}=K;
+const sc=(c,ft)=>{const d=day(c.dl);return `<article class="sc${c.url&&mDone(c)?' done':''}"><div class="th${d<=1?' u':''}"><div class="top">${d===0?'<span class="today">今日まで</span>':`<b>${d}<small>日</small></b>`}<span class="meta" style="margin:0">${md(c.dl)}</span></div><h3 class="nm">${E(c.name)}</h3></div><p class="meta">${E(c.org)}</p>${memo(c)?`<p class="memo">${E(memo(c))}</p>`:''}<div class="ft">${ft||lvTag(c)+ruleTag(c)}</div></article>`};
+const shelf=(t,l,f,href)=>l.length?`<h2 class="sh">${t} <small>${l.length}</small>${href?`<a class="more arw" href="${href}">すべて</a>`:''}</h2><div class="shelf">${l.map(f).join('')}</div>`:'';
+const L=f=>K.C.filter(c=>K.live(c)&&f(c)).sort(K.byDl);
+K.start({
+dash:()=>{const s=stat(),m=MAN();
+ return `<a class="hi" href="#man"><span>きょう手で片付ける分</span><b>${s.man}</b><p>件・いちばん近い締切 ${m.todo[0]?md(m.todo[0].dl):'—'}</p><span class="btn k arw">手動応募へ</span></a>
+<p class="sum"><span><b>${s.go}</b>自動で申込</span><span><b>${s.ap}</b>応募済み</span><span><b>${s.q}</b>質問</span></p>
+${shelf('手で応募',m.todo.slice(0,8),c=>sc(c),'#man')}${shelf('自動で申込',L(canGo),c=>sc(c),'#cand')}${shelf('規約を確認中',L(c=>c.rule==='un'),c=>sc(c),'#cand')}`},
+cand:()=>chips()+(K.fl().length?['auto','semi','off'].map(v=>shelf(K.LV[v],fl().filter(c=>c.lv===v),c=>sc(c))).join(''):'<p class="empty">この条件の候補はありません</p>'),
+man:()=>{const {todo,done}=MAN();const by=n=>todo.filter(c=>n?day(c.dl)<=7:day(c.dl)>7);return `<p class="sum"><span class="k"><b>${todo.length}</b>残り</span><span><b>${done.length}</b>応募した</span></p>
+${shelf('7日以内',by(1),c=>sc(c,open(c,'開く')+ck(c,'済み')))}${shelf('それより先',by(0),c=>sc(c,open(c,'開く')+ck(c,'済み')))}${shelf('応募した',done,c=>sc(c,ck(c,'済み')))}`},
+apply:()=>{const a=K.D.applied.slice().sort((x,y)=>y.at.localeCompare(x.at));return `<p class="sum"><span><b>${a.length}</b>応募済み</span><span><b>${K.D.won.length}</b>当選</span></p>
+<h2 class="sh">当選 <small>${K.D.won.length}</small></h2><p class="lead">まだありません。当たるとここに棚ができます。</p>
+<h2 class="sh">応募済み <small>${a.length}</small></h2><div class="lst">${a.map(x=>`<div class="rw"><div style="min-width:0"><h3 class="nm">${E(x.name)}</h3><p class="meta">${E(x.org)}・${md(x.at)}に応募</p></div><span class="tag">${E(x.st)}</span></div>`).join('')}</div>`}
+});
+</script></body></html>

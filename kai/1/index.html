@@ -1,0 +1,31 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../../app/img/fav32.png"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="../shared/base.css">
+<title>案1 札グリッド | 応募さん かいどき寄せ</title><style>
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:28px 18px}}@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{min-width:0}
+.th{position:relative;aspect-ratio:1;border-radius:10px;background:var(--tile);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px}
+.th b{font:800 56px/1 Archivo,sans-serif;letter-spacing:-.02em}.th b small{font:700 15px "Hiragino Sans",sans-serif;margin-left:2px}
+.th .dt{font:700 12px Archivo,sans-serif;color:var(--sub)}
+.th.u b{color:var(--r)}.th .today{font-size:30px;font-weight:900;color:var(--r)}
+.th .tl{position:absolute;left:10px;top:10px}
+.th .ok{position:absolute;right:10px;top:10px}
+.card .meta{margin-top:9px}.card .nm{min-height:2.9em}
+.card .ft{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:6px;min-height:40px}
+.card.done .th{opacity:.5}
+.ap .th b{font-size:30px}
+</style></head><body><script src="../shared/core.js"></script><script>
+const {E,md,wd,day,leftH,ck,open,memo,lvTag,ruleTag,MAN,mDone,chips,fl,stat,canGo,isApplied}=K;
+const th=(c,x='')=>{const d=day(c.dl);return `<div class="th${d<=1?' u':''}">${x}${d===0?'<span class="today">今日まで</span>':`<b>${d}<small>日</small></b>`}<span class="dt">${md(c.dl)} ${wd(c.dl)} 締切</span></div>`};
+const card=(c,ft)=>`<article class="card${mDone(c)&&c.url?' done':''}">${th(c,`<span class="tl">${lvTag(c)}</span>`)}<p class="meta">${E(c.org)}・${E(c.how)}</p><h3 class="nm">${E(c.name)}</h3>${memo(c)?`<p class="memo">${E(memo(c))}</p>`:''}<div class="ft">${ft||ruleTag(c)}</div></article>`;
+K.start({
+dash:()=>{const s=stat(),near=K.C.filter(c=>K.live(c)&&c.rule!=='ng'&&!isApplied(c)).sort(K.byDl).slice(0,8);
+ return `<p class="sum"><span class="k"><b>${s.man}</b>手で応募</span><span><b>${s.go}</b>自動で申込</span><span><b>${s.ap}</b>応募済み</span><span><b>${s.q}</b>質問</span></p>
+<h2 class="sh">締切が近い<a class="more arw" href="#cand">すべて</a></h2><div class="grid">${near.map(c=>card(c)).join('')}</div>`},
+cand:()=>{const l=fl();return chips()+`<div class="grid" style="margin-top:14px">${l.length?l.map(c=>card(c)).join(''):'<p class="empty">この条件の候補はありません</p>'}</div>`},
+man:()=>{const {todo,done}=MAN();return `<p class="sum"><span class="k"><b>${todo.length}</b>残り</span><span><b>${done.length}</b>応募した</span></p><p class="lead">reCAPTCHA などで自動では申し込めない分。フォームを開いて応募したらチェック。</p>
+<div class="grid" style="margin-top:18px">${todo.map(c=>card(c,open(c,'開く')+ck(c,'済み'))).join('')}</div>${done.length?`<h2 class="sh">応募した <small>${done.length}</small></h2><div class="grid">${done.map(c=>card(c,ck(c,'済み'))).join('')}</div>`:''}`},
+apply:()=>{const a=K.D.applied.slice().sort((x,y)=>y.at.localeCompare(x.at));return `<p class="sum"><span><b>${a.length}</b>応募済み</span><span><b>${K.D.won.length}</b>当選</span><span><b>${K.D.cap}</b>上限</span></p>
+<div class="grid ap" style="margin-top:18px">${a.map(x=>`<article class="card"><div class="th"><b>${md(x.at)}</b><span class="dt">に応募・結果 ${md(x.dl)}〆後</span></div><p class="meta">${E(x.org)}</p><h3 class="nm">${E(x.name)}</h3><div class="ft"><span class="tag">${E(x.st)}</span></div></article>`).join('')}</div>`}
+});
+</script></body></html>

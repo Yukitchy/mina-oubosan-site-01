@@ -1,0 +1,73 @@
+/* かいどき3番の言語を応募さんへ: 白地・墨の文字・暖かい灰の札・Archivoの数字・赤は文字と線と小札だけ */
+:root{--ink:#221916;--sub:#6E655F;--line:#EEE7E1;--tile:#F5F2EE;--r:#C4021C;--r-l:#FBEDEE;--max:1120px;--tabh:64px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:#fff;line-height:1.55;-webkit-text-size-adjust:100%;padding-bottom:calc(var(--tabh) + 40px + env(safe-area-inset-bottom))}
+button,input,textarea{font:inherit;color:inherit}a{color:inherit}
+.arw{display:inline-flex;align-items:center;gap:6px}
+.num{font-family:Archivo,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+/* ヘッダー */
+.hd{display:flex;align-items:center;gap:10px;padding-top:18px;padding-bottom:4px}
+.hd img{width:30px;height:30px;display:block}
+.hd h1{font-size:22px;font-weight:900;letter-spacing:.04em}
+.hd .gear{margin-left:auto;width:40px;height:40px;display:grid;place-items:center;border:0;background:none;cursor:pointer;color:var(--sub);border-radius:50%}
+.hd .gear[aria-current]{color:var(--ink);background:var(--tile)}
+.hd .gear svg{width:22px;height:22px}
+.sum{display:flex;gap:18px;margin-top:12px;font-size:12px;color:var(--sub);font-weight:700;flex-wrap:wrap}
+.sum b{font:800 24px/1 Archivo,sans-serif;color:var(--ink);margin-right:4px}.sum .k b{color:var(--r)}
+.lead{font-size:13px;color:var(--sub);margin-top:6px}
+h2.sh{font-size:15px;font-weight:800;margin:28px 0 12px;display:flex;align-items:baseline;gap:8px}
+h2.sh small{font:700 13px Archivo,sans-serif;color:var(--sub)}
+h2.sh .more{margin-left:auto;font-size:12px;font-weight:700;color:var(--sub);text-decoration:none;cursor:pointer}
+/* チップ（押したら墨） */
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:14px 0 4px}.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;font-size:13px;font-weight:600;border:1px solid var(--line);background:#fff;border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip .cn{font:700 12px Archivo,sans-serif;opacity:.65}
+/* 小札・状態 */
+.tag{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;color:var(--sub);white-space:nowrap}
+.tag.r{color:var(--r)}
+.tag.box{border:1px solid currentColor;border-radius:4px;padding:1px 6px;line-height:1.5}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--line);display:inline-block}.dot.r{background:var(--r)}.dot.k{background:var(--ink)}
+.left{font:800 13px Archivo,sans-serif;color:var(--sub)}.left.u{color:var(--r)}
+.meta{font-size:12px;color:var(--sub);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nm{font-size:13px;font-weight:700;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.memo{font-size:12px;font-weight:700;color:var(--sub)}body[data-tab=man] .memo{color:var(--r)}
+/* 操作: 赤のベタ塗りは使わない。主ボタンは墨の線、リンクは矢印つき文字 */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 14px;border:1.5px solid var(--ink);border-radius:999px;background:#fff;font-size:13px;font-weight:700;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn.k{background:var(--ink);color:#fff}
+.btn:disabled{border-color:var(--line);color:var(--sub);cursor:default}
+.arw::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:rotate(45deg)}
+.ck{display:inline-flex;align-items:center;gap:8px;min-height:40px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.ck input{appearance:none;-webkit-appearance:none;flex:none;width:22px;height:22px;border:1.5px solid var(--ink);border-radius:6px;background:#fff;cursor:pointer;display:grid;place-items:center}
+.ck input:checked{background:var(--ink)}.ck input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg)}
+.ck input:disabled{opacity:.4}
+.done{opacity:.45}
+.empty{padding:40px 0;text-align:center;color:var(--sub);font-size:14px}
+:focus-visible{outline:2px solid var(--r);outline-offset:2px}
+/* 質問 */
+.qa{padding:18px 0;border-bottom:1px solid var(--line)}
+.qa .f{font-size:12px;color:var(--sub);font-weight:600}
+.qa h3{font-size:15px;font-weight:700;line-height:1.6;margin:4px 0 12px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt span{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:600;cursor:pointer}
+.opt input:checked+span{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.opt input:checked+span::before{content:"✓";margin-right:6px;font-weight:800;color:var(--r)}
+.opt input:focus-visible+span{outline:2px solid var(--r);outline-offset:2px}
+.qa textarea{width:100%;margin-top:10px;min-height:64px;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;resize:vertical}
+.qa.cl{opacity:.5}
+/* 設定 */
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}
+.kv dt{font-size:12px;color:var(--sub);font-weight:700;padding-top:2px}.kv dd{font-weight:600;overflow-wrap:anywhere}
+/* 下固定メニュー（かいどきと同じ: 白・細線・中央だけ丸く浮かせる） */
+.tabs{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:10}
+.tabs .in{max-width:560px;margin:0 auto;height:var(--tabh);display:grid;grid-template-columns:repeat(5,1fr);align-items:center}
+.tabs a{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px;font-weight:600;color:var(--sub);cursor:pointer;user-select:none;text-decoration:none}
+.tabs a svg{width:24px;height:24px}
+.tabs a[aria-current]{color:var(--ink)}
+.tabs a[aria-current] span{font-weight:800}
+.bd{position:absolute;top:-4px;left:calc(50% + 6px);min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:#fff;color:var(--r);border:1.5px solid var(--r);font:800 12px/15px Archivo,sans-serif;text-align:center}
+/* 中央の手動応募だけ墨の丸を浮かせる（かいどきの＋と同じ位置）。赤は件数の小札だけ */
+.tabs .c svg{width:56px;height:56px;padding:14px;margin-top:-30px;border-radius:50%;border:4px solid #fff;background:var(--ink);color:#fff;box-shadow:0 6px 16px rgba(34,25,22,.22)}
+.tabs .c .bd{top:-30px;left:calc(50% + 14px)}
