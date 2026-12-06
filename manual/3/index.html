@@ -1,0 +1,115 @@
+<!doctype html><html lang="ja"><head><base href="../../app/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex">
+<title>案3 締切でまとめる | 応募さん 手動応募タブ</title><meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="応募さん"><meta property="og:description" content="懸賞の候補集めと規約チェック、自動で申し込めるものの申し込み、結果待ちと当選品の管理"><meta property="og:image" content="https://yukitchy.github.io/mina-oubosan-site-01/app/img/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/fav32.png"><link rel="apple-touch-icon" href="img/fav180.png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"><style>/* PC表示 = PC5案の案1カードグリッド（1024px以上だけ） */@media (min-width:1024px){
+#main{padding:32px 40px 72px}
+#nav{overflow:visible;gap:0}
+#nav .nr{display:flex;align-items:center;gap:12px}
+#nav .nd{font-size:13px;font-weight:700}
+#nav .nr .help{display:grid;min-height:32px;width:32px;padding:0;opacity:1;border:2px solid var(--ink);color:var(--ink);font:900 16px/1 Archivo}
+#nav .nr svg{width:16px;height:16px}
+#nav .nlg{display:block;height:34px;width:auto}
+.ttl{padding-top:0}
+.cd{margin:0;padding:32px 36px;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"p p" "big h2" "big s" "big b";column-gap:40px;align-content:start}
+.cd>p:first-child{grid-area:p;font-size:14px}.cd .big{grid-area:big;margin-top:6px}.cd h2{grid-area:h2;align-self:end;font-size:26px}.cd .s{grid-area:s;align-self:start;font-size:14px}
+.cd .hgo{grid-area:b;width:fit-content;padding:13px 28px;margin-top:16px}
+.cd:not(:has(.big)) h2{grid-area:auto;grid-column:1/-1}
+.seg{margin:14px 0 0;padding:0;flex-wrap:wrap}
+main[data-tab=cand] .sec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;align-content:start}
+main[data-tab=cand] .sec>h3,main[data-tab=cand] .sec>.empty{grid-column:1/-1}
+main[data-tab=cand] .auto{max-width:560px}
+main[data-tab=apply]>*,main[data-tab=won]>*,main[data-tab=q]>*,main[data-tab=set]>*{max-width:720px}
+main[data-tab=apply] .flow{max-width:560px}
+
+body{display:flex;flex-direction:column;min-height:100vh}
+#nav{position:static;order:-1;display:flex;align-items:stretch;max-width:none;margin:0;padding:0 max(40px,calc((100vw - 1440px)/2 + 40px));background:#fff;color:var(--ink);border-bottom:2px solid var(--ink)}
+#nav .nlg{align-self:center;margin-right:40px}
+#nav button{flex-direction:row;gap:8px;min-height:64px;padding:0 20px;font-size:14px;letter-spacing:0}
+#nav button[data-t]{box-shadow:none}#nav [aria-current=page]{box-shadow:inset 0 -4px 0 var(--r)}
+#nav .nr{margin-left:auto}
+#nav .bd{position:static;margin-left:-2px}
+#main{width:100%;max-width:1440px;margin:0 auto}
+
+.top1{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:stretch}
+.top1 .cd{align-content:center}.top1 .cd .big{font-size:120px}
+.rt{display:flex;flex-direction:column}
+.rt .auto{padding:0 0 20px}.rt .auto b{font-size:56px}.rt .auto p{font-size:14px}.rt .auto small{font-size:12px}
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-top:auto}
+.kp>div{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--sub)}.kp>div>span{display:block;font-weight:700}
+.kp b{display:block;font:900 28px/1.2 Archivo;color:var(--ink)}.kp b small{font-size:13px;font-weight:700;color:var(--sub);margin-left:2px}
+.kp .rs b{font-size:15px;font-weight:700;margin-top:6px}.kp .rs i{font:900 18px Archivo;font-style:normal;margin:0 8px 0 2px}
+.kp .bt b{font-size:15px;font-weight:700;margin-top:8px;display:flex;align-items:center;gap:8px}.kp .bt small{display:block;margin:0;font-weight:400;font-size:12px}
+.g1{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:8px}
+.g1 .dl{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:12px;align-items:start;padding:16px;border:2px solid var(--ink)}
+.g1 .dl .d{width:auto;justify-self:start;display:flex;gap:8px;align-items:baseline;padding:4px 10px}
+.g1 .dl .d small{display:inline}
+.g1 .dl .m b{font-size:16px}
+.g1 .dl .go{width:100%}.g1 .dl .st{text-align:left;min-width:0;padding-top:10px;border-top:1px solid var(--line)}
+}</style><style>
+@media (max-width:1023px){#nav{grid-template-columns:auto repeat(6,1fr)}}
+.ck{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.ck input{appearance:none;-webkit-appearance:none;margin:0;flex:none;width:26px;height:26px;border:2px solid var(--ink);background:#fff;cursor:pointer}
+.ck input:checked{background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='square'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/18px no-repeat}
+.ck input:focus-visible,.fm:focus-visible{outline:3px solid var(--gd);outline-offset:2px}
+.fm{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 14px;background:var(--r);color:#fff;font-weight:900;font-size:14px;text-decoration:none;white-space:nowrap}
+.fm::after{content:"";width:9px;height:9px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);margin-left:2px}
+.mm{color:var(--r);font-size:12px;font-weight:700;line-height:1.5}
+.dn .fm{background:transparent;color:var(--sub);border:1.5px solid var(--line)}
+
+.bk{margin-top:22px}.bk>h3{display:flex;align-items:baseline;gap:8px;font-size:15px;font-weight:900;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.bk>h3 small{font:900 15px Archivo;color:var(--sub)}.bk.hot>h3{color:var(--r);border-color:var(--r)}
+.c3{display:grid;grid-template-rows:auto 1fr auto;gap:6px;padding:14px 0;border-bottom:1px solid var(--line)}
+.c3 .t{display:flex;align-items:baseline;gap:8px;font-size:12px;font-weight:700;color:var(--sub)}.c3 .t b{font:900 22px/1 Archivo;color:var(--ink)}.bk.hot .c3 .t b{color:var(--r)}
+.c3 h4{margin:0;font-size:15px;line-height:1.45;word-break:auto-phrase}.c3 h4 small{display:block;font-size:12px;font-weight:400;color:var(--sub)}
+.c3 .f{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bk.dn{opacity:.5}
+@media (min-width:1024px){.bk .gr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}}
+</style></head><body>
+<main id="main"></main><nav id="nav" aria-label="メニュー"></nav>
+<dialog id="about" aria-labelledby="ab-h"></dialog>
+<script src="app.js"></script><script>
+history.replaceState=((r)=>(a,b,u)=>r(a,b,location.pathname+u))(history.replaceState.bind(history));
+if(!location.hash)history.replaceState(0,'','#man');
+TABS.splice(3,0,['man','手動応募']);
+I.man='<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>';
+// 応募したチェックは端末の localStorage だけ（data.json の need が「応募済み」で始まるものは最初から済み扱い）
+const MK='oubosan-manual',mget=()=>JSON.parse(localStorage.getItem(MK)||'{}');
+const mDone=c=>!!mget()[c.name]||/^応募済み/.test(c.need||'');
+// ponytail: data.json に賞品・応募者の欄がまだ無いので JAしまねだけボード内で補う。本実装で data.json に prize/who を足す
+const MEMO={'JAしまね 懸賞生活（12月）原木乾椎茸':'icchan のみ・1回まで'};
+const memo=c=>MEMO[c.name]||(c.need&&!/^応募済み|reCAPTCHA/.test(c.need)?c.need:''); // 全件共通の理由（reCAPTCHA）は出さず、その件だけの注意を赤で出す
+// 手で応募する分 = 半自動・応募フォームのURLあり・締切内。締切が近い順、済みは下へ
+const MAN=()=>{const l=C.filter(c=>c.lv==='semi'&&c.url&&live(c)).sort((a,b)=>a.dl.localeCompare(b.dl));return{todo:l.filter(c=>!mDone(c)),done:l.filter(mDone)}};
+const WDN='日月火水木金土',wdn=s=>{const[y,m,d]=s.split('-').map(Number);return WDN[new Date(y,m-1,d).getDay()]};
+const left=c=>{const d=day(c.dl);return d===0?'今日まで':'あと'+d+'日'};
+const fm=(c,t='フォームを開く')=>`<a class="fm" href="${esc(c.url)}" target="_blank" rel="noopener">${t}</a>`;
+const ck=(c,t='応募した')=>`<label class="ck"><input type="checkbox" data-man="${C.indexOf(c)}"${mDone(c)?' checked':''}${/^応募済み/.test(c.need||'')?' disabled':''}><span>${t}</span></label>`;
+document.addEventListener('change',e=>{const i=e.target.dataset&&e.target.dataset.man;if(i==null)return;const o=mget(),n=C[i].name;
+ if(e.target.checked)o[n]=TODAY.toISOString().slice(0,10);else delete o[n];localStorage.setItem(MK,JSON.stringify(o));draw()});
+
+const c3=c=>`<div class="c3"><div class="t"><b>${day(c.dl)===0?'今日':'D-'+day(c.dl)}</b>${md(c.dl)}（${wdn(c.dl)}）締切</div><h4>${esc(c.name)}<small>${esc(c.org)}</small>${memo(c)?`<span class="mm">${esc(memo(c))}</span>`:''}</h4><div class="f">${fm(c)}${ck(c)}</div></div>`;
+const BK=[['3日以内',0,3],['1週間以内',4,7],['2週間以内',8,14],['それ以降',15,1e4]];
+V.man=()=>{const{todo,done}=MAN();return `<h2 class="ttl">手動応募</h2><p class="lead">reCAPTCHA などで自動では申し込めない分です。残り ${todo.length}件・応募した ${done.length}件</p>
+${BK.map(([h,a,b],i)=>{const r=todo.filter(c=>day(c.dl)>=a&&day(c.dl)<=b);return r.length?`<section class="bk${i===0?' hot':''}"><h3>${h}<small>${r.length}</small></h3><div class="gr">${r.map(c3).join('')}</div></section>`:''}).join('')||'<p class="empty">手で応募する分は全部済みました</p>'}
+${done.length?`<section class="bk dn"><h3>応募した<small>${done.length}</small></h3><div class="gr">${done.map(c3).join('')}</div></section>`:''}`};
+</script><script>
+(()=>{const MQ='(min-width:1024px)';if(!matchMedia(MQ).matches)return;matchMedia(MQ).addEventListener('change',()=>location.reload());
+const WD='日月火水木金土',srt=a=>a.slice().sort((a,b)=>a.dl.localeCompare(b.dl)),wd=s=>{const[y,m,d]=s.split('-').map(Number);return WD[new Date(y,m-1,d).getDay()]};
+const near=()=>srt(C.filter(c=>c.rule==='ok'&&live(c)&&!isApplied(c)))[0],shown=()=>srt(C.filter(c=>c.rule!=='ng'&&live(c))),cnt=k=>C.filter(c=>c.rule===k).length;
+const hero=x=>{const d=x&&day(x.dl);return x?`<section class="cd"><p>応募できる候補で いちばん近い締切</p><div class="big num">${d===0?'今日<small>締切</small>':d+'<small>日</small>'}</div><h2>${esc(x.name)}</h2><p class="s">${esc(x.org)}・${esc(x.how)}・締切 ${md(x.dl)}</p>
+${canGo(x)?`<button class="hgo" data-go="${C.indexOf(x)}">GO この候補に申し込む</button>`:going.has(x.name)?'<button class="hgo" disabled>申し込み中…</button>':`<button class="hgo" disabled>素材待ち：${esc(x.need||'')}</button>`}</section>`
+ :'<section class="cd"><p>応募できる候補はいまありません</p><h2>規約の確認が済むと、ここに締切がいちばん近い1件が出ます</h2></section>'};
+const deco=()=>{const n=$('#nav');if(n.querySelector('.nr'))return;
+ n.insertAdjacentHTML('afterbegin','<img class="nlg" src="img/lockup.png" alt="応募さん" width="119" height="34">');
+ n.insertAdjacentHTML('beforeend',`<div class="nr"><span class="nd">${TODAY.getMonth()+1}/${TODAY.getDate()} ${WD[TODAY.getDay()]}</span><button class="help reload" data-reload aria-label="最新に更新"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M18.5 3.5v4h-4"/></svg></button><button class="help" data-about aria-label="このサービスについて">?</button></div>`)};
+const d0=draw;draw=function(){d0();deco()};
+
+DASH=()=>{const x=near(),ap=applied().length;
+return `<div class="top1">${hero(x)}<div class="rt">${allGo()}<div class="kp"><div><span>応募</span><b class="num">${ap}<small>/${D.cap}件</small></b></div><div><span>候補</span><b class="num">${C.length}<small>件</small></b></div>
+<div class="rs"><span>規約</span><b>OK<i>${cnt('ok')}</i>未確認<i>${cnt('un')}</i>禁止<i>${cnt('ng')}</i></b></div><div class="bt"><span>Bot</span><b><span class="dot${D.bot.on?' on':''}"></span>${D.bot.on?'稼働中':'停止中'}</b><small>${esc(D.bot.note)}</small></div></div></div></div>
+<section class="sec"><h3>締切が近い順（規約で禁止のものは除く）</h3><div class="g1">${shown().map(row).join('')}</div></section>`};
+
+})();
+</script></body></html>
