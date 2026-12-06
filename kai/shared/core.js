@@ -44,7 +44,7 @@ ${q.closed?'':`<textarea data-qt="${q.id}" placeholder="自由欄（あれば）
 const setV=()=>`<h2 class="sh">応募に使う情報</h2>${D.profile.map(([k,v])=>`<dl class="kv"><dt>${E(k)}</dt><dd>${E(v)}</dd></dl>`).join('')}
 <h2 class="sh">Bot</h2><dl class="kv"><dt>状態</dt><dd><span class="dot ${D.bot.on?'r':''}"></span> ${D.bot.on?'稼働中':'停止中'}</dd></dl><dl class="kv"><dt>メモ</dt><dd>${E(D.bot.note)}</dd></dl>
 <dl class="kv"><dt>応募の上限</dt><dd class="num">${D.cap}件</dd></dl><dl class="kv"><dt>データ更新</dt><dd class="num">${md(D.updated)}</dd></dl>`;
-function draw(){const t=(location.hash.slice(1)||'dash');const tab=TT[t]?t:'dash';
+function draw(){if(!D)return;const t=(location.hash.slice(1)||'dash');const tab=TT[t]?t:'dash';
  document.body.dataset.tab=tab;
  $('#main').innerHTML=hd(tab)+`<div class="pg">${(tab==='q'?qV:tab==='set'?setV:V[tab])()}</div>`;
  $$('.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.t===tab));
