@@ -45,7 +45,7 @@ ${hero}${allGo()}
 <div class="bot"><span class="dot${D.bot.on?' on':''}"></span>Bot ${D.bot.on?'稼働中':'停止中'}・${esc(D.bot.note)}</div>`}
 const SEC=[['go','GO対象（完全自動・規約OK）',c=>c.lv==='auto'&&c.rule==='ok','いまは0件です。Botが登録プロフィールだけで申し込みまで完結できる候補が見つかると、ここに並びます。'],
  ['semi','素材待ち（半自動・規約OK）',c=>c.lv==='semi'&&c.rule==='ok'],['un','規約を確認中（確認が済むまでGOは出ません）',c=>c.rule==='un'],['ng','対象外（規約で自動応募が禁止）',c=>c.rule==='ng']];
-// 設定タブの応募用プロフィール。個人情報なので端末の localStorage だけに置く（送信・data.json 混入は禁止）
+// 設定タブの応募用プロフィール。個人情報なので端末の localStorage と Mac の受信口（~/oubosan-inbox）だけに置く（data.json・公開リポジトリ混入は禁止）
 const PK='oubosan-profile',pf=()=>JSON.parse(localStorage.getItem(PK)||'{}');
 const PF=[['name','氏名','autocomplete="name"'],['kana','ふりがな'],['sex','性別','sel:男性,女性,回答しない'],['birth','生年月日','type="date" autocomplete="bday"'],['age','年齢','auto'],['gen','年代','auto'],
  ['zip','郵便番号','inputmode="numeric" autocomplete="postal-code" placeholder="123-4567"'],['addr','住所','autocomplete="street-address"'],['tel','電話番号','type="tel" autocomplete="tel"'],['mail','メールアドレス','type="email" autocomplete="email"'],
@@ -63,12 +63,17 @@ function pfMark(){const o=pf();let n=0;PF.forEach(([k])=>{const v=pfVal(k,o),r=d
  const e=$('#pf-n');if(e)e.textContent=n?`未入力 ${n}/${PF.length}`:'すべて入力済み'}
 const pfText=()=>{const o=pf();return PF.map(([k,l])=>`${l}：${pfVal(k,o)||'（未入力）'}`).join('\n')};
 const clip=async t=>{try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove()}};
-async function pfCopy(){const t=pfText(),m=$('#pf-out'),b=$('[data-copy]');
- await clip(t);
- b.textContent='コピーしました';b.classList.add('ok');m.textContent=`${PF.length}項目をコピーしました（未入力 ${PF.filter(([k])=>!pfVal(k)).length}件）。チャットに貼り付けてください。`;
- clearTimeout(pfCopy.t);pfCopy.t=setTimeout(()=>{b.textContent='プロフィールをコピー';b.classList.remove('ok')},2000)}
+// 受信口: ユウキのMac（Tailscale圏内だけ届く）。届いた回答は ~/oubosan-inbox/ に保存され、応募ランが拾う
+const INBOX='https://yuukimacbook.taila43dd0.ts.net:4340';
+async function send(path,body,b,m,label,ok){b.disabled=true;b.textContent='送信中…';
+ try{const r=await fetch(INBOX+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok)throw new Error(r.status);
+  b.textContent='届きました';b.classList.add('ok');m.textContent=ok}
+ catch(e){await clip(body.text||pfText());b.textContent=label;m.textContent='Macに届きませんでした（Tailscale がオフか Mac が寝ています）。代わりに内容をコピーしたので、チャットに貼って渡してください。'}
+ b.disabled=false;clearTimeout(send.t);send.t=setTimeout(()=>{b.textContent=label;b.classList.remove('ok')},2500)}
+function pfCopy(){const o=pf(),p={};PF.forEach(([k])=>p[k]=pfVal(k,o));
+ send('/profile',{profile:p},$('[data-copy]'),$('#pf-out'),'プロフィールを送る',`${PF.length}項目を応募さんに送りました（未入力 ${PF.filter(([k])=>!p[k]).length}件）。次の応募から使われます。`)}
 document.addEventListener('input',e=>{const k=e.target.dataset&&e.target.dataset.pf;if(!k)return;const o=pf();o[k]=e.target.value;localStorage.setItem(PK,JSON.stringify(o));pfMark()});
-// 質問タブ。質問は data.json の questions（運用ジョブが追記）、回答は端末の localStorage だけ（公開ファイルへ書かない）
+// 質問タブ。質問は data.json の questions（運用ジョブが追記）、回答は端末の localStorage＋送信ボタンで Mac の受信口へ（公開ファイルへ書かない）
 const AK='oubosan-answers',ans=()=>JSON.parse(localStorage.getItem(AK)||'{}');
 const Q=()=>D.questions||[],qDone=(q,a=ans()[q.id])=>!!(q.closed||a&&(a.c||(a.t||'').trim())),qOpen=()=>Q().filter(q=>!qDone(q)).length;
 function qBadge(){const b=$('#nav [data-t=q] .bd'),n=qOpen();if(b){b.textContent=n;b.hidden=!n}
@@ -79,10 +84,10 @@ ${(q.opts||[]).length?`<div class="qo" role="radiogroup">${q.opts.map(o=>`<label
 <textarea data-qt="${id}" rows="2" aria-label="自由入力" placeholder="${(q.opts||[]).length?'補足があれば（任意）':'ここに回答を書く'}">${esc(a.t||'')}</textarea></div>`}
 const qText=()=>{const A=ans(),r=Q().filter(q=>qDone(q,A[q.id])&&!q.closed);
  return '【応募さん 質問への回答】\n'+r.map(q=>{const a=A[q.id];return `■${q.id} ${q.q}\n→ ${[a.c,(a.t||'').trim()].filter(Boolean).join('／')}`}).join('\n\n')};
-async function qCopy(){const A=ans(),n=Q().filter(q=>qDone(q,A[q.id])&&!q.closed).length,b=$('[data-qcopy]'),m=$('#q-out');
- if(!n){m.textContent='まだ回答がありません。答えてからコピーしてください。';return}
- await clip(qText());b.textContent='コピーしました';b.classList.add('ok');m.textContent=`${n}件の回答をコピーしました。Muse とのチャットに貼り付けてください。`;
- clearTimeout(qCopy.t);qCopy.t=setTimeout(()=>{b.textContent='回答をコピーして Muse へ渡す';b.classList.remove('ok')},2000)}
+function qCopy(){const A=ans(),r=Q().filter(q=>qDone(q,A[q.id])&&!q.closed),m=$('#q-out');
+ if(!r.length){m.textContent='まだ回答がありません。答えてから送ってください。';return}
+ const a={};r.forEach(q=>a[q.id]={...A[q.id],q:q.q,for:q.for||''});
+ send('/answers',{answers:a,text:qText()},$('[data-qcopy]'),m,'回答を送る',`${r.length}件の回答を応募さんに送りました。次の応募ランで反映されます。`)}
 function qSave(id,k,v){const A=ans(),a=A[id]||{};a[k]=v;a.at=new Date().toISOString();A[id]=a;localStorage.setItem(AK,JSON.stringify(A));
  const q=Q().find(x=>x.id===id),c=document.querySelector(`[data-qid="${CSS.escape(id)}"]`);
  if(c){const d=qDone(q);c.classList.toggle('done',d);c.querySelector('.qs').textContent=q.closed?'受け取り済み':d?'回答済み':'未回答'}qBadge()}
@@ -101,14 +106,14 @@ won:()=>`<h2 class="ttl">当選品</h2><p class="lead">当選 ${D.won.length}件
 <section class="sec"><h3>受け取り状況</h3><p class="empty">当選すると、受け取り済み／注文が必要／発送待ち で並びます。</p></section>`,
 q:()=>{const A=ans(),l=Q().slice().sort((a,b)=>qDone(a,A[a.id])-qDone(b,A[b.id])||(b.at||'').localeCompare(a.at||''));
  return `<h2 class="ttl">質問</h2><p class="lead">申し込みの途中で出た、本人にしか答えられない質問です。<b id="q-n"></b></p>
-<p class="pv">回答は<b>この端末のブラウザ（localStorage）だけ</b>に保存します。答え終わったら下のボタンでコピーして、Muse とのチャットに貼ってください。</p>
+<p class="pv">回答は<b>この端末のブラウザ（localStorage）だけ</b>に保存します。答え終わったら下のボタンを押すと、応募さんに自動で届きます。</p>
 <section class="sec">${l.length?l.map(qCard).join(''):'<p class="empty">いまは質問はありません。</p>'}</section>
-<button class="cp" data-qcopy>回答をコピーして Muse へ渡す</button><p class="note" id="q-out" aria-live="polite">回答済みの質問だけを、質問文と答えの組でコピーします。</p>`},
+<button class="cp" data-qcopy>回答を送る</button><p class="note" id="q-out" aria-live="polite">回答済みの質問だけを、ユウキのMacにある応募さんの受信口へ送ります（Tailscale がオンの端末から）。</p>`},
 set:()=>`<h2 class="ttl">設定</h2>
 <section class="sec pf"><h3>応募用プロフィール <span class="pc" id="pf-n"></span></h3>
-<p class="pv">ここに入れた内容は<b>この端末のブラウザ（localStorage）だけ</b>に保存します。サーバーへの送信・公開リポジトリや data.json への書き込みはしません。</p>
+<p class="pv">ここに入れた内容は<b>この端末のブラウザ（localStorage）だけ</b>に保存します。「プロフィールを送る」を押した時だけ、ユウキのMacにある受信口へ届きます（公開リポジトリや data.json には書きません）。</p>
 ${PF.map(pfRow).join('')}
-<button class="cp" data-copy>プロフィールをコピー</button><p class="note" id="pf-out" aria-live="polite">項目名：値 の形でコピーします。チャットに貼って渡してください。</p></section>
+<button class="cp" data-copy>プロフィールを送る</button><p class="note" id="pf-out" aria-live="polite">押すと応募さんに届き、次の応募から使われます（Tailscale がオンの端末から）。</p></section>
 <section class="sec"><h3>応募ルール</h3><div class="row kv"><span class="k">上限件数</span><span class="m"><b class="num">${D.cap}</b>件（試験運用）</span></div>
 <div class="row kv"><span class="k">自動で申し込む</span><span class="m">完全自動 かつ 規約OK の候補だけ</span></div>
 <div class="row kv"><span class="k">規約が未確認</span><span class="m">確認が済むまで申し込まない</span></div></section>
