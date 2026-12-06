@@ -58,6 +58,130 @@
     "icchan417@gmail.com"
    ],
    "note": "追加応募なし：規約「お一人様につき1回」"
+  },
+  {
+   "name": "万歩計の山佐 今月のアンケート（12月）",
+   "org": "山佐時計計器",
+   "dl": "2027-01-04",
+   "at": "2026-12-06",
+   "st": "応募済み",
+   "mail": [
+    "icchan417@gmail.com",
+    "japantour@muse.ai"
+   ],
+   "note": "回答を記録しました"
+  },
+  {
+   "name": "中央区ブランドプレゼント 三井記念美術館ペア鑑賞券",
+   "org": "東京中央ネット",
+   "dl": "2026-12-19",
+   "at": "2026-12-06",
+   "st": "応募済み",
+   "mail": [
+    "icchan417@gmail.com"
+   ],
+   "note": "1種につき1人1回"
+  },
+  {
+   "name": "中央区ブランドプレゼント たいめいけん",
+   "org": "東京中央ネット",
+   "dl": "2026-12-19",
+   "at": "2026-12-06",
+   "st": "応募済み",
+   "mail": [
+    "icchan417@gmail.com"
+   ],
+   "note": "1種につき1人1回"
+  },
+  {
+   "name": "中央区ブランドプレゼント 昭和西川",
+   "org": "東京中央ネット",
+   "dl": "2026-12-19",
+   "at": "2026-12-06",
+   "st": "応募済み",
+   "mail": [
+    "icchan417@gmail.com"
+   ],
+   "note": "1種につき1人1回"
+  },
+  {
+   "name": "中央区ブランドプレゼント 千疋屋総本店",
+   "org": "東京中央ネット",
+   "dl": "2026-12-19",
+   "at": "2026-12-06",
+   "st": "応募済み",
+   "mail": [
+    "icchan417@gmail.com"
+   ],
+   "note": "1種につき1人1回"
+  },
+  {
+   "name": "中央区ブランドプレゼント 山本海苔店",
+   "org": "東京中央ネット",
+   "dl": "2026-12-19",
+   "at": "2026-12-06",
+   "st": "応募済み",
+   "mail": [
+    "icchan417@gmail.com"
+   ],
+   "note": "1種につき1人1回"
+  },
+  {
+   "name": "中央区ブランドプレゼント ロイヤルパークホテル",
+   "org": "東京中央ネット",
+   "dl": "2026-12-19",
+   "at": "2026-12-06",
+   "st": "応募済み",
+   "mail": [
+    "icchan417@gmail.com"
+   ],
+   "note": "1種につき1人1回"
+  },
+  {
+   "name": "中央区ブランドプレゼント 榮太樓總本鋪",
+   "org": "東京中央ネット",
+   "dl": "2026-12-19",
+   "at": "2026-12-06",
+   "st": "応募済み",
+   "mail": [
+    "icchan417@gmail.com"
+   ],
+   "note": "1種につき1人1回"
+  },
+  {
+   "name": "ゆたか倶楽部 今月のプレゼント（12月）",
+   "org": "ユタカファーマシー",
+   "dl": "2026-12-25",
+   "at": "2026-12-06",
+   "st": "応募済み",
+   "mail": [
+    "icchan417@gmail.com",
+    "japantour@muse.ai"
+   ],
+   "note": "[A]アミノバイタル・重複縛り記載なし"
+  },
+  {
+   "name": "JA新いわて 今月のプレゼントクイズ",
+   "org": "JA新いわて",
+   "dl": "2026-12-10",
+   "at": "2026-12-06",
+   "st": "応募済み",
+   "mail": [
+    "icchan417@gmail.com",
+    "japantour@muse.ai"
+   ],
+   "note": "答6・重複縛り記載なし"
+  },
+  {
+   "name": "換気の日プレゼントキャンペーン",
+   "org": "日本電機工業会",
+   "dl": "2027-01-11",
+   "at": "2026-12-06",
+   "st": "応募済み",
+   "mail": [
+    "メール欄なし"
+   ],
+   "note": "答2-2-3・メール欄が無いため1回のみ"
   }
  ],
  "won": [],
@@ -259,7 +383,8 @@
    "how": "Webフォーム（購入不要）",
    "rule": "ok",
    "lv": "auto",
-   "url": "https://i-moni.jp/enquete/1000800104/"
+   "url": "https://i-moni.jp/enquete/1000800104/",
+   "need": "応募済み（12/6）"
   },
   {
    "name": "クリスマスにおもちゃが届く！サンタプレゼント",
@@ -268,7 +393,8 @@
    "how": "Webフォーム（購入不要）",
    "rule": "ok",
    "lv": "auto",
-   "url": "https://www.toynes.jp/enquete/enquete_santa.htm"
+   "url": "https://www.toynes.jp/enquete/enquete_santa.htm",
+   "need": "応募済み（12/6）"
   },
   {
    "name": "セメダインC 米寿記念キャンペーン",
@@ -297,7 +423,8 @@
    "how": "Webフォーム（購入不要）",
    "rule": "ok",
    "lv": "auto",
-   "url": "https://www.marinfood.co.jp/forms/present/"
+   "url": "https://www.marinfood.co.jp/forms/present/",
+   "need": "応募済み（12/6）"
   },
   {
    "name": "すき焼のたれ＆しゃぶしゃぶ プレゼント",
@@ -306,7 +433,8 @@
    "how": "Webフォーム（購入不要）",
    "rule": "ok",
    "lv": "auto",
-   "url": "https://www.moranbong.co.jp/inquiry/campaign20261201.html"
+   "url": "https://www.moranbong.co.jp/inquiry/campaign20261201.html",
+   "need": "応募済み（12/6）"
   },
   {
    "name": "おいしい山形 12月プレゼント",
@@ -316,7 +444,7 @@
    "rule": "ok",
    "lv": "semi",
    "url": "https://ss.nmai.org/enquete_pre_0812.html",
-   "need": "応募済み（12/6・お一人様1回のため1通のみ）"
+   "need": "応募済み（12/6）"
   },
   {
    "name": "万歩計の山佐 今月のアンケート（12月）",
@@ -326,7 +454,7 @@
    "rule": "ok",
    "lv": "semi",
    "url": "https://forms.gle/j6u9fzeGUxHDFoCP8",
-   "need": "性別・年齢が必須"
+   "need": "応募済み（12/6）"
   },
   {
    "name": "日本ハムふるさと納税 12月プレゼント",
@@ -406,7 +534,7 @@
    "rule": "ok",
    "lv": "semi",
    "url": "https://www.tokyochuo.net/news/present/entry/entry02_mitsui.html",
-   "need": "性別・年齢の入力欄あり（性別は初期値が男性）"
+   "need": "応募済み（12/6）"
   },
   {
    "name": "ゆたか倶楽部 今月のプレゼント（12月）",
@@ -416,7 +544,7 @@
    "rule": "ok",
    "lv": "semi",
    "url": "https://reg18.smp.ne.jp/regist/is?SMPFORM=nimc-mbsbla-3042692b096823618bb6d1530d764f5f",
-   "need": "性別・職業が必須"
+   "need": "応募済み（12/6）"
   },
   {
    "name": "Coke ON サンリオキャラクターズキャンペーン",
