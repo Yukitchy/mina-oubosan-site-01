@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>応募さん｜候補</title>
+<style>
+:root{--bg:#f6f4ef;--panel:#fff;--ink:#1d2230;--sub:#6a7186;--line:#e3e0d7;--accent:#ff7a3d;--green:#1fa463;--red:#e0414f;--amber:#c98a00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Noto Sans JP",sans-serif;padding-bottom:env(safe-area-inset-bottom,0px)}
+button,a.btn{min-height:40px;font-family:inherit;cursor:pointer}
+.wrap{max-width:860px;margin:0 auto;padding:16px 14px 60px}
+h1{font-size:22px;margin:4px 2px 2px}
+.lead{color:var(--sub);font-size:12.5px;line-height:1.7;margin:0 2px 12px}
+.stats{display:flex;gap:8px;flex-wrap:wrap}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 12px;min-width:92px}
+.stat b{display:block;font-size:18px}
+.stat span{font-size:11px;color:var(--sub);font-weight:700}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);padding:10px 0}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:var(--panel);color:var(--sub);border-radius:99px;padding:0 13px;font-size:12.5px;font-weight:700}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+input[type=search]{width:100%;margin-top:8px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px;background:var(--panel)}
+.dhead{margin:16px 2px 6px;font-size:12.5px;font-weight:900;color:var(--sub)}
+.dhead b{color:var(--red)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin-bottom:8px;display:flex;gap:10px;align-items:center}
+.card.go{border-color:var(--green);background:#f1fbf5}
+.card.ng{opacity:.5}
+.main{flex:1;min-width:0}
+.name{font-weight:900;font-size:14.5px;line-height:1.45;overflow-wrap:anywhere}
+.meta{font-size:12px;color:var(--sub);line-height:1.55;margin-top:2px;overflow-wrap:anywhere}
+.tags{margin-top:5px;display:flex;gap:5px;flex-wrap:wrap}
+.tag{font-size:10.5px;font-weight:900;border-radius:6px;padding:1px 7px;border:1px solid}
+.lv-full{color:var(--green);border-color:var(--green)}
+.lv-semi{color:var(--amber);border-color:var(--amber)}
+.lv-ng,.tm-ng{color:var(--red);border-color:var(--red)}
+.tm-un{color:var(--sub);border-color:var(--line)}
+.tm-ok{color:#fff;background:var(--green);border-color:var(--green)}
+.acts{display:flex;flex-direction:column;gap:6px;flex:none;width:112px}
+.btn{display:flex;align-items:center;justify-content:center;border-radius:10px;font-weight:900;font-size:13px;text-decoration:none;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);padding:0 8px}
+.gobtn{background:var(--accent);border-color:var(--accent);color:#fff}
+.gobtn[aria-pressed="true"]{background:var(--green);border-color:var(--green)}
+.gobtn:disabled{background:#eee;border-color:#ddd;color:#999;cursor:not-allowed}
+.more{display:block;width:100%;margin:10px 0;border:1.5px dashed var(--line);background:none;border-radius:12px;font-weight:700;color:var(--sub)}
+.foot{font-size:12px;color:var(--sub);line-height:1.8;margin-top:20px}
+.foot button{border:1px solid var(--line);background:var(--panel);border-radius:9px;padding:0 10px;font-size:12px;min-height:34px}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translate(-50%,90px);background:var(--ink);color:#fff;font-weight:900;font-size:14px;padding:12px 20px;border-radius:99px;transition:transform .3s;z-index:50;max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+@media (max-width:520px){.card{flex-wrap:wrap}.acts{flex-direction:row;width:100%}.acts>*{flex:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>応募さん 候補</h1>
+  <p class="lead">締切が近い順。<b>GOは「申し込んでいい」の印を付けるだけ</b>で、ここから自動送信はしない。GOできるのは「完全自動」かつ「規約OK」の候補のみ。規約未確認のものは「規約チェック依頼」に入れて、まとめてコピーして渡す。</p>
+  <div class="stats">
+    <div class="stat"><b id="s-all">—</b><span>候補</span></div>
+    <div class="stat"><b id="s-full">—</b><span>完全自動</span></div>
+    <div class="stat"><b id="s-semi">—</b><span>半自動</span></div>
+    <div class="stat"><b id="s-ng">—</b><span>対象外（規約禁止）</span></div>
+    <div class="stat"><b id="s-go">—</b><span>GO済み</span></div>
+  </div>
+  <div class="bar">
+    <div class="chips" id="chips">
+      <button class="chip" data-f="all" aria-pressed="true">全部</button>
+      <button class="chip" data-f="full" aria-pressed="false">完全自動</button>
+      <button class="chip" data-f="semi" aria-pressed="false">半自動</button>
+      <button class="chip" data-f="ng" aria-pressed="false">対象外</button>
+      <button class="chip" data-f="ask" aria-pressed="false">規約チェック依頼</button>
+      <button class="chip" data-f="go" aria-pressed="false">GO済み</button>
+    </div>
+    <input type="search" id="q" placeholder="キャンペーン名・主催・賞品で絞り込み">
+  </div>
+  <div id="list">読み込み中…</div>
+  <p class="foot" id="src"></p>
+  <p class="foot"><button id="copy-ask">規約チェック依頼をコピー</button> <button id="copy-go">GO一覧をコピー</button></p>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+// 候補データ：data/collect-a.md・collect-b.md・collect-c.md（収集ファイルそのもの。個人情報は含まない）
+var FILES=["data/collect-a.md","data/collect-b.md","data/collect-c.md"];
+var GOKEY="oubosan.go.v1",ASKKEY="oubosan.ask.v1",TERMKEY="oubosan.terms.v1";
+var go=load(GOKEY,{}),ask=load(ASKKEY,{}),terms=load(TERMKEY,{});
+var all=[],filter="all",q="",shown=80;
+function load(k,d){try{var v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+function toast(m){var e=document.getElementById("toast");e.textContent=m;e.classList.add("show");clearTimeout(e._h);e._h=setTimeout(function(){e.classList.remove("show")},2200)}
+
+function parse(md,file){
+  var lines=md.split(/\r?\n/),head=null,out=[];
+  lines.forEach(function(l){
+    if(!/^\|/.test(l))return;
+    var c=l.replace(/^\|/,"").replace(/\|\s*$/,"").split("|").map(function(s){return s.trim()});
+    if(c[0]==="#"){head=c;return}
+    if(!head||!/^\d+$/.test(c[0]))return;
+    var r={};head.forEach(function(h,i){r[h]=c[i]||""});
+    var name=r["名前"]||r["キャンペーン名"]||"";
+    var method=[r["形式"],r["種別"],r["応募方法"],r["分類"]].filter(Boolean).join("・");
+    var url=((r["URL"]||r["出典URL"]||"").match(/https?:\/\/[^\s|）)]+/)||[""])[0];
+    var row={id:file.replace(/^.*collect-|\.md$/g,"")+"-"+c[0],name:name,org:r["主催"]||r["主催メーカー"]||"",
+      prize:r["賞品"]||"",deadline:(r["締切"]||"").slice(0,10),rawDeadline:r["締切"]||"",method:method,url:url,
+      terms:r["規約"]||"",src:file};
+    classify(row);out.push(row);
+  });
+  return out;
+}
+function classify(r){
+  var txt=r.name+" "+r.org+" "+r.method+" "+r.terms;
+  // 規約：既存台帳で禁止が判明したもの（Coke ON 系・ユキグニファクトリー・トリス）と「禁止」注記は対象外
+  if(/禁止|Coke ?ON|コークオン|ユキグニファクトリー|トリス/.test(txt)){r.level="ng";r.term="ng";return}
+  r.term=/規約OK|^OK/.test(r.terms)?"ok":"un";
+  // 自動化レベル：Web/X だけで完結するもの＝完全自動、それ以外（LINE・レシート・シリアル・店頭・アプリ・購入）＝半自動
+  r.level=/レシート|LINE|シリアル|QR|店頭|アプリ|購入|即時|自販機|コード/.test(r.method)?"semi":
+    (/(^|・)(Web|X)($|・)|Web|X/.test(r.method)?"full":"semi");
+}
+function termOf(r){return terms[r.id]||r.term}
+function canGo(r){return r.level==="full"&&termOf(r)==="ok"}
+
+function render(){
+  var today=new Date();today.setHours(0,0,0,0);
+  var list=all.filter(function(r){
+    if(r.deadline&&new Date(r.deadline+"T23:59:59+09:00")<today)return false;
+    if(filter==="full"||filter==="semi"||filter==="ng"){if(r.level!==filter)return false}
+    if(filter==="ask"&&!ask[r.id])return false;
+    if(filter==="go"&&!go[r.id])return false;
+    if(q&&(r.name+r.org+r.prize).toLowerCase().indexOf(q)<0)return false;
+    return true;
+  });
+  var html="",last="";
+  list.slice(0,shown).forEach(function(r){
+    if(r.deadline!==last){last=r.deadline;
+      var d=r.deadline?Math.ceil((new Date(r.deadline+"T23:59:59+09:00")-Date.now())/86400000):null;
+      html+='<div class="dhead">締切 '+esc(r.deadline||"不明")+(d!=null?'　<b>あと'+Math.max(d,0)+'日</b>':"")+'</div>'}
+    var lv={full:["lv-full","完全自動"],semi:["lv-semi","半自動"],ng:["lv-ng","対象外"]}[r.level];
+    var tm={ok:["tm-ok","規約OK"],un:["tm-un","規約未確認"],ng:["tm-ng","規約禁止"]}[termOf(r)];
+    var g=!!go[r.id],ok=canGo(r);
+    html+='<div class="card'+(g?" go":"")+(r.level==="ng"?" ng":"")+'"><div class="main">'+
+      '<div class="name">'+esc(r.name)+'</div>'+
+      '<div class="meta">'+esc(r.org)+'｜'+esc(r.prize)+'</div>'+
+      '<div class="tags"><span class="tag '+lv[0]+'">'+lv[1]+'</span><span class="tag '+tm[0]+'">'+tm[1]+'</span>'+
+      '<span class="tag tm-un">'+esc(r.method||"方法不明")+'</span></div></div>'+
+      '<div class="acts">'+
+      (r.level==="ng"?'<button class="btn gobtn" disabled>対象外</button>':
+        ok?'<button class="btn gobtn" data-go="'+r.id+'" aria-pressed="'+g+'">'+(g?"✓ GO済み":"GO")+'</button>':
+        '<button class="btn" data-ask="'+r.id+'" aria-pressed="'+!!ask[r.id]+'">'+(ask[r.id]?"✓ 依頼に入れた":(r.level==="semi"?"半自動：確認":"規約チェック依頼"))+'</button>')+
+      (r.url?'<a class="btn" href="'+esc(r.url)+'" target="_blank" rel="noopener">ページ →</a>':"")+
+      '</div></div>';
+  });
+  if(list.length>shown)html+='<button class="more" id="more">さらに表示（残り'+(list.length-shown)+'件）</button>';
+  document.getElementById("list").innerHTML=html||'<p class="lead">この条件の候補はない。</p>';
+  var c=function(lv){return all.filter(function(r){return r.level===lv}).length};
+  document.getElementById("s-all").textContent=all.length+"件";
+  document.getElementById("s-full").textContent=c("full")+"件";
+  document.getElementById("s-semi").textContent=c("semi")+"件";
+  document.getElementById("s-ng").textContent=c("ng")+"件";
+  document.getElementById("s-go").textContent=Object.keys(go).length+"件";
+}
+document.addEventListener("click",function(e){
+  var f=e.target.closest("[data-f]");
+  if(f){filter=f.dataset.f;shown=80;document.querySelectorAll("[data-f]").forEach(function(b){b.setAttribute("aria-pressed",b===f)});render();return}
+  if(e.target.id==="more"){shown+=120;render();return}
+  var g=e.target.closest("[data-go]");
+  if(g){var id=g.dataset.go;if(go[id])delete go[id];else go[id]=new Date().toISOString();save(GOKEY,go);toast(go[id]?"GO を付けた（送信はしない）":"GO を外した");render();return}
+  var a=e.target.closest("[data-ask]");
+  if(a){var id2=a.dataset.ask;if(ask[id2])delete ask[id2];else ask[id2]=new Date().toISOString();save(ASKKEY,ask);render();return}
+});
+document.getElementById("q").addEventListener("input",function(e){q=e.target.value.trim().toLowerCase();shown=80;render()});
+function copyList(map,label){
+  var txt=all.filter(function(r){return map[r.id]}).map(function(r){return "["+r.id+"] "+r.name+"（"+r.org+"）締切"+r.deadline+" "+r.url}).join("\n");
+  txt=txt?label+"\n"+txt:label+"：なし";
+  (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(function(){toast("コピーした")},function(){toast("コピーできなかった")});
+}
+document.getElementById("copy-ask").onclick=function(){copyList(ask,"応募さん 規約チェック依頼")};
+document.getElementById("copy-go").onclick=function(){copyList(go,"応募さん GO一覧")};
+
+Promise.all(FILES.map(function(f){return fetch(f+"?t="+Math.floor(Date.now()/600000)).then(function(r){if(!r.ok)throw f;return r.text()}).then(function(t){return parse(t,f)})}))
+.then(function(parts){
+  all=[].concat.apply([],parts).sort(function(a,b){return (a.deadline||"9999").localeCompare(b.deadline||"9999")});
+  document.getElementById("src").textContent="データ："+FILES.map(function(f,i){return f.replace("data/","")+" "+parts[i].length+"件"}).join("／")+"。規約は全件未確認として扱い、確認できたものから更新する。";
+  render();
+}).catch(function(f){document.getElementById("list").innerHTML='<p class="lead">候補データを読み込めなかった（'+esc(f)+'）。</p>'});
+</script>
+</body>
+</html>
