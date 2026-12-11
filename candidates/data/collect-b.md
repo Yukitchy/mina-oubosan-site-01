@@ -1,168 +1,172 @@
-# 懸賞候補収集B（LINE／レシート／即時抽選）150件
+# 懸賞候補収集B（LINE／レシート／即時抽選）154件
 
-- 収集日：2026-12-11
-- 条件：締切が2026-12-12以降（未来）のもののみ。本日締切・締切不明・重複は除外
-- 内訳：即時抽選（その場で当たる）79件／LINE応募41件／レシート・即時系30件＝計150件
-- 状態：収集のみ。応募は一切していない。規約判定・自動化可否は未実施
+- 収集日：2026-12-12
+- 条件：締切が2026-12-13以降（未来）のもののみ。本日締切・締切不明・重複は除外
+- 内訳：即時抽選（その場で当たる）78件／LINE応募45件／レシート・即時系31件＝計154件
+- 状態：収集のみ。応募は一切していない。規約判定・自動化可否は未実施（規約は未確認）。Coke ON系・ユキグニファクトリー・トリスは既存台帳で自動応募禁止扱い
 - URLについて：各行のURLは出典の一覧ページ（公式キャンペーンページへのリンク・応募条件の詳細はそのページ内）。応募前に公式ページで締切・対象商品・購入条件・地域・年齢条件を必ず再確認すること
-- 出典：おつかいねこの懸賞生活ブログ「その場で当たるキャンペーンまとめ」／アタリバ「LINEで応募する懸賞」「飲料を買って応募する懸賞」（いずれも2026-12-11確認）
+- 出典：おつかいねこの懸賞生活ブログ「その場で当たるキャンペーンまとめ」（前回2026-12-11確認分を維持）／アタリバ「LINEで応募する懸賞」「飲料を買って応募する懸賞」（2026-12-12確認）
 
 | # | 種別 | 名前 | 主催 | 賞品 | 締切 | URL |
 |---|---|---|---|---|---|---|
-| 1 | 即時・LINE | 年末に翼をさずける？その場で当たりがすぐわかるキャンペーン | レッドブル・ジャパン | ローソンで交換できるレッドブル無料クーポン 35,827名 | 2026-12-12 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 2 | 即時 | 大谷選手MVOP受賞記念 おむすび引換券プレゼント | ファミリーマート | おむすび無料引換クーポン 最大40,000名 | 2026-12-13 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 3 | 即時 | 2027年度おせちおすすめキャンペーン | コープデリ | ほぺたんポイント2,000ポイント 50名 | 2026-12-14 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 4 | 即時・LINE | トリスハイボール 無料クーポンが26万名に当たる | サントリー | トリスハイボール350ml缶1本 無料引換えクーポン 26万名 | 2026-12-14 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 5 | 即時 | ローソン銀行ATMアンケート マチカフェ無料券がその場で当たる | ローソン | マチカフェ コーヒー(S)無料券 10,000名 | 2026-12-14 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 6 | 即時 | スープはるさめではじめる新習慣！キャンペーン | エースコック | 選べるおいしい肉ギフトコード5,000円相当 60名 | 2026-12-18 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 7 | 即時 | イゾレッタを知って当てよう！ご褒美プレゼント | かどや製油 | Amazonギフトコード2,000円相当 200名 | 2026-12-20 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 8 | 即時 | 12月9日はしそ焼酎「鍛高譚」の日 X限定プレゼントキャンペーン | 合同酒精 | 白糠漁協 恋問売れ筋セット・鍛高譚シリーズセットなど 合計1,209名 | 2026-12-23 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 9 | 即時 | サニパック クリスマスキャンペーン（シナモロール×かもめのサニー） | 日本サニパック | シナモロール×かもめのサニー限定グッズ 合計400名 | 2026-12-24 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 10 | 即時 | HAPPY HOLIDAYSプレゼントキャンペーン | ほっともっと | Nintendo Switch 2 X・Instagram各1名 | 2026-12-24 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 11 | 即時・LINE | グルメスタンプツアー | サントリービバレッジソリューション | グルメカタログギフト100名・ドリンクチケット10,000名 | 2026-12-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 12 | 即時 | トップバリュ 間違いないやつXキャンペーン | イオン | イオンギフトカード5,000円分 100名 | 2026-12-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 13 | 即時 | じぇいとんのクリスマスプレゼントキャンペーン | JTB | QUOカードPay500円分1,000名・Nintendo Switch 2 1名など | 2026-12-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 14 | 即時 | にゃんどでも ピュアチャレンジキャンペーン 第3弾 | 日本ペットフード | コンボ ピュア キャット(200g) 1,000名 | 2026-12-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 15 | 即時・LINE | 潤rich 答えて応募キャンペーン | フジパン | 星野リゾート宿泊ギフト券10万円分 10名 | 2026-12-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 16 | 即時 | ヘアカラーまつりくじ（第5弾） | ウエルシア | 最大30,000 WAON POINT（ハズレなし） | 2027-01-03 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 17 | 即時 | 知れば知るほど！株のクイズチャレンジ | ソフトバンク | モスバーガー1個分のデジタルギフト 3,000名 | 2027-01-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 18 | 即時 | 綾鷹×葬送のフリーレン コラボグッズなどがその場で当たる | コカ・コーラ | フリーレン限定ドリンクチケット・QUOカード・加湿器など 総計120万名 | 2026-12-13 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 19 | 即時 | やかんの麦茶を飲んで当たる！ | コカ・コーラ | PayPayポイント2,000ポイントなど | 2026-12-13 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 20 | 即時・レシート | 本麒麟を買って当てよう！ | キリンビール | 選べるおいしい肉ギフトカード10,000円分 30名 | 2026-12-13 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 21 | 即時・レシート | FIRE飲んで毎日抽選でチャンス！総額100万円分当たる | キリンビバレッジ | えらべるPay最大3,000円分 合計3,500名 | 2026-12-14 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 22 | 即時・LINE・レシート | ネイチャーメイド アサチル＆ヨルチルキャンペーン | 大塚製薬 | ブレインスリープ ピローなど 合計200名 | 2026-12-14 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 23 | 即時・LINE・レシート | PLUSカルピス えらべるPayがその場でもらえる | アサヒ飲料 | えらべるPay100ポイント先着7,500名・1,000ポイント抽選500名 | 2026-12-15 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 24 | 即時・LINE | すみっコぐらし 農園つくるんです オリジナルグッズ当たる 第1弾 | サントリー | オリジナルクッション 300名 | 2026-12-15 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 25 | 即時・LINE | ウマ娘 プリティーダービー オリジナルグッズが当たる 第2弾 | サントリー | オリジナル2wayアクリルスタンド 1,500名 | 2026-12-15 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 26 | 即時・LINE | ZONe・NOPE 超課金支援2026 | サントリー | えらべるPay 5,000円分毎月30名・500円分毎月500名など | 2026-12-24 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 27 | 即時・LINE | みんなで乾杯！QUOカードPayがその場で当たる | 日の出 | QUOカードPay1,000円分など 合計220名 | 2026-12-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 28 | 即時・LINE | スシローで使えるクーポンが合計12,000名に当たる | サントリー | スシロー500円引きクーポン2,000名・200円引きクーポン10,000名 | 2026-12-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 29 | 即時 | 年末カタログギフトプレゼントキャンペーン | 全国都道府県及び全指定都市（宝くじ） | デジタルカタログギフト3,000円相当 20,000名 | 2026-12-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 30 | 即時・レシート | 最大5万円分のデジタルギフトが当たる | 米久 | デジタルギフト最大50,000円分 合計980名 | 2026-12-26 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 31 | 即時 | コカ・コーラ サンタクロースからのプレゼント当たる！（2026冬キャンペーン） | 日本コカ・コーラ | Nintendo Switch 2やPayPayポイントなど | 2026-12-27 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 32 | 即時・LINE | ジョージア×ジョジョの奇妙な冒険 コラボグッズ当たるッ!! | コカ・コーラ | ウォームジャケット・タンブラー・Coke ONドリンクチケットなど | 2026-12-27 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 33 | 即時 | リアルゴールド PayPayポイントがその場で当たる | コカ・コーラ | PayPayポイント100pt 30万名 | 2026-12-27 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 34 | 即時・LINE・レシート | ちいかわ LINEミニアプリシリアル応募キャンペーン | セブン-イレブン | モモンガの包まれブランケット＆クッション300名・QUOカードPay1,000円分1,000名など | 2026-12-27 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 35 | 即時・LINE・レシート | コノスル RELAX YOUR WAY キャンペーン | スマイル（コノスル） | Amazonギフトカード最大1万円分 | 2026-12-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 36 | 即時・LINE・レシート | ふんわりやさしい スクラッチくじでデジタルギフト | 大分製紙 | 選べるデジタルギフト500円分 毎月2,000名 | 2026-12-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 37 | 即時・LINE・レシート | Quoli 買って当てよう！えらべるPayキャンペーン | Quoli | えらべるPay 1,000ポイント 3,000名 | 2026-12-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 38 | 即時・レシート | おちゃめサンタの隠しプレゼントキャンペーン | 成城石井 | オリジナルカッティングボード50名・マグカップなど 総計350名 | 2026-12-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 39 | 即時・LINE・レシート | SPRING VALLEY BREWERY 全国の限定クラフトビールセットが当たる | キリン | クラフトビール12種セットなど 合計1,150名 | 2027-01-04 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 40 | 即時・LINE・レシート | 飲んではじめよう！新・健康習慣キャンペーン | サントリー | Fitbit Inspire 3 30名・ギフトPAY190円分10,000名 | 2027-01-06 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 41 | 即時・レシート | ヘパリーゼW えらべるPayがその場で当たる | ゼリア新薬 | えらべるPay500ポイント1,000名ほか | 2027-01-07 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 42 | レシート | 買い置き常備菜キャンペーン | フジッコ | 選べるe-GIFT 5,000円分など 合計1,000名 | 2027-01-08 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 43 | 即時・LINE・レシート | 新・本麒麟×ゴジラ-0.0 グッズがその場で当たる | キリン | Amazonギフトカード1,000円分など 合計1,600名 | 2027-01-08 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 44 | 即時・LINE・レシート | 家飲み満喫BINGO PayPayポイントが当たる | サントリー | PayPayポイント最大5,000ポイント 合計10,000名 | 2027-01-08 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 45 | 即時・レシート | Coke ON サンリオキャラクターズ グッズなど1,000万名にその場で当たる | コカ・コーラ | グッズ・QUOカードなど 1,000万名 | 2027-01-10 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 46 | 即時 | 紅茶花伝 サンリオキャラクターズ コラボアイテムがその場で当たる 第2弾 | コカ・コーラ | PayPayポイント1,000円分・ぬいぐるみチャーム・BRUNOタンブラー 合計10,500名 | 2027-01-10 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 47 | 即時・LINE・レシート | 10人に1人 PayPayポイント5,000円分が当たっちゃうキャンペーン | ビックカメラ・ソフマップ | PayPayポイント5,000円分（10人に1人） | 2027-01-11 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 48 | 即時 | ゴディバ監修商品 スタンプをためて応募 | ローソン | ローソン専用QUOカードPay 800名・ゴディバ ラグジュアリーボックス85粒入1名 | 2027-01-11 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 49 | 即時・LINE | ウコンの力 冬の大感謝祭！総額777万円山分け | ハウスウェルネスフーズ | えらべるPay 総額777万円分 合計5,282名 | 2027-01-12 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 50 | 即時・LINE・レシート | 酸化防止剤無添加ワイン えらべるPay5,000ポイントがその場で当たる | メルシャン | えらべるPay5,000ポイント 777名 | 2027-01-13 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 51 | 即時 | ハーゲンダッツ200円引クーポンが抽選でもらえる | ローソン | ハーゲンダッツに使える200円引クーポン 50,000名 | 2027-01-14 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 52 | 即時・レシート | 秋のタイヤ総力祭 | アポロステーション | QUOカードPay最大2,000円分合計1,000名・家電合計8名 | 2027-01-15 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 53 | 即時・LINE | BOSCOでごちそうキャンペーン | 日清オイリオ | 国産和牛カタログギフトなど 合計1,000名 | 2027-01-17 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 54 | 即時・LINE・レシート | 翠ジンソーダ×ぐるナイ 全国一斉ゴチになります（締切延長） | サントリー | えらべるPay最大3,000ポイント 合計3,000名 | 2027-01-20 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 55 | 即時・LINE・レシート | ザ・ビタリスト 大人のこだわり応援資金がその場で当たる | アサヒビール | えらべるデジタルポイント5万ポイントなど 合計1,160名 | 2027-01-20 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 56 | 即時・LINE・レシート | ブレンディ スティック コレクションラリーキャンペーン2026 | AGF | giftee Box 1万円分など 合計10,200名 | 2027-01-22 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 57 | 即時・LINE・レシート | クリスピーサンド 25th ANNIVERSARYキャンペーン | ハーゲンダッツ | SANAさんサイン入りチェキなど 合計525名 | 2027-01-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 58 | 即時・LINE | NOPE×ドラクエモンスターズ4 コラボギルT | サントリー | “はぐれメタル”ギルT 100名 | 2027-01-28 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 59 | 即時・LINE・レシート | 買ってONICHAガチャを回そう！キャンペーン | ONICHA | ONICHAオリジナルアクリルチャーム1,000名・選べるデジタルギフト150円分10,000名 | 2027-01-28 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 60 | 即時 | アメリカンビーフ どんぶりペアセットがその場で当たる | 米国食肉輸出連合会 | オリジナルどんぶりペアセットなど 合計1,000名 | 2027-01-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 61 | 即時 | 田苑 金ラベル えらべるPayがその場で当たる | 田苑酒造 | えらべるPay500円分 1,000名 | 2027-01-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 62 | 即時・LINE・レシート | ペローニ 香りの新体験セットキャンペーン | アサヒビール | ペローニ缶・オリジナルグラス・プロフューモのセット 1,000名 | 2027-01-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 63 | 即時・LINE・レシート | 未来のノンアルレモンサワー 本物レモンで、ちょっといい冬キャンペーン | アサヒビール | えらべるPay 100ポイント 5,000名 | 2027-02-01 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 64 | 即時・LINE | ミニッツメイド・Qoo 買ってその場で当たる！（第4弾） | 日本コカ・コーラ | Coke ONドリンクチケット30,000名・Qooカプセルマシンなど | 2027-02-07 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 65 | 即時・LINE・レシート | スターバックス 名前入りオリジナルマグカップが当たる | サントリー | 名前入りオリジナルマグカップ 500名 | 2027-02-08 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 66 | 即時・LINE・レシート | 淡麗グリーンラベル Mrs. GREEN APPLEグッズがその場で当たる | キリンビール | Mrs. GREEN APPLEコラボ大皿など 合計5,000名 | 2027-02-09 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 67 | 即時 | AEON Pay お買物チャレンジ抽選会 | イオン | ホテルペア宿泊・WAON POINTなど 合計105,000本 | 2027-02-09 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 68 | 即時・LINE | ペプシとケンタッキーで最高の年末やで〜！ | サントリー | デジタルKFC CARD 1,000円分 7,000名 | 2027-02-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 69 | 即時・LINE・レシート | inバーで えらべるPay200円分がその場で当たる | 森永製菓 | えらべるPay200円分 最大10,000名 | 2027-02-26 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 70 | 即時・LINE | ひやしぼり QUOカードPayがその場で当たる | 小西酒造 | QUOカードPay最大3,000円分 合計1,450名 | 2027-02-28 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 71 | 即時 | たまごくじキャンペーン たまご1年分などがその場で当たる | 日清食品 | たまご1年分10名・えらべるペイ100円分30,000名 | 2027-02-28 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 72 | 即時・LINE・レシート | えらべるPay 最大2,000ポイントプレゼント 第3弾 | ネピア（王子ネピア） | えらべるPay 購入金額の最大20％相当 5,000名 | 2027-02-28 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 73 | 即時・LINE | 自販機限定 気づけば健康意識モード！キャンペーン | キリン | 免疫ケア1箱・GARMINなど 合計2,090名 | 2027-03-02 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 74 | 即時・LINE | コカ・コーラ プレミアリーグ観戦チケットなどが当たる | コカ・コーラ | プレミアリーグ観戦チケット10組20名など | 2027-03-07 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 75 | 即時・LINE・レシート | スコッティ ファイン 拭き家事応援キャンペーン | 日本製紙クレシア | QUOカードPay1,000円分 1,000名 | 2027-03-07 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 76 | 即時・LINE | 自販機限定 キングダム 大将軍への道キャンペーン | アサヒ飲料 | えらべるPay100円分その場で4,640名ほか | 2027-03-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 77 | 即時・LINE・レシート | 豆乳まつりキャンペーン ホテル宿泊・オリジナルグッズが当たる | キッコーマン | ホテル宿泊・ピューロランドのペア・選べるデジタルポイントなど | 2027-03-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 78 | 即時・LINE | ゴディバ商品券が当たる | サントリー | ゴディバ ギフトカード1,000円分 10,000名 | 2027-03-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 79 | 即時・レシート | フロリダサンデー G系アイスキャンペーン 2回目 | 赤城乳業 | デジタルギフト1,000円分800名など | 2027-04-30 | https://tokaikensyo.com/sweepstakes/sonoba/ |
-| 80 | LINE・レシート | つゆの素 使ってみて！キャンペーン | 株式会社にんべん | オリジナルデジタルカタログギフト50名・えらべるPay500ポイント300名など | 2026-12-13 | https://atari-ba.com/list/line |
-| 81 | LINE・レシート | これまでも、これからもあなたといっしょに。いつもの笑顔にありがとう。キャンペーン | アサヒグループ食品（和光堂） | アソビュー！こどもとおでかけギフト10,000円相当30名・新潟県産コシヒカリ6kg50名など | 2026-12-14 | https://atari-ba.com/list/line |
-| 82 | LINE・レシート | マウントレーニア 心ほどける、ひとやすみキャンペーン | 森永乳業 | クッションネックピロー・DOCTORAIR エクサガン ポケット・RHYTHM MAGSPEAKER DUO 合計3,000名 | 2026-12-14 | https://atari-ba.com/list/line |
-| 83 | LINE | 「MUGEN-KONBU」飲食店コラボメニューフェア LINE友だち追加＆アンケート回答で当たる「選べる贅沢グルメカード」 | ぐるなび | 選べる贅沢グルメカード2,000（デジタル）30名・Wチャンス20名 | 2026-12-14 | https://atari-ba.com/list/line |
-| 84 | LINE | 26年12月 キリン のどごし コンビニ無料引き換えクーポンが当たる！キャンペーン | キリン | キリン のどごし〈生〉350ml缶1本 コンビニ無料引換券 200,000名 | 2026-12-14 | https://atari-ba.com/list/line |
-| 85 | LINE・レシート | ロイヤルカナン 5歳からの健康チェックキャンペーン2026 | ロイヤルカナン | デジタルギフト3,000円相当 5,000名 | 2026-12-15 | https://atari-ba.com/list/line |
-| 86 | LINE・レシート | 「本を買って“バリスタ kotone“を当てよう」キャンペーン | ネスレ日本×日本出版販売 | ネスカフェ ゴールドブレンド バリスタ kotone等10名・お楽しみコーヒーセット50名 | 2026-12-16 | https://atari-ba.com/list/line |
-| 87 | LINE・レシート | 岩塚製菓×おいしい給食 コラボキャンペーン | 岩塚製菓 | 市原隼人さんサイン入り台本・My箸・アクキー・商品詰合せ | 2026-12-20 | https://atari-ba.com/list/line |
-| 88 | LINE・レシート | ミニッツメイド、Qoo 必ずもらえる最大1,000pt！ランキング上位で豪華賞品も！ | コカ・コーラ | 最大1,000pt・ランキング上位で豪華スイーツカタログギフトなど 4,000名 | 2026-12-20 | https://atari-ba.com/list/line |
-| 89 | LINE | 創業460周年記念キャンペーン 第2弾 | 西川 | アイマッサージャー3名・タニタ体組成計3名・nishikawaタオル40名など | 2026-12-20 | https://atari-ba.com/list/line |
-| 90 | LINE・レシート | 3得！年末福引チャ～ンス！ | ジョイフル本田 | ジョイフル本田商品券30,000円分30名・5,000円分30名・1,000円分300名 | 2026-12-20 | https://atari-ba.com/list/line |
-| 91 | LINE・レシート | 第8弾 おいしい組み合わせキャンペーン | ハローズ×キリンビール | ハローズ商品券2,000円分50名・キリン一番搾り1ケース25名など | 2026-12-21 | https://atari-ba.com/list/line |
-| 92 | LINE | ECサイト限定 かしこくラクして飲み物調達！キャンペーン | アサヒ飲料 | 置き配用マグネット・えらべるPay 500円分・オリジナル大判ブランケットなど 18,451名 | 2026-12-23 | https://atari-ba.com/list/line |
-| 93 | LINE・レシート | ゲンキー×キリンビール共同企画 ゲンキーで一番搾り・晴れ風を買って賞品を当てよう！キャンペーン | ゲンキー×キリンビール | キリンビール 晴れ風1ケース（350ml缶×24本）30名 | 2026-12-23 | https://atari-ba.com/list/line |
-| 94 | LINE | ZONe「選べるZONe ENERGY 1ケース当たる！」 | サントリー | HYPER ZONe ENERGY各種1ケース（24本）計660名 | 2026-12-24 | https://atari-ba.com/list/line |
-| 95 | LINE | 博多の華「博多の贅沢 プレミアムキャンペーン」 | 福徳長酒類 | 博多和牛食べ比べセット150名・博多の華 十五年貯蔵50名 | 2026-12-24 | https://atari-ba.com/list/line |
-| 96 | LINE | ZONe「アークナイツ：エンドフィールド × ZONe ENERGY オリジナルQUOカード当たる!」 | ZONe | オリジナルQUOカード300円分 全6種各100名 計600名 | 2026-12-24 | https://atari-ba.com/list/line |
-| 97 | LINE・レシート | 冬もおいしく免疫ケア！キャンペーン | キリンビバレッジ | ダイソン空気清浄機・エクサガン・JCBギフトカード1000円分 | 2026-12-24 | https://atari-ba.com/list/line |
-| 98 | LINE・レシート | いなげや・サッポロビール共同企画 黒ラベル 生のうまさへの招待キャンペーン | いなげや×サッポロビール | THE HANDMADE GLASS 10名・サッポロ生ビール黒ラベルTHE BAR デジタルチケット2杯100名 | 2026-12-24 | https://atari-ba.com/list/line |
-| 99 | LINE・レシート | シスコーン 今どきグッズをたのしもう！キャンペーン | 日清シスコ | キッズカメラ・アウトドアチェア・デジタルフォトフレームなど 2,500名 | 2026-12-25 | https://atari-ba.com/list/line |
-| 100 | LINE・レシート | 日清のどん兵衛 ＆ 日清焼そばU.F.O.×僕のヒーローアカデミア コラボキャンペーン | 日清食品 | フィギュアとオリジナルアクリル背景・台座の3点セット 1,500名 | 2026-12-25 | https://atari-ba.com/list/line |
-| 101 | LINE・レシート | ボディメンテ×B.LEAGUE THE DAY.キャンペーン | 大塚製薬 | Bリーグ オールスター2027観戦ペアチケット宿泊券付・BAKUNE Mesh上下セット・PayPayポイント500円分など 2,925名 | 2026-12-25 | https://atari-ba.com/list/line |
-| 102 | LINE・レシート | 牧場しぼり シナモロールといっしょに！ミルク愛すキャンペーン | 江崎グリコ | シナモロールセット・えらべるデジタルポイント・限定スマートフォン壁紙など | 2026-12-25 | https://atari-ba.com/list/line |
-| 103 | LINE・レシート | ドトール×シナモロール クリスマスキャンペーン第1弾 | ドトールコーヒー | タンブラー・靴下 350名 | 2026-12-25 | https://atari-ba.com/list/line |
-| 104 | LINE・レシート | ＢＯＳＳコーヒー大感謝祭！！ | ユニバース×サントリーフーズ | 最大100円分キャッシュバック | 2026-12-25 | https://atari-ba.com/list/line |
-| 105 | LINE・レシート | おうちジョージア ケース購入限定ジョジョグッズ当たる！～仕切りプレート～ | コカ・コーラ | 仕切りプレート（2枚セット）3,000名 | 2026-12-27 | https://atari-ba.com/list/line |
-| 106 | LINE | エスタック 「立ち直る、強さを。」回復キャンペーン | エスエス製薬 | BAKUNE Dry Men's／Women's 上下セット 50名 | 2026-12-27 | https://atari-ba.com/list/line |
-| 107 | LINE・レシート | レシートを撮ってLINEで応募！トミカプレミアム キャンペーン2026 | タカラトミー | オリジナルトミカプレミアム 日産 SKYLINE GT-R(BCNR33) 5,000名 | 2026-12-27 | https://atari-ba.com/list/line |
-| 108 | LINE・レシート | コカ・コーラ お茶製品 食卓ジャンボ2026年末 最大1万円全額還元 | コカ・コーラ | 最大1万円全額現金還元・デジタルポイント最大2000pt 1,000名 | 2026-12-27 | https://atari-ba.com/list/line |
-| 109 | LINE・レシート | 焼肉屋さかい・肉匠坂井・七輪坂井・カルビ大陸 歳末プレゼントキャンペーン | 焼肉坂井ホールディングス | Nintendo Switch2・JTBトラベルギフト30,000円分・お食事券 46名 | 2026-12-27 | https://atari-ba.com/list/line |
-| 110 | LINE・レシート | ラッキージョージア | 日本コカ･コーラ | ジョージア製品等 | 2026-12-28 | https://atari-ba.com/list/line |
-| 111 | LINE・レシート | アールおじさんと一緒に体調管理だべぇキャンペーン | 明治 | アールおじさんオリジナル着るビーズクッション10名・フード付きブランケット90名 | 2026-12-28 | https://atari-ba.com/list/line |
-| 112 | LINE・レシート | リカルデント 年末ドリームキャンペーン | モンデリーズ・ジャパン | えらべるPay総額300万円分（1等10,000円分100名・2等5,000円分200名・3等1,000円分1,000名） | 2026-12-28 | https://atari-ba.com/list/line |
-| 113 | LINE | GUM歯科健診応援キャンペーン2026 | サンスター株式会社 | えらべるPay 1,000ポイント 6,000名 | 2026-12-31 | https://atari-ba.com/list/line |
-| 114 | LINE・レシート | JAあいち経済連 金のあいち米 新米キャンペーン 2026 | JAあいち経済連 | 10万円分旅行券・愛ひとつぶパックご飯・あいち牛すき焼き用ロースなど 1,976名 | 2026-12-31 | https://atari-ba.com/list/line |
-| 115 | LINE・レシート | MARUCHAN QTTA「ホロライブオリジナルアイテムなどが、抽選で合計1,000名様に当たる！キャンペーン」 | 東洋水産 | 直筆コメント入りオリジナルポスター3名・オリジナルQUOカード1,000円分600名など 合計1,000名 | 2026-12-31 | https://atari-ba.com/list/line |
-| 116 | LINE | #山口まんぷくグルメキャンペーン | 山口県観光連盟 | ふくだるまぬいぐるみ（大）2色セット10名・（小）5色セット10名 | 2026-12-31 | https://atari-ba.com/list/line |
-| 117 | LINE | くばら「あごだしつゆ」おかげさまで発売10周年プレゼントキャンペーン | 久原醤油 | とびうおちゃん帽子・くばら商品詰め合わせ | 2026-12-31 | https://atari-ba.com/list/line |
-| 118 | LINE・レシート | パンどろぼうとハコネーゼでせかいいちおいしいパンレシピを作ろう！キャンペーン | 創味食品 | オリジナルお買い物バッグ400名・めじるしキーホルダー800名など 合計3,160名 | 2026-12-31 | https://atari-ba.com/list/line |
-| 119 | LINE・レシート | カラフルビスケットDaysキャンペーン | ブルボン | オリジナルQUOカード（500円分）またはブルボン商品詰合せ 600名 | 2026-12-31 | https://atari-ba.com/list/line |
-| 120 | LINE・レシート | 濃厚チョコブラウニー「この濃厚さを伝えたい プレゼントキャンペーン」 | ブルボン | オリジナルQUOカード（500円分）各100名・濃厚チョコブラウニー詰合せ100名 | 2026-12-31 | https://atari-ba.com/list/line |
-| 121 | レシート | ポケモンと始めよう！ピルクル習慣！プレゼントキャンペーン | 日清ヨーク | 特製デザインブランケット200名・保冷バッグ300名・シール1,000名 | 2026-12-12 | https://atari-ba.com/list/buy-drink |
-| 122 | 即時 | ジョージア×ジョジョの奇妙な冒険 コークオンでジョージア缶製品を買うといずれか必ず当たる！キャンペーン | コカ・コーラ | ジョージア缶製品1本無料Coke ONドリンクチケット・Coke ONスタンプ・スマホ壁紙など | 2026-12-13 | https://atari-ba.com/list/buy-drink |
-| 123 | レシート | 毎日続けよう！冬の健康応援キャンペーン | ヨークベニマル×KIRIN×福島テレビ | ペア宿泊券・大江戸温泉物語4万円分・那須どうぶつ王国ペア券・セブン＆アイ商品券等 | 2026-12-14 | https://atari-ba.com/list/buy-drink |
-| 124 | レシート | まちの笑顔をふやそうキャンペーン第４弾（とりせん・サントリー） | とりせん×サントリー | 群馬クレインサンダーズVIPルーム観戦ご招待10組20名・サイン入りレプリカユニフォーム5名など | 2026-12-15 | https://atari-ba.com/list/buy-drink |
-| 125 | レシート | Tea Party with Twinings（ラルズ×片岡物産） | ラルズ×片岡物産 | BURLEIGHブルーキャリコ カップ＆ソーサー（2客）5名・アークス商品券2,000円分50名 | 2026-12-17 | https://atari-ba.com/list/buy-drink |
-| 126 | レシート | Coffee Dream キャンペーン（ドン・キホーテ・ユニー×UCC） | ドン・キホーテ・ユニー×UCC上島珈琲 | 東京ディズニーシー プライベート・イブニング・パーティーご招待（ペア）100組200名など | 2026-12-17 | https://atari-ba.com/list/buy-drink |
-| 127 | レシート | Earl Grey, All Day. いつでも香る、アールグレイ キャンペーン | コープこうべ×片岡物産 | BURLEIGHブロッサムキャリコカップ＆ソーサー（2客）10名・JCBギフトカード2,000円分50名 | 2026-12-17 | https://atari-ba.com/list/buy-drink |
-| 128 | レシート | UCC×イズミ65周年CoffeeDreamキャンペーン | UCC×イズミ | 貸切ペアチケット・Wチャンス25周年巾着 | 2026-12-20 | https://atari-ba.com/list/buy-drink |
-| 129 | レシート | よしもとお笑いライブ～ネタ＆ミニ新喜劇～貸切公演ご招待キャンペーン | 阪急オアシス・イズミヤ・デイリーカナート・関西スーパー×ダイドードリンコ | よしもとお笑いライブ貸切公演ペアチケット 150組300名 | 2026-12-20 | https://atari-ba.com/list/buy-drink |
-| 130 | レシート | オークワ×サントリーフーズ共同企画 おやこで学ぼう いのちのめぐりキャンペーン | オークワ×サントリーフーズ | 親子で環境を学ぼうinアドベンチャーワールドご招待・UCギフトカード10,000円分 50名 | 2026-12-25 | https://atari-ba.com/list/buy-drink |
-| 131 | レシート | 寒い日こそ、元気をチャージ！inゼリーで冬の体調管理ＣＰ | 森永製菓 | inゼリー1ケースまたはYAMAZEN遠赤外線カーボンヒーター | 2026-12-25 | https://atari-ba.com/list/buy-drink |
-| 132 | レシート | ベルク社員考案！毎月届く！4ヶ月連続生鮮食品ギフトお届けキャンペーン | ベルク×アサヒ飲料 | 生鮮食品カタログギフト10名・箱根小涌園ユネッサン パスポート10組30名など | 2026-12-26 | https://atari-ba.com/list/buy-drink |
-| 133 | 即時 | 綾鷹 必ずもらえる！選べる100ポイント | 日本コカ･コーラ | 選べる100ポイント | 2026-12-27 | https://atari-ba.com/list/buy-drink |
-| 134 | 即時 | コカ・コーラ「コカ・コーラを注文するとその場で当たる！」 | コカ・コーラ | PayPayポイント500円分400名・コカ･コーラ全製品1本無料Coke ONドリンクチケット25,000名 | 2026-12-28 | https://atari-ba.com/list/buy-drink |
-| 135 | レシート | 幼児のみもの「まいにち成長するきみを パウっと応援キャンペーン」第二弾 | 江崎グリコ | パウ・パトロール オリジナルおえかきセット 200名 | 2026-12-28 | https://atari-ba.com/list/buy-drink |
-| 136 | 即時 | 対象自販機限定！ジョジョの奇妙な冒険オリジナルグッズが当たる！ | コカ・コーラ | リバーシブルデザインライトダウンジャケット・LEDライト・スマホリングなど | 2026-12-31 | https://atari-ba.com/list/buy-drink |
-| 137 | レシート | ひと息つこっか。よりそいアーモンドキャンペーン | キッコーマンソイフーズ | 寺西拓人チャーム付きポーチ・オリジナルデザインQUOカードPay 500円分 5,000名 | 2026-12-31 | https://atari-ba.com/list/buy-drink |
-| 138 | LINE・レシート | 26年秋冬もスティックと出かけよう！コラボ・タンブラープレゼントキャンペーン | ネスレ日本 | NESCAFE×THERMOSコラボ真空断熱ケータイマグ等 1,000名 | 2026-12-31 | https://atari-ba.com/list/buy-drink |
-| 139 | レシート | 対象商品を買って！健康習慣応援キャンペーン（全道アークスグループ＆サントリーフーズ） | 東光ストア・道東アークス・道南ラルズ・道北アークス・福原・ラルズ×サントリー | 特茶1ケース・アークスRARAポイント1,000ポイント300名 | 2026-12-31 | https://atari-ba.com/list/buy-drink |
-| 140 | レシート | 健康管理をして静岡の「極上」を当てようキャンペーン | スーパー田子重×静岡朝日テレビ×キリン | 峯野牛サーロインステーキ10名・このはなの恵み5kg10名・JCB商品券1,000円分20名 | 2027-01-04 | https://atari-ba.com/list/buy-drink |
-| 141 | LINE・レシート | フィール×キリンビバレッジ共同企画 午後の紅茶 ティーパーティー | フィール×キリンビバレッジ | 午後の紅茶ティーパーティーご招待18組36名・焼き菓子詰合せ20名・午後の紅茶詰め合わせ50名 | 2027-01-05 | https://atari-ba.com/list/buy-drink |
-| 142 | レシート | モンカフェ「心ほどける冬の贅沢 モンカフェとご褒美」（ダイエー×片岡物産） | ダイエー×片岡物産 | カタログギフト・BALMUDA The Pot・Soundcore Liberty 4など 665名 | 2027-01-05 | https://atari-ba.com/list/buy-drink |
-| 143 | レシート | 三和・フードワン×キリンビバレッジ共同企画「午後の紅茶 ティーパーティー」 | 三和・フードワン×キリンビバレッジ | 午後の紅茶ティーパーティーペアご招待15組30名・三和商品券3,000円分10名 | 2027-01-05 | https://atari-ba.com/list/buy-drink |
-| 144 | LINE・レシート | アルビス・キリンビバレッジ共同企画 みんなの元気をサポート！家族応援キャンペーン | アルビス×キリンビバレッジ | キリン おいしい免疫ケア1ケース30名・アルビスCGC共通商品券1,000円分50名 | 2027-01-05 | https://atari-ba.com/list/buy-drink |
-| 145 | レシート | ラルズ×キリンビバレッジ 冬の毎日を健やかに 家族応援キャンペーン | ラルズ×キリンビバレッジ | レイコップふとんクリーナー3名・BRUNOガラスエアフライヤー5名・アークスグループ商品券1,000円分50名 | 2027-01-05 | https://atari-ba.com/list/buy-drink |
-| 146 | レシート | Coffee Dream キャンペーン（マックスバリュ東海×UCC） | マックスバリュ東海×UCC上島珈琲 | 東京ディズニーシー プライベート・イブニング・パーティーご招待（ペア）100組200名など | 2027-01-06 | https://atari-ba.com/list/buy-drink |
-| 147 | LINE・レシート | ドラッグストアモリ×キリンビバレッジ合同企画 キリンでかなえる自分にエール！ご褒美キャンペーン | ドラッグストアモリ×キリンビバレッジ | ヒツジのいらない枕5名・DOSHISHAゴリラのひとつかみ15名・商品券5,000円分30名 | 2027-01-06 | https://atari-ba.com/list/buy-drink |
-| 148 | レシート | 静岡のものづくりを元気に！キャンペーン | タカラ・エムシー×キリンビバレッジ | おいしい静岡詰め合わせ ものづくりBOX 50名 | 2027-01-07 | https://atari-ba.com/list/buy-drink |
-| 149 | レシート | TT鍋キャンペーン（いなげや×キッコーマンソイフーズ） | いなげや×キッコーマンソイフーズ | リンベル美味百撰 菜花50名・いなげや商品券1,000円分100名 | 2027-01-07 | https://atari-ba.com/list/buy-drink |
-| 150 | レシート | キッコーマン豆乳「TT鍋キャンペーン」（ユニバース×キッコーマンソイフーズ） | ユニバース×キッコーマンソイフーズ | リンベル美味百撰 菜花20名・ユニバース商品券1,000円分100名 | 2027-01-07 | https://atari-ba.com/list/buy-drink |
+| 1 | 即時 | 大谷選手MVOP受賞記念 おむすび引換券プレゼント | ファミリーマート | おむすび無料引換クーポン 最大40,000名 | 2026-12-13 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 2 | 即時 | 2027年度おせちおすすめキャンペーン | コープデリ | ほぺたんポイント2,000ポイント 50名 | 2026-12-14 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 3 | 即時・LINE | トリスハイボール 無料クーポンが26万名に当たる | サントリー | トリスハイボール350ml缶1本 無料引換えクーポン 26万名 | 2026-12-14 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 4 | 即時 | ローソン銀行ATMアンケート マチカフェ無料券がその場で当たる | ローソン | マチカフェ コーヒー(S)無料券 10,000名 | 2026-12-14 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 5 | 即時 | スープはるさめではじめる新習慣！キャンペーン | エースコック | 選べるおいしい肉ギフトコード5,000円相当 60名 | 2026-12-18 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 6 | 即時 | イゾレッタを知って当てよう！ご褒美プレゼント | かどや製油 | Amazonギフトコード2,000円相当 200名 | 2026-12-20 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 7 | 即時 | 12月9日はしそ焼酎「鍛高譚」の日 X限定プレゼントキャンペーン | 合同酒精 | 白糠漁協 恋問売れ筋セット・鍛高譚シリーズセットなど 合計1,209名 | 2026-12-23 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 8 | 即時 | サニパック クリスマスキャンペーン（シナモロール×かもめのサニー） | 日本サニパック | シナモロール×かもめのサニー限定グッズ 合計400名 | 2026-12-24 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 9 | 即時 | HAPPY HOLIDAYSプレゼントキャンペーン | ほっともっと | Nintendo Switch 2 X・Instagram各1名 | 2026-12-24 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 10 | 即時・LINE | グルメスタンプツアー | サントリービバレッジソリューション | グルメカタログギフト100名・ドリンクチケット10,000名 | 2026-12-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 11 | 即時 | トップバリュ 間違いないやつXキャンペーン | イオン | イオンギフトカード5,000円分 100名 | 2026-12-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 12 | 即時 | じぇいとんのクリスマスプレゼントキャンペーン | JTB | QUOカードPay500円分1,000名・Nintendo Switch 2 1名など | 2026-12-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 13 | 即時 | にゃんどでも ピュアチャレンジキャンペーン 第3弾 | 日本ペットフード | コンボ ピュア キャット(200g) 1,000名 | 2026-12-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 14 | 即時・LINE | 潤rich 答えて応募キャンペーン | フジパン | 星野リゾート宿泊ギフト券10万円分 10名 | 2026-12-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 15 | 即時 | ヘアカラーまつりくじ（第5弾） | ウエルシア | 最大30,000 WAON POINT（ハズレなし） | 2027-01-03 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 16 | 即時 | 知れば知るほど！株のクイズチャレンジ | ソフトバンク | モスバーガー1個分のデジタルギフト 3,000名 | 2027-01-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 17 | 即時 | 綾鷹×葬送のフリーレン コラボグッズなどがその場で当たる | コカ・コーラ | フリーレン限定ドリンクチケット・QUOカード・加湿器など 総計120万名 | 2026-12-13 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 18 | 即時 | やかんの麦茶を飲んで当たる！ | コカ・コーラ | PayPayポイント2,000ポイントなど | 2026-12-13 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 19 | 即時・レシート | 本麒麟を買って当てよう！ | キリンビール | 選べるおいしい肉ギフトカード10,000円分 30名 | 2026-12-13 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 20 | 即時・レシート | FIRE飲んで毎日抽選でチャンス！総額100万円分当たる | キリンビバレッジ | えらべるPay最大3,000円分 合計3,500名 | 2026-12-14 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 21 | 即時・LINE・レシート | ネイチャーメイド アサチル＆ヨルチルキャンペーン | 大塚製薬 | ブレインスリープ ピローなど 合計200名 | 2026-12-14 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 22 | 即時・LINE・レシート | PLUSカルピス えらべるPayがその場でもらえる | アサヒ飲料 | えらべるPay100ポイント先着7,500名・1,000ポイント抽選500名 | 2026-12-15 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 23 | 即時・LINE | すみっコぐらし 農園つくるんです オリジナルグッズ当たる 第1弾 | サントリー | オリジナルクッション 300名 | 2026-12-15 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 24 | 即時・LINE | ウマ娘 プリティーダービー オリジナルグッズが当たる 第2弾 | サントリー | オリジナル2wayアクリルスタンド 1,500名 | 2026-12-15 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 25 | 即時・LINE | ZONe・NOPE 超課金支援2026 | サントリー | えらべるPay 5,000円分毎月30名・500円分毎月500名など | 2026-12-24 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 26 | 即時・LINE | みんなで乾杯！QUOカードPayがその場で当たる | 日の出 | QUOカードPay1,000円分など 合計220名 | 2026-12-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 27 | 即時・LINE | スシローで使えるクーポンが合計12,000名に当たる | サントリー | スシロー500円引きクーポン2,000名・200円引きクーポン10,000名 | 2026-12-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 28 | 即時 | 年末カタログギフトプレゼントキャンペーン | 全国都道府県及び全指定都市（宝くじ） | デジタルカタログギフト3,000円相当 20,000名 | 2026-12-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 29 | 即時・レシート | 最大5万円分のデジタルギフトが当たる | 米久 | デジタルギフト最大50,000円分 合計980名 | 2026-12-26 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 30 | 即時 | コカ・コーラ サンタクロースからのプレゼント当たる！（2026冬キャンペーン） | 日本コカ・コーラ | Nintendo Switch 2やPayPayポイントなど | 2026-12-27 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 31 | 即時・LINE | ジョージア×ジョジョの奇妙な冒険 コラボグッズ当たるッ!! | コカ・コーラ | ウォームジャケット・タンブラー・Coke ONドリンクチケットなど | 2026-12-27 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 32 | 即時 | リアルゴールド PayPayポイントがその場で当たる | コカ・コーラ | PayPayポイント100pt 30万名 | 2026-12-27 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 33 | 即時・LINE・レシート | ちいかわ LINEミニアプリシリアル応募キャンペーン | セブン-イレブン | モモンガの包まれブランケット＆クッション300名・QUOカードPay1,000円分1,000名など | 2026-12-27 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 34 | 即時・LINE・レシート | コノスル RELAX YOUR WAY キャンペーン | スマイル（コノスル） | Amazonギフトカード最大1万円分 | 2026-12-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 35 | 即時・LINE・レシート | ふんわりやさしい スクラッチくじでデジタルギフト | 大分製紙 | 選べるデジタルギフト500円分 毎月2,000名 | 2026-12-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 36 | 即時・LINE・レシート | Quoli 買って当てよう！えらべるPayキャンペーン | Quoli | えらべるPay 1,000ポイント 3,000名 | 2026-12-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 37 | 即時・レシート | おちゃめサンタの隠しプレゼントキャンペーン | 成城石井 | オリジナルカッティングボード50名・マグカップなど 総計350名 | 2026-12-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 38 | 即時・LINE・レシート | SPRING VALLEY BREWERY 全国の限定クラフトビールセットが当たる | キリン | クラフトビール12種セットなど 合計1,150名 | 2027-01-04 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 39 | 即時・LINE・レシート | 飲んではじめよう！新・健康習慣キャンペーン | サントリー | Fitbit Inspire 3 30名・ギフトPAY190円分10,000名 | 2027-01-06 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 40 | 即時・レシート | ヘパリーゼW えらべるPayがその場で当たる | ゼリア新薬 | えらべるPay500ポイント1,000名ほか | 2027-01-07 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 41 | レシート | 買い置き常備菜キャンペーン | フジッコ | 選べるe-GIFT 5,000円分など 合計1,000名 | 2027-01-08 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 42 | 即時・LINE・レシート | 新・本麒麟×ゴジラ-0.0 グッズがその場で当たる | キリン | Amazonギフトカード1,000円分など 合計1,600名 | 2027-01-08 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 43 | 即時・LINE・レシート | 家飲み満喫BINGO PayPayポイントが当たる | サントリー | PayPayポイント最大5,000ポイント 合計10,000名 | 2027-01-08 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 44 | 即時・レシート | Coke ON サンリオキャラクターズ グッズなど1,000万名にその場で当たる | コカ・コーラ | グッズ・QUOカードなど 1,000万名 | 2027-01-10 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 45 | 即時 | 紅茶花伝 サンリオキャラクターズ コラボアイテムがその場で当たる 第2弾 | コカ・コーラ | PayPayポイント1,000円分・ぬいぐるみチャーム・BRUNOタンブラー 合計10,500名 | 2027-01-10 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 46 | 即時・LINE・レシート | 10人に1人 PayPayポイント5,000円分が当たっちゃうキャンペーン | ビックカメラ・ソフマップ | PayPayポイント5,000円分（10人に1人） | 2027-01-11 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 47 | 即時 | ゴディバ監修商品 スタンプをためて応募 | ローソン | ローソン専用QUOカードPay 800名・ゴディバ ラグジュアリーボックス85粒入1名 | 2027-01-11 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 48 | 即時・LINE | ウコンの力 冬の大感謝祭！総額777万円山分け | ハウスウェルネスフーズ | えらべるPay 総額777万円分 合計5,282名 | 2027-01-12 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 49 | 即時・LINE・レシート | 酸化防止剤無添加ワイン えらべるPay5,000ポイントがその場で当たる | メルシャン | えらべるPay5,000ポイント 777名 | 2027-01-13 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 50 | 即時 | ハーゲンダッツ200円引クーポンが抽選でもらえる | ローソン | ハーゲンダッツに使える200円引クーポン 50,000名 | 2027-01-14 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 51 | 即時・レシート | 秋のタイヤ総力祭 | アポロステーション | QUOカードPay最大2,000円分合計1,000名・家電合計8名 | 2027-01-15 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 52 | 即時・LINE | BOSCOでごちそうキャンペーン | 日清オイリオ | 国産和牛カタログギフトなど 合計1,000名 | 2027-01-17 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 53 | 即時・LINE・レシート | 翠ジンソーダ×ぐるナイ 全国一斉ゴチになります（締切延長） | サントリー | えらべるPay最大3,000ポイント 合計3,000名 | 2027-01-20 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 54 | 即時・LINE・レシート | ザ・ビタリスト 大人のこだわり応援資金がその場で当たる | アサヒビール | えらべるデジタルポイント5万ポイントなど 合計1,160名 | 2027-01-20 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 55 | 即時・LINE・レシート | ブレンディ スティック コレクションラリーキャンペーン2026 | AGF | giftee Box 1万円分など 合計10,200名 | 2027-01-22 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 56 | 即時・LINE・レシート | クリスピーサンド 25th ANNIVERSARYキャンペーン | ハーゲンダッツ | SANAさんサイン入りチェキなど 合計525名 | 2027-01-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 57 | 即時・LINE | NOPE×ドラクエモンスターズ4 コラボギルT | サントリー | “はぐれメタル”ギルT 100名 | 2027-01-28 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 58 | 即時・LINE・レシート | 買ってONICHAガチャを回そう！キャンペーン | ONICHA | ONICHAオリジナルアクリルチャーム1,000名・選べるデジタルギフト150円分10,000名 | 2027-01-28 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 59 | 即時 | アメリカンビーフ どんぶりペアセットがその場で当たる | 米国食肉輸出連合会 | オリジナルどんぶりペアセットなど 合計1,000名 | 2027-01-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 60 | 即時 | 田苑 金ラベル えらべるPayがその場で当たる | 田苑酒造 | えらべるPay500円分 1,000名 | 2027-01-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 61 | 即時・LINE・レシート | ペローニ 香りの新体験セットキャンペーン | アサヒビール | ペローニ缶・オリジナルグラス・プロフューモのセット 1,000名 | 2027-01-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 62 | 即時・LINE・レシート | 未来のノンアルレモンサワー 本物レモンで、ちょっといい冬キャンペーン | アサヒビール | えらべるPay 100ポイント 5,000名 | 2027-02-01 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 63 | 即時・LINE | ミニッツメイド・Qoo 買ってその場で当たる！（第4弾） | 日本コカ・コーラ | Coke ONドリンクチケット30,000名・Qooカプセルマシンなど | 2027-02-07 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 64 | 即時・LINE・レシート | スターバックス 名前入りオリジナルマグカップが当たる | サントリー | 名前入りオリジナルマグカップ 500名 | 2027-02-08 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 65 | 即時・LINE・レシート | 淡麗グリーンラベル Mrs. GREEN APPLEグッズがその場で当たる | キリンビール | Mrs. GREEN APPLEコラボ大皿など 合計5,000名 | 2027-02-09 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 66 | 即時 | AEON Pay お買物チャレンジ抽選会 | イオン | ホテルペア宿泊・WAON POINTなど 合計105,000本 | 2027-02-09 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 67 | 即時・LINE | ペプシとケンタッキーで最高の年末やで〜！ | サントリー | デジタルKFC CARD 1,000円分 7,000名 | 2027-02-25 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 68 | 即時・LINE・レシート | inバーで えらべるPay200円分がその場で当たる | 森永製菓 | えらべるPay200円分 最大10,000名 | 2027-02-26 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 69 | 即時・LINE | ひやしぼり QUOカードPayがその場で当たる | 小西酒造 | QUOカードPay最大3,000円分 合計1,450名 | 2027-02-28 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 70 | 即時 | たまごくじキャンペーン たまご1年分などがその場で当たる | 日清食品 | たまご1年分10名・えらべるペイ100円分30,000名 | 2027-02-28 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 71 | 即時・LINE・レシート | えらべるPay 最大2,000ポイントプレゼント 第3弾 | ネピア（王子ネピア） | えらべるPay 購入金額の最大20％相当 5,000名 | 2027-02-28 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 72 | 即時・LINE | 自販機限定 気づけば健康意識モード！キャンペーン | キリン | 免疫ケア1箱・GARMINなど 合計2,090名 | 2027-03-02 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 73 | 即時・LINE | コカ・コーラ プレミアリーグ観戦チケットなどが当たる | コカ・コーラ | プレミアリーグ観戦チケット10組20名など | 2027-03-07 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 74 | 即時・LINE・レシート | スコッティ ファイン 拭き家事応援キャンペーン | 日本製紙クレシア | QUOカードPay1,000円分 1,000名 | 2027-03-07 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 75 | 即時・LINE | 自販機限定 キングダム 大将軍への道キャンペーン | アサヒ飲料 | えらべるPay100円分その場で4,640名ほか | 2027-03-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 76 | 即時・LINE・レシート | 豆乳まつりキャンペーン ホテル宿泊・オリジナルグッズが当たる | キッコーマン | ホテル宿泊・ピューロランドのペア・選べるデジタルポイントなど | 2027-03-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 77 | 即時・LINE | ゴディバ商品券が当たる | サントリー | ゴディバ ギフトカード1,000円分 10,000名 | 2027-03-31 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 78 | 即時・レシート | フロリダサンデー G系アイスキャンペーン 2回目 | 赤城乳業 | デジタルギフト1,000円分800名など | 2027-04-30 | https://tokaikensyo.com/sweepstakes/sonoba/ |
+| 79 | LINE・レシート | つゆの素 使ってみて！キャンペーン | 株式会社にんべん | オリジナルデジタルカタログギフト50名・えらべるPay500ポイント300名など | 2026-12-13 | https://atari-ba.com/list/line |
+| 80 | LINE・レシート | これまでも、これからもあなたといっしょに。いつもの笑顔にありがとう。キャンペーン | アサヒグループ食品（和光堂） | アソビュー！こどもとおでかけギフト10,000円相当30名・新潟県産コシヒカリ6kg50名など | 2026-12-14 | https://atari-ba.com/list/line |
+| 81 | LINE・レシート | マウントレーニア 心ほどける、ひとやすみキャンペーン | 森永乳業 | クッションネックピロー・DOCTORAIR エクサガン ポケット・RHYTHM MAGSPEAKER DUO 合計3,000名 | 2026-12-14 | https://atari-ba.com/list/line |
+| 82 | LINE | 「MUGEN-KONBU」飲食店コラボメニューフェア LINE友だち追加＆アンケート回答で当たる「選べる贅沢グルメカード」 | ぐるなび | 選べる贅沢グルメカード2,000（デジタル）30名・Wチャンス20名 | 2026-12-14 | https://atari-ba.com/list/line |
+| 83 | LINE | 26年12月 キリン のどごし コンビニ無料引き換えクーポンが当たる！キャンペーン | キリン | キリン のどごし〈生〉350ml缶1本 コンビニ無料引換券 200,000名 | 2026-12-14 | https://atari-ba.com/list/line |
+| 84 | LINE・レシート | ロイヤルカナン 5歳からの健康チェックキャンペーン2026 | ロイヤルカナン | デジタルギフト3,000円相当 5,000名 | 2026-12-15 | https://atari-ba.com/list/line |
+| 85 | LINE・レシート | 「本を買って“バリスタ kotone“を当てよう」キャンペーン | ネスレ日本×日本出版販売 | ネスカフェ ゴールドブレンド バリスタ kotone等10名・お楽しみコーヒーセット50名 | 2026-12-16 | https://atari-ba.com/list/line |
+| 86 | LINE・レシート | 岩塚製菓×おいしい給食 コラボキャンペーン | 岩塚製菓 | 市原隼人さんサイン入り台本・My箸・アクキー・商品詰合せ | 2026-12-20 | https://atari-ba.com/list/line |
+| 87 | LINE・レシート | ミニッツメイド、Qoo 必ずもらえる最大1,000pt！ランキング上位で豪華賞品も！ | コカ・コーラ | 最大1,000pt・ランキング上位で豪華スイーツカタログギフトなど 4,000名 | 2026-12-20 | https://atari-ba.com/list/line |
+| 88 | LINE | 創業460周年記念キャンペーン 第2弾 | 西川 | アイマッサージャー3名・タニタ体組成計3名・nishikawaタオル40名など | 2026-12-20 | https://atari-ba.com/list/line |
+| 89 | LINE・レシート | 3得！年末福引チャ～ンス！ | ジョイフル本田 | ジョイフル本田商品券30,000円分30名・5,000円分30名・1,000円分300名 | 2026-12-20 | https://atari-ba.com/list/line |
+| 90 | LINE・レシート | 第8弾 おいしい組み合わせキャンペーン | ハローズ×キリンビール | ハローズ商品券2,000円分50名・キリン一番搾り1ケース25名など | 2026-12-21 | https://atari-ba.com/list/line |
+| 91 | LINE | ECサイト限定 かしこくラクして飲み物調達！キャンペーン | アサヒ飲料 | 置き配用マグネット・えらべるPay 500円分・オリジナル大判ブランケットなど 18,451名 | 2026-12-23 | https://atari-ba.com/list/line |
+| 92 | LINE・レシート | ゲンキー×キリンビール共同企画 ゲンキーで一番搾り・晴れ風を買って賞品を当てよう！キャンペーン | ゲンキー×キリンビール | キリンビール 晴れ風1ケース（350ml缶×24本）30名 | 2026-12-23 | https://atari-ba.com/list/line |
+| 93 | LINE | ZONe「選べるZONe ENERGY 1ケース当たる！」 | サントリー | HYPER ZONe ENERGY各種1ケース（24本）計660名 | 2026-12-24 | https://atari-ba.com/list/line |
+| 94 | LINE | 博多の華「博多の贅沢 プレミアムキャンペーン」 | 福徳長酒類 | 博多和牛食べ比べセット150名・博多の華 十五年貯蔵50名 | 2026-12-24 | https://atari-ba.com/list/line |
+| 95 | LINE | ZONe「アークナイツ：エンドフィールド × ZONe ENERGY オリジナルQUOカード当たる!」 | ZONe | オリジナルQUOカード300円分 全6種各100名 計600名 | 2026-12-24 | https://atari-ba.com/list/line |
+| 96 | LINE・レシート | 冬もおいしく免疫ケア！キャンペーン | キリンビバレッジ | ダイソン空気清浄機・エクサガン・JCBギフトカード1000円分 | 2026-12-24 | https://atari-ba.com/list/line |
+| 97 | LINE・レシート | いなげや・サッポロビール共同企画 黒ラベル 生のうまさへの招待キャンペーン | いなげや×サッポロビール | THE HANDMADE GLASS 10名・サッポロ生ビール黒ラベルTHE BAR デジタルチケット2杯100名 | 2026-12-24 | https://atari-ba.com/list/line |
+| 98 | LINE・レシート | シスコーン 今どきグッズをたのしもう！キャンペーン | 日清シスコ | キッズカメラ・アウトドアチェア・デジタルフォトフレームなど 2,500名 | 2026-12-25 | https://atari-ba.com/list/line |
+| 99 | LINE・レシート | 日清のどん兵衛 ＆ 日清焼そばU.F.O.×僕のヒーローアカデミア コラボキャンペーン | 日清食品 | フィギュアとオリジナルアクリル背景・台座の3点セット 1,500名 | 2026-12-25 | https://atari-ba.com/list/line |
+| 100 | LINE・レシート | ボディメンテ×B.LEAGUE THE DAY.キャンペーン | 大塚製薬 | Bリーグ オールスター2027観戦ペアチケット宿泊券付・BAKUNE Mesh上下セット・PayPayポイント500円分など 2,925名 | 2026-12-25 | https://atari-ba.com/list/line |
+| 101 | LINE・レシート | 牧場しぼり シナモロールといっしょに！ミルク愛すキャンペーン | 江崎グリコ | シナモロールセット・えらべるデジタルポイント・限定スマートフォン壁紙など | 2026-12-25 | https://atari-ba.com/list/line |
+| 102 | LINE・レシート | ドトール×シナモロール クリスマスキャンペーン第1弾 | ドトールコーヒー | タンブラー・靴下 350名 | 2026-12-25 | https://atari-ba.com/list/line |
+| 103 | LINE・レシート | ＢＯＳＳコーヒー大感謝祭！！ | ユニバース×サントリーフーズ | 最大100円分キャッシュバック | 2026-12-25 | https://atari-ba.com/list/line |
+| 104 | LINE・レシート | おうちジョージア ケース購入限定ジョジョグッズ当たる！～仕切りプレート～ | コカ・コーラ | 仕切りプレート（2枚セット）3,000名 | 2026-12-27 | https://atari-ba.com/list/line |
+| 105 | LINE | エスタック 「立ち直る、強さを。」回復キャンペーン | エスエス製薬 | BAKUNE Dry Men's／Women's 上下セット 50名 | 2026-12-27 | https://atari-ba.com/list/line |
+| 106 | LINE・レシート | レシートを撮ってLINEで応募！トミカプレミアム キャンペーン2026 | タカラトミー | オリジナルトミカプレミアム 日産 SKYLINE GT-R(BCNR33) 5,000名 | 2026-12-27 | https://atari-ba.com/list/line |
+| 107 | LINE・レシート | コカ・コーラ お茶製品 食卓ジャンボ2026年末 最大1万円全額還元 | コカ・コーラ | 最大1万円全額現金還元・デジタルポイント最大2000pt 1,000名 | 2026-12-27 | https://atari-ba.com/list/line |
+| 108 | LINE・レシート | 焼肉屋さかい・肉匠坂井・七輪坂井・カルビ大陸 歳末プレゼントキャンペーン | 焼肉坂井ホールディングス | Nintendo Switch2・JTBトラベルギフト30,000円分・お食事券 46名 | 2026-12-27 | https://atari-ba.com/list/line |
+| 109 | LINE・レシート | ラッキージョージア | 日本コカ･コーラ | ジョージア製品等 | 2026-12-28 | https://atari-ba.com/list/line |
+| 110 | LINE・レシート | アールおじさんと一緒に体調管理だべぇキャンペーン | 明治 | アールおじさんオリジナル着るビーズクッション10名・フード付きブランケット90名 | 2026-12-28 | https://atari-ba.com/list/line |
+| 111 | LINE・レシート | リカルデント 年末ドリームキャンペーン | モンデリーズ・ジャパン | えらべるPay総額300万円分（1等10,000円分100名・2等5,000円分200名・3等1,000円分1,000名） | 2026-12-28 | https://atari-ba.com/list/line |
+| 112 | LINE | GUM歯科健診応援キャンペーン2026 | サンスター株式会社 | えらべるPay 1,000ポイント 6,000名 | 2026-12-31 | https://atari-ba.com/list/line |
+| 113 | LINE・レシート | JAあいち経済連 金のあいち米 新米キャンペーン 2026 | JAあいち経済連 | 10万円分旅行券・愛ひとつぶパックご飯・あいち牛すき焼き用ロースなど 1,976名 | 2026-12-31 | https://atari-ba.com/list/line |
+| 114 | LINE・レシート | MARUCHAN QTTA「ホロライブオリジナルアイテムなどが、抽選で合計1,000名様に当たる！キャンペーン」 | 東洋水産 | 直筆コメント入りオリジナルポスター3名・オリジナルQUOカード1,000円分600名など 合計1,000名 | 2026-12-31 | https://atari-ba.com/list/line |
+| 115 | LINE | #山口まんぷくグルメキャンペーン | 山口県観光連盟 | ふくだるまぬいぐるみ（大）2色セット10名・（小）5色セット10名 | 2026-12-31 | https://atari-ba.com/list/line |
+| 116 | LINE | くばら「あごだしつゆ」おかげさまで発売10周年プレゼントキャンペーン | 久原醤油 | とびうおちゃん帽子・くばら商品詰め合わせ | 2026-12-31 | https://atari-ba.com/list/line |
+| 117 | LINE・レシート | パンどろぼうとハコネーゼでせかいいちおいしいパンレシピを作ろう！キャンペーン | 創味食品 | オリジナルお買い物バッグ400名・めじるしキーホルダー800名など 合計3,160名 | 2026-12-31 | https://atari-ba.com/list/line |
+| 118 | LINE・レシート | カラフルビスケットDaysキャンペーン | ブルボン | オリジナルQUOカード（500円分）またはブルボン商品詰合せ 600名 | 2026-12-31 | https://atari-ba.com/list/line |
+| 119 | LINE・レシート | 濃厚チョコブラウニー「この濃厚さを伝えたい プレゼントキャンペーン」 | ブルボン | オリジナルQUOカード（500円分）各100名・濃厚チョコブラウニー詰合せ100名 | 2026-12-31 | https://atari-ba.com/list/line |
+| 120 | LINE・レシート | クリスマス抽選会 | 野村不動産 | 巨大クリスマスブーツに入ったお菓子の詰め合わせ、BLUE FRONT SHIBAURAの商業店舗が厳選した賞品（12月19日から応募開始） | 2026-12-20 | https://atari-ba.com/list/line |
+| 121 | LINE・レシート | クリスマスDreamルーレット | イクスピアリ | シェラトン・グランデ・トーキョーベイ・ホテル宿泊券（1泊2日）、イクスピアリお買い物券、ショップ商品など（12月18日から応募開始） | 2026-12-25 | https://atari-ba.com/list/line |
+| 122 | LINE・レシート | 食べて当てて、旅気分。SOU＋YOU 世界を味わう旅キャンペーン | ウエニ貿易 | JTBトラベルギフト1万円分、カンボジア伝統焼き菓子など | 2026-12-31 | https://atari-ba.com/list/line |
+| 123 | LINE・レシート | アリナミン｜サンリオキャラクターズ アリナミンで君にエールを！キャンペーン | アリナミン | サンリオキャラクターズ オリジナルデザイングッズ（エコバッグ、ネックストラップ、ぬいぐるみ、ヘアクリップ、ブランケット、QUOカード） 1,200名 | 2026-12-31 | https://atari-ba.com/list/line |
+| 124 | 即時 | ジョージア×ジョジョの奇妙な冒険 コークオンでジョージア缶製品を買うといずれか必ず当たる！キャンペーン | コカ・コーラ | ジョージア缶製品1本無料Coke ONドリンクチケット・Coke ONスタンプ・スマホ壁紙など | 2026-12-13 | https://atari-ba.com/list/buy-drink |
+| 125 | レシート | 毎日続けよう！冬の健康応援キャンペーン | ヨークベニマル×KIRIN×福島テレビ | ペア宿泊券・大江戸温泉物語4万円分・那須どうぶつ王国ペア券・セブン＆アイ商品券等 | 2026-12-14 | https://atari-ba.com/list/buy-drink |
+| 126 | レシート | まちの笑顔をふやそうキャンペーン第４弾（とりせん・サントリー） | とりせん×サントリー | 群馬クレインサンダーズVIPルーム観戦ご招待10組20名・サイン入りレプリカユニフォーム5名など | 2026-12-15 | https://atari-ba.com/list/buy-drink |
+| 127 | レシート | Tea Party with Twinings（ラルズ×片岡物産） | ラルズ×片岡物産 | BURLEIGHブルーキャリコ カップ＆ソーサー（2客）5名・アークス商品券2,000円分50名 | 2026-12-17 | https://atari-ba.com/list/buy-drink |
+| 128 | レシート | Coffee Dream キャンペーン（ドン・キホーテ・ユニー×UCC） | ドン・キホーテ・ユニー×UCC上島珈琲 | 東京ディズニーシー プライベート・イブニング・パーティーご招待（ペア）100組200名など | 2026-12-17 | https://atari-ba.com/list/buy-drink |
+| 129 | レシート | Earl Grey, All Day. いつでも香る、アールグレイ キャンペーン | コープこうべ×片岡物産 | BURLEIGHブロッサムキャリコカップ＆ソーサー（2客）10名・JCBギフトカード2,000円分50名 | 2026-12-17 | https://atari-ba.com/list/buy-drink |
+| 130 | レシート | UCC×イズミ65周年CoffeeDreamキャンペーン | UCC×イズミ | 貸切ペアチケット・Wチャンス25周年巾着 | 2026-12-20 | https://atari-ba.com/list/buy-drink |
+| 131 | レシート | よしもとお笑いライブ～ネタ＆ミニ新喜劇～貸切公演ご招待キャンペーン | 阪急オアシス・イズミヤ・デイリーカナート・関西スーパー×ダイドードリンコ | よしもとお笑いライブ貸切公演ペアチケット 150組300名 | 2026-12-20 | https://atari-ba.com/list/buy-drink |
+| 132 | レシート | オークワ×サントリーフーズ共同企画 おやこで学ぼう いのちのめぐりキャンペーン | オークワ×サントリーフーズ | 親子で環境を学ぼうinアドベンチャーワールドご招待・UCギフトカード10,000円分 50名 | 2026-12-25 | https://atari-ba.com/list/buy-drink |
+| 133 | レシート | 寒い日こそ、元気をチャージ！inゼリーで冬の体調管理ＣＰ | 森永製菓 | inゼリー1ケースまたはYAMAZEN遠赤外線カーボンヒーター | 2026-12-25 | https://atari-ba.com/list/buy-drink |
+| 134 | レシート | ベルク社員考案！毎月届く！4ヶ月連続生鮮食品ギフトお届けキャンペーン | ベルク×アサヒ飲料 | 生鮮食品カタログギフト10名・箱根小涌園ユネッサン パスポート10組30名など | 2026-12-26 | https://atari-ba.com/list/buy-drink |
+| 135 | 即時 | 綾鷹 必ずもらえる！選べる100ポイント | 日本コカ･コーラ | 選べる100ポイント | 2026-12-27 | https://atari-ba.com/list/buy-drink |
+| 136 | 即時 | コカ・コーラ「コカ・コーラを注文するとその場で当たる！」 | コカ・コーラ | PayPayポイント500円分400名・コカ･コーラ全製品1本無料Coke ONドリンクチケット25,000名 | 2026-12-28 | https://atari-ba.com/list/buy-drink |
+| 137 | レシート | 幼児のみもの「まいにち成長するきみを パウっと応援キャンペーン」第二弾 | 江崎グリコ | パウ・パトロール オリジナルおえかきセット 200名 | 2026-12-28 | https://atari-ba.com/list/buy-drink |
+| 138 | 即時 | 対象自販機限定！ジョジョの奇妙な冒険オリジナルグッズが当たる！ | コカ・コーラ | リバーシブルデザインライトダウンジャケット・LEDライト・スマホリングなど | 2026-12-31 | https://atari-ba.com/list/buy-drink |
+| 139 | レシート | ひと息つこっか。よりそいアーモンドキャンペーン | キッコーマンソイフーズ | 寺西拓人チャーム付きポーチ・オリジナルデザインQUOカードPay 500円分 5,000名 | 2026-12-31 | https://atari-ba.com/list/buy-drink |
+| 140 | LINE・レシート | 26年秋冬もスティックと出かけよう！コラボ・タンブラープレゼントキャンペーン | ネスレ日本 | NESCAFE×THERMOSコラボ真空断熱ケータイマグ等 1,000名 | 2026-12-31 | https://atari-ba.com/list/buy-drink |
+| 141 | レシート | 対象商品を買って！健康習慣応援キャンペーン（全道アークスグループ＆サントリーフーズ） | 東光ストア・道東アークス・道南ラルズ・道北アークス・福原・ラルズ×サントリー | 特茶1ケース・アークスRARAポイント1,000ポイント300名 | 2026-12-31 | https://atari-ba.com/list/buy-drink |
+| 142 | レシート | 健康管理をして静岡の「極上」を当てようキャンペーン | スーパー田子重×静岡朝日テレビ×キリン | 峯野牛サーロインステーキ10名・このはなの恵み5kg10名・JCB商品券1,000円分20名 | 2027-01-04 | https://atari-ba.com/list/buy-drink |
+| 143 | LINE・レシート | フィール×キリンビバレッジ共同企画 午後の紅茶 ティーパーティー | フィール×キリンビバレッジ | 午後の紅茶ティーパーティーご招待18組36名・焼き菓子詰合せ20名・午後の紅茶詰め合わせ50名 | 2027-01-05 | https://atari-ba.com/list/buy-drink |
+| 144 | レシート | モンカフェ「心ほどける冬の贅沢 モンカフェとご褒美」（ダイエー×片岡物産） | ダイエー×片岡物産 | カタログギフト・BALMUDA The Pot・Soundcore Liberty 4など 665名 | 2027-01-05 | https://atari-ba.com/list/buy-drink |
+| 145 | レシート | 三和・フードワン×キリンビバレッジ共同企画「午後の紅茶 ティーパーティー」 | 三和・フードワン×キリンビバレッジ | 午後の紅茶ティーパーティーペアご招待15組30名・三和商品券3,000円分10名 | 2027-01-05 | https://atari-ba.com/list/buy-drink |
+| 146 | LINE・レシート | アルビス・キリンビバレッジ共同企画 みんなの元気をサポート！家族応援キャンペーン | アルビス×キリンビバレッジ | キリン おいしい免疫ケア1ケース30名・アルビスCGC共通商品券1,000円分50名 | 2027-01-05 | https://atari-ba.com/list/buy-drink |
+| 147 | レシート | ラルズ×キリンビバレッジ 冬の毎日を健やかに 家族応援キャンペーン | ラルズ×キリンビバレッジ | レイコップふとんクリーナー3名・BRUNOガラスエアフライヤー5名・アークスグループ商品券1,000円分50名 | 2027-01-05 | https://atari-ba.com/list/buy-drink |
+| 148 | レシート | Coffee Dream キャンペーン（マックスバリュ東海×UCC） | マックスバリュ東海×UCC上島珈琲 | 東京ディズニーシー プライベート・イブニング・パーティーご招待（ペア）100組200名など | 2027-01-06 | https://atari-ba.com/list/buy-drink |
+| 149 | LINE・レシート | ドラッグストアモリ×キリンビバレッジ合同企画 キリンでかなえる自分にエール！ご褒美キャンペーン | ドラッグストアモリ×キリンビバレッジ | ヒツジのいらない枕5名・DOSHISHAゴリラのひとつかみ15名・商品券5,000円分30名 | 2027-01-06 | https://atari-ba.com/list/buy-drink |
+| 150 | レシート | 静岡のものづくりを元気に！キャンペーン | タカラ・エムシー×キリンビバレッジ | おいしい静岡詰め合わせ ものづくりBOX 50名 | 2027-01-07 | https://atari-ba.com/list/buy-drink |
+| 151 | レシート | TT鍋キャンペーン（いなげや×キッコーマンソイフーズ） | いなげや×キッコーマンソイフーズ | リンベル美味百撰 菜花50名・いなげや商品券1,000円分100名 | 2027-01-07 | https://atari-ba.com/list/buy-drink |
+| 152 | レシート | キッコーマン豆乳「TT鍋キャンペーン」（ユニバース×キッコーマンソイフーズ） | ユニバース×キッコーマンソイフーズ | リンベル美味百撰 菜花20名・ユニバース商品券1,000円分100名 | 2027-01-07 | https://atari-ba.com/list/buy-drink |
+| 153 | レシート | キッコーマン豆乳「TT鍋キャンペーン」（カスミ×キッコーマンソイフーズ） | カスミ×キッコーマンソイフーズ | リンベル美味百撰 菜花50名・カスミ商品券1,000円分100名 | 2027-01-07 | https://atari-ba.com/list/buy-drink |
+| 154 | レシート | キッコーマン豆乳「TT鍋キャンペーン」（生活協同組合コープさっぽろ×キッコーマンソイフーズ） | 生活協同組合コープさっぽろ×キッコーマンソイフーズ | リンベル美味百撰 菜花20名・JCBギフトカード1,000円分50名 | 2027-01-07 | https://atari-ba.com/list/buy-drink |
 
 ## 注意・未確認事項
 
-- 締切は出典一覧ページの表示を転記したもの（年は2026-12-11基準で補完）。レシート購入期限・登録期限が応募締切より早い案件が多いため、公式ページでの確認が必須。
+- 締切は出典一覧ページの表示を転記したもの（年は2026-12-12基準で補完）。レシート購入期限・登録期限が応募締切より早い案件が多いため、公式ページでの確認が必須。
 - 地域限定・店舗限定・20歳以上限定（酒類等）・購入必須の案件を含む。全国・購入不要とは限らない。
 - 規約（自動応募・複数アカウント・重複応募の可否）は未確認。応募フェーズ前に個別確認が必要。
 - URLは出典一覧ページであり、公式応募ページそのものではない。公式リンクは出典ページ内の各案件から辿る。
