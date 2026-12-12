@@ -1,9 +1,9 @@
-# 懸賞候補収集 collect-a（購入不要Web/X・158件）
+# 懸賞候補収集 collect-a（購入不要Web/X・155件）
 
-- 収集日：2026-12-12
-- 条件：購入不要、WebまたはX応募、締切が2026-12-13以降（未来）。Instagram/LINE/アプリ専用・郵送専用・購入/レシート/シリアル必須は除外。
-- **規約未確認：全158件。** 応募前に各公式ページで応募規約・自動応募/Bot禁止・応募回数・対象地域/年齢を必ず確認すること。本ファイルは収集のみで応募はしていない。
-- URLについて：個別公式URLを確認できた147〜150はそのURL、それ以外は出典一覧URL（懸賞手帖/アタリバ/試供品・無料サンプルマガジン、2026-12-11〜12時点の掲載）。公式応募先は出典一覧内の各キャンペーンリンクから辿ること。出典一覧の分類・締切が公式と異なる可能性があるため、締切・賞品は公式で再確認すること。
+- 収集日：2026-12-13
+- 条件：購入不要、WebまたはX応募、締切が2026-12-14以降（未来）。Instagram/LINE/アプリ専用・郵送専用・購入/レシート/シリアル必須は除外。
+- **規約未確認：全155件。** 応募前に各公式ページで応募規約・自動応募/Bot禁止・応募回数・対象地域/年齢を必ず確認すること。本ファイルは収集のみで応募はしていない。
+- URLについて：個別公式URLを確認できた147〜150はそのURL、それ以外は出典一覧URL（懸賞手帖/アタリバ/試供品・無料サンプルマガジン、2026-12-11〜13時点の掲載）。公式応募先は出典一覧内の各キャンペーンリンクから辿ること。出典一覧の分類・締切が公式と異なる可能性があるため、締切・賞品は公式で再確認すること。
 - 形式：名前｜主催｜賞品｜締切｜形式｜URL｜規約
 
 | # | 名前 | 主催 | 賞品 | 締切 | 形式 | URL | 規約 |
@@ -95,82 +95,78 @@
 | 85 | Amazonギフト券プレゼント | HJ文庫 | Amazonギフト券1,000円分5名 | 2026-12-15 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
 | 86 | ジェリープレミアムコフレプレゼント | ASTALIFT（アスタリフト） | ジェリープレミアムコフレ100名 | 2026-12-15 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
 | 87 | #メルカリで買ったもの自慢公式Xキャンペーン | 株式会社メルカリ | メルカリポイント1,000円分100名 | 2026-12-15 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
-| 88 | ダンディーQUOカードプレゼントキャンペーン | フタバ食品 | オリジナルQUOカード1,000円分500名 | 2026-12-13 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 89 | ムロハンズ第二弾発売記念リポストキャンペーン | ハンズ | ムロハンズグッズ全種セット | 2026-12-13 | X | https://atari-ba.com/list/open | 規約未確認 |
-| 90 | 大谷選手MVOP受賞記念おむすび引換券プレゼントキャンペーン | ファミリーマート | おむすび無料引換クーポン40,000名 | 2026-12-13 | X | https://atari-ba.com/list/open | 規約未確認 |
-| 91 | チャレンジ省資源宣言プレゼントキャンペーン | 九都県市首脳会議廃棄物問題検討委員会 | 生ごみ処理機等計125名 | 2026-12-14 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 92 | 2027年度おせちおすすめキャンペーン | コープデリ生活協同組合連合会 | ほぺたんポイント2,000ポイント50名 | 2026-12-14 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 93 | 本格ビールになった本麒麟感想投稿キャンペーン | キリン | 本麒麟350ml缶1ケース500名 | 2026-12-14 | X | https://atari-ba.com/list/open | 規約未確認 |
-| 94 | 予約開始記念フォローリポストキャンペーン | タイトー | NIKKEソーダフィギュア購入金額分クーポンコード | 2026-12-14 | X | https://atari-ba.com/list/open | 規約未確認 |
-| 95 | 超敏感肌まもろうプロジェクト | ユースキン製薬 | ユースキンシソラトライアルセット3,000名 | 2026-12-15 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 96 | 花王トクトクフェス開催記念フォロー＆リポストキャンペーン | レデイ薬局×花王 | 花王商品詰め合わせ20名 | 2026-12-15 | X | https://atari-ba.com/list/open | 規約未確認 |
-| 97 | 道の駅来夢とごうち戸河内ウイスキーケーキプレゼント（JAFナビ） | JAF（日本自動車連盟） | 戸河内ウイスキーケーキ3名 | 2026-12-18 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 98 | チェーンストアお買い物川柳大募集 | 日本チェーンストア協会 | 商品詰め合わせ1,000名ほか | 2026-12-20 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 99 | スープはるさめではじめる新習慣！キャンペーン | エースコック | 選べる肉ギフトコード5,000円相当60名 | 2026-12-20 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 100 | 小和田哲男文化講演会無料ご招待 | 小学館・一ツ橋綜合財団 | 文化講演会無料招待チケット120名 | 2026-12-20 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 101 | イゾレッタを知って当てよう！ご褒美プレゼントキャンペーン | かどや製油 | Amazonギフトコード2,000円相当200名 | 2026-12-20 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 102 | 第30回阿寒丹頂の里鶴クイズ | 釧路市タンチョウ鶴愛護会 | 釧路の特産品計45名 | 2026-12-21 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 103 | SEED×ガンダムSEED FREEDOM ZERO冬のおでかけキャンペーン | シード | オリジナルめじるしチャーム | 2026-12-21 | X | https://atari-ba.com/list/open | 規約未確認 |
-| 104 | ルル75周年かぜのマストアイテムプレゼントキャンペーン | 第一三共ヘルスケア | かぜのマストアイテム等計229名 | 2026-12-23 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 105 | 12月9日はしそ焼酎鍛高譚の日X限定プレゼントキャンペーン | 合同酒精 | 海産物セット/鍛高譚シリーズセット1,209名 | 2026-12-23 | X | https://atari-ba.com/list/open | 規約未確認 |
-| 106 | 映画『VIVANT』公開記念ラストピースキャンペーン | 東宝株式会社 | 賞品25名（詳細は出典一覧） | 2026-12-24 | X | https://atari-ba.com/list/open | 規約未確認 |
-| 107 | 日本製の魅力を体験しよう！家庭紙詰め合わせプレゼント | いこーよ | 家庭紙詰め合わせ3,000円相当30名 | 2026-12-24 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 108 | HAPPY HOLIDAYSプレゼントキャンペーン（X枠） | ほっともっと | Nintendo Switch 2 2名 | 2026-12-24 | X | https://atari-ba.com/list/open | 規約未確認 |
-| 109 | クリスマスレシピ＆キャンペーン | Nadia | 人気商品詰め合わせセット30名 | 2026-12-25 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 110 | トップバリュの間違いないやつXキャンペーン | イオントップバリュ | イオンギフトカード5,000円分/詰め合わせ120名 | 2026-12-25 | X/Web | https://atari-ba.com/list/open | 規約未確認 |
-| 111 | にゃんどでもピュアチャレンジキャンペーン第3弾 | 日本ペットフード | コンボピュアキャット200g | 2026-12-25 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 112 | スシロー×可哀想に！デジタルお食事券SNSキャンペーン | あきんどスシロー | デジタルお食事券10,000円分20名 | 2026-12-27 | X | https://atari-ba.com/list/open | 規約未確認 |
-| 113 | 石川晟也コラボキャンペーン | 第一興商 | オリジナルデザインUSBカイロ10名 | 2026-12-27 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 114 | おいしく食べて農業応援！食の実りプレゼントキャンペーン | JA共済 | 農産物3コース各100名 | 2026-12-31 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 115 | マルシィ×ドラマ『ハイド＆シーク』キャンペーン | 第一興商 | 直筆サイン入りキャンドル9名 | 2026-12-31 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 116 | BOØWYコラボキャンペーン | 第一興商 | オリジナルデザインキーケース10名 | 2026-12-31 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 117 | アニカラ年忘れキャンペーン | 第一興商 | QUOカードPay10,000円分10名/ビールジョッキ30名 | 2026-12-31 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 118 | プチシリーズご当地プチクマ総選挙キャンペーン | ブルボン | 詰め合わせ・ステッカー24名 | 2026-12-31 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 119 | GB month〜2026 Winter〜 | グラムビューティーク（イオンリテール） | 豪華お年玉1,000名 | 2027-01-03 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 120 | #秘密の洋志くん公開キャンペーン（X枠） | INGRACE | 直筆サイン＆お名前入りドライヤー | 2027-01-06 | X | https://atari-ba.com/list/open | 規約未確認 |
-| 121 | Da-iCEコラボキャンペーン | 第一興商 | オリジナルデザインUSBメモリ10名 | 2027-01-11 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 122 | Kroiコラボキャンペーン | 第一興商 | サイン入りポスター10名 | 2027-01-11 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 123 | フェイタスZプレミアム効きめで選ぶキャンペーン | 久光製薬株式会社 | カタログギフト18名/Wチャンスデジタルギフト982名 | 2027-01-11 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 124 | SIX LOUNGE第1弾1番星キャンペーン | 第一興商 | 直筆サイン入り星形トレイ30名 | 2027-01-11 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 125 | クッキングソルト50周年記念クイズ | 公益財団法人塩事業センター | ビッグクッション/QUOカード5,000円分計60名 | 2027-01-13 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 126 | Levätä×REJECTコラボXフォロー＆リポストキャンペーン | REJECT | オリジナルグッズセット10名 | 2027-01-14 | X | https://atari-ba.com/list/open | 規約未確認 |
-| 127 | お菓子クイズキャンペーン | 全日本菓子協会 | お菓子詰め合わせ | 2027-01-15 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 128 | ニュートロ総選挙キャンペーン | ニュートロ | 100周年アソートセット | 2027-01-15 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 129 | ゆず30周年コラボキャンペーン | 第一興商 | DAMオリジナルメタルポスター10名 | 2027-01-17 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 130 | Eveコラボキャンペーン | 第一興商 | 卓上USB加湿器30名 | 2027-01-17 | Web | https://atari-ba.com/list/open | 規約未確認 |
-| 131 | 交通安全診断プレゼント | JA共済 | トートバッグなど | 2027-02-19 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 132 | 読者プレゼント（山形県産塩セットなど） | gatta! | 山形県産の塩セット3名など | 2026-12-31 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 133 | たれとしゃぶしゃぶ用調味料プレゼント | モランボン | たれ・調味料4品100名 | 2027-01-05 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 134 | 家電大賞投票プレゼント | 家電大賞（出典表記） | 家電27名・ギフト券100名 | 2027-01-04 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 135 | 米寿記念プレゼント | セメダイン | 4品セット500名・純金キャップ賞1名 | 2027-01-18 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 136 | ビスケットまつりクイズ | ビスケットまつり（出典表記） | 旅行券28名・ビスケット2,280名 | 2027-03-08 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 137 | かんきつのバスソルトクイズプレゼント | 伯方の塩 | かんきつのバスソルト10名 | 2026-12-31 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 138 | クイズプレゼント | 電池工業会 | JCBギフトカード5万円分5名・QUOカード1,000円分100名 | 2026-12-31 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 139 | 換気の日クイズプレゼント | 日本電機工業会 | 神戸牛ステーキ用430g10名・キャベツピーラー100名 | 2027-01-11 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 140 | おもちゃアンケートプレゼント | トイカード | おもちゃ50名 | 2027-01-31 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 141 | ネックレスプレゼント | ファイテン | ネックレス20名 | 2026-12-14 | X | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 142 | QBB×サンリオキャンペーン | QBB（六甲バター） | ポーチとチーズデザート計30名 | 2026-12-13 | X | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 143 | QUOカードPayプレゼント | フジテレビ | QUOカードPay1万円分100名 | 2026-12-13 | X | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 144 | フランスペア旅行プレゼント | ティファール | フランスへのペア旅行2組 | 2026-12-25 | Web/X | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 145 | 外出用ウェットティッシュクイズプレゼント | ユニ・チャーム | 外出用ウェットティッシュ60名 | 2027-01-13 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 146 | アマノフーズ具王みそ汁プレゼント | アサヒグループ食品 | 具王みそ汁5食セット100名 | 2027-01-05 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
-| 147 | キルミネイト発売決定記念Amazonギフトカードプレゼントキャンペーン | 株式会社アニプレックス | Amazonギフトカード5,000円分10名 | 2026-12-15 | X | https://www.aniplex.co.jp/news/detail/?id=71808 | 規約未確認 |
-| 148 | BOATRACE FIGHTERフォロー＆リポストキャンペーン | 一般財団法人BOATRACE振興会 | Amazonデジタルギフト10,000円分50名/引用500円分20名 | 2026-12-20 | X | https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612343521 | 規約未確認 |
-| 149 | BOATRACE FIGHTER BONUS STAGEキャンペーン | 一般財団法人BOATRACE振興会 | オリジナルアーケードコントローラーとステッカー10名 | 2026-12-20 | X | https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612343521 | 規約未確認 |
-| 150 | 幹事さん応援キャンペーン | 株式会社Rebase（インスタベース） | Amazonギフトカード10,000円分5名 | 2026-12-20 | X | https://prtimes.jp/main/html/rd/p/000000179.000021828.html | 規約未確認 |
-
-| 151 | "推し仁木"フォトコンテスト2026 | 仁木町観光協会 | 最優秀賞賞金3万円＋仁木産米10kgほか | 2027-01-31 | Web | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
-| 152 | デコラッシュ15周年復刻柄投票キャンペーン | プラス株式会社 | 復刻デコラッシュ全柄各1個10名 | 2027-01-05 | Web | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
-| 153 | うまくいく開運キーホルダープレゼント | 新冠町観光協会 | うまくいく開運キーホルダー（馬蹄チャーム）3名 | 2026-12-31 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
-| 154 | VESTEX Xクリスマスプレゼント | ルームワークス（VESTEX） | ゲーミングチェア・ワイヤレススマホ充電器・ストラップキーホルダー計6名 | 2026-12-25 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
-| 155 | サニパック クリスマスキャンペーン（シナモロール×かもめのサニー） | サニパック | シナモロール×かもめのサニー2027年カレンダーなど400名 | 2026-12-24 | X | https://atari-ba.com/list/open | 規約未確認 |
-| 156 | プランタン100ユーロ分ギフトカードプレゼント | フランス観光開発機構（フランス観光局） | パリ・プランタン100ユーロ分ギフトカード（現地受取）2名 | 2026-12-23 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
-| 157 | ROGワイヤレスゲーミングマウス他プレゼント | 楽天グループ（Rakuten eSports & MCN） | ASUS ROG Harpe II Aceワイヤレスゲーミングマウス1名/AMDマウスパッド10名 | 2026-12-20 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
-| 158 | NMNスキンブースター3STEPセットプレゼント | starlike（STAR LIKE） | NMNスキンブースター3STEPセット10名 | 2026-12-17 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
+| 88 | チャレンジ省資源宣言プレゼントキャンペーン | 九都県市首脳会議廃棄物問題検討委員会 | 生ごみ処理機等計125名 | 2026-12-14 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 89 | 2027年度おせちおすすめキャンペーン | コープデリ生活協同組合連合会 | ほぺたんポイント2,000ポイント50名 | 2026-12-14 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 90 | 本格ビールになった本麒麟感想投稿キャンペーン | キリン | 本麒麟350ml缶1ケース500名 | 2026-12-14 | X | https://atari-ba.com/list/open | 規約未確認 |
+| 91 | 予約開始記念フォローリポストキャンペーン | タイトー | NIKKEソーダフィギュア購入金額分クーポンコード | 2026-12-14 | X | https://atari-ba.com/list/open | 規約未確認 |
+| 92 | 超敏感肌まもろうプロジェクト | ユースキン製薬 | ユースキンシソラトライアルセット3,000名 | 2026-12-15 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 93 | 花王トクトクフェス開催記念フォロー＆リポストキャンペーン | レデイ薬局×花王 | 花王商品詰め合わせ20名 | 2026-12-15 | X | https://atari-ba.com/list/open | 規約未確認 |
+| 94 | 道の駅来夢とごうち戸河内ウイスキーケーキプレゼント（JAFナビ） | JAF（日本自動車連盟） | 戸河内ウイスキーケーキ3名 | 2026-12-18 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 95 | チェーンストアお買い物川柳大募集 | 日本チェーンストア協会 | 商品詰め合わせ1,000名ほか | 2026-12-20 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 96 | スープはるさめではじめる新習慣！キャンペーン | エースコック | 選べる肉ギフトコード5,000円相当60名 | 2026-12-20 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 97 | 小和田哲男文化講演会無料ご招待 | 小学館・一ツ橋綜合財団 | 文化講演会無料招待チケット120名 | 2026-12-20 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 98 | イゾレッタを知って当てよう！ご褒美プレゼントキャンペーン | かどや製油 | Amazonギフトコード2,000円相当200名 | 2026-12-20 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 99 | 第30回阿寒丹頂の里鶴クイズ | 釧路市タンチョウ鶴愛護会 | 釧路の特産品計45名 | 2026-12-21 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 100 | SEED×ガンダムSEED FREEDOM ZERO冬のおでかけキャンペーン | シード | オリジナルめじるしチャーム | 2026-12-21 | X | https://atari-ba.com/list/open | 規約未確認 |
+| 101 | ルル75周年かぜのマストアイテムプレゼントキャンペーン | 第一三共ヘルスケア | かぜのマストアイテム等計229名 | 2026-12-23 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 102 | 12月9日はしそ焼酎鍛高譚の日X限定プレゼントキャンペーン | 合同酒精 | 海産物セット/鍛高譚シリーズセット1,209名 | 2026-12-23 | X | https://atari-ba.com/list/open | 規約未確認 |
+| 103 | 映画『VIVANT』公開記念ラストピースキャンペーン | 東宝株式会社 | 賞品25名（詳細は出典一覧） | 2026-12-24 | X | https://atari-ba.com/list/open | 規約未確認 |
+| 104 | 日本製の魅力を体験しよう！家庭紙詰め合わせプレゼント | いこーよ | 家庭紙詰め合わせ3,000円相当30名 | 2026-12-24 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 105 | HAPPY HOLIDAYSプレゼントキャンペーン（X枠） | ほっともっと | Nintendo Switch 2 2名 | 2026-12-24 | X | https://atari-ba.com/list/open | 規約未確認 |
+| 106 | クリスマスレシピ＆キャンペーン | Nadia | 人気商品詰め合わせセット30名 | 2026-12-25 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 107 | トップバリュの間違いないやつXキャンペーン | イオントップバリュ | イオンギフトカード5,000円分/詰め合わせ120名 | 2026-12-25 | X/Web | https://atari-ba.com/list/open | 規約未確認 |
+| 108 | にゃんどでもピュアチャレンジキャンペーン第3弾 | 日本ペットフード | コンボピュアキャット200g | 2026-12-25 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 109 | スシロー×可哀想に！デジタルお食事券SNSキャンペーン | あきんどスシロー | デジタルお食事券10,000円分20名 | 2026-12-27 | X | https://atari-ba.com/list/open | 規約未確認 |
+| 110 | 石川晟也コラボキャンペーン | 第一興商 | オリジナルデザインUSBカイロ10名 | 2026-12-27 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 111 | おいしく食べて農業応援！食の実りプレゼントキャンペーン | JA共済 | 農産物3コース各100名 | 2026-12-31 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 112 | マルシィ×ドラマ『ハイド＆シーク』キャンペーン | 第一興商 | 直筆サイン入りキャンドル9名 | 2026-12-31 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 113 | BOØWYコラボキャンペーン | 第一興商 | オリジナルデザインキーケース10名 | 2026-12-31 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 114 | アニカラ年忘れキャンペーン | 第一興商 | QUOカードPay10,000円分10名/ビールジョッキ30名 | 2026-12-31 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 115 | プチシリーズご当地プチクマ総選挙キャンペーン | ブルボン | 詰め合わせ・ステッカー24名 | 2026-12-31 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 116 | GB month〜2026 Winter〜 | グラムビューティーク（イオンリテール） | 豪華お年玉1,000名 | 2027-01-03 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 117 | #秘密の洋志くん公開キャンペーン（X枠） | INGRACE | 直筆サイン＆お名前入りドライヤー | 2027-01-06 | X | https://atari-ba.com/list/open | 規約未確認 |
+| 118 | Da-iCEコラボキャンペーン | 第一興商 | オリジナルデザインUSBメモリ10名 | 2027-01-11 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 119 | Kroiコラボキャンペーン | 第一興商 | サイン入りポスター10名 | 2027-01-11 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 120 | フェイタスZプレミアム効きめで選ぶキャンペーン | 久光製薬株式会社 | カタログギフト18名/Wチャンスデジタルギフト982名 | 2027-01-11 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 121 | SIX LOUNGE第1弾1番星キャンペーン | 第一興商 | 直筆サイン入り星形トレイ30名 | 2027-01-11 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 122 | クッキングソルト50周年記念クイズ | 公益財団法人塩事業センター | ビッグクッション/QUOカード5,000円分計60名 | 2027-01-13 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 123 | Levätä×REJECTコラボXフォロー＆リポストキャンペーン | REJECT | オリジナルグッズセット10名 | 2027-01-14 | X | https://atari-ba.com/list/open | 規約未確認 |
+| 124 | お菓子クイズキャンペーン | 全日本菓子協会 | お菓子詰め合わせ | 2027-01-15 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 125 | ニュートロ総選挙キャンペーン | ニュートロ | 100周年アソートセット | 2027-01-15 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 126 | ゆず30周年コラボキャンペーン | 第一興商 | DAMオリジナルメタルポスター10名 | 2027-01-17 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 127 | Eveコラボキャンペーン | 第一興商 | 卓上USB加湿器30名 | 2027-01-17 | Web | https://atari-ba.com/list/open | 規約未確認 |
+| 128 | 交通安全診断プレゼント | JA共済 | トートバッグなど | 2027-02-19 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
+| 129 | 読者プレゼント（山形県産塩セットなど） | gatta! | 山形県産の塩セット3名など | 2026-12-31 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
+| 130 | たれとしゃぶしゃぶ用調味料プレゼント | モランボン | たれ・調味料4品100名 | 2027-01-05 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
+| 131 | 家電大賞投票プレゼント | 家電大賞（出典表記） | 家電27名・ギフト券100名 | 2027-01-04 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
+| 132 | 米寿記念プレゼント | セメダイン | 4品セット500名・純金キャップ賞1名 | 2027-01-18 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
+| 133 | ビスケットまつりクイズ | ビスケットまつり（出典表記） | 旅行券28名・ビスケット2,280名 | 2027-03-08 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
+| 134 | かんきつのバスソルトクイズプレゼント | 伯方の塩 | かんきつのバスソルト10名 | 2026-12-31 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
+| 135 | クイズプレゼント | 電池工業会 | JCBギフトカード5万円分5名・QUOカード1,000円分100名 | 2026-12-31 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
+| 136 | 換気の日クイズプレゼント | 日本電機工業会 | 神戸牛ステーキ用430g10名・キャベツピーラー100名 | 2027-01-11 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
+| 137 | おもちゃアンケートプレゼント | トイカード | おもちゃ50名 | 2027-01-31 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
+| 138 | ネックレスプレゼント | ファイテン | ネックレス20名 | 2026-12-14 | X | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
+| 139 | フランスペア旅行プレゼント | ティファール | フランスへのペア旅行2組 | 2026-12-25 | Web/X | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
+| 140 | 外出用ウェットティッシュクイズプレゼント | ユニ・チャーム | 外出用ウェットティッシュ60名 | 2027-01-13 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
+| 141 | アマノフーズ具王みそ汁プレゼント | アサヒグループ食品 | 具王みそ汁5食セット100名 | 2027-01-05 | Web | https://sikyohin-magazine.com/archives/4960 | 規約未確認 |
+| 142 | キルミネイト発売決定記念Amazonギフトカードプレゼントキャンペーン | 株式会社アニプレックス | Amazonギフトカード5,000円分10名 | 2026-12-15 | X | https://www.aniplex.co.jp/news/detail/?id=71808 | 規約未確認 |
+| 143 | BOATRACE FIGHTERフォロー＆リポストキャンペーン | 一般財団法人BOATRACE振興会 | Amazonデジタルギフト10,000円分50名/引用500円分20名 | 2026-12-20 | X | https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612343521 | 規約未確認 |
+| 144 | BOATRACE FIGHTER BONUS STAGEキャンペーン | 一般財団法人BOATRACE振興会 | オリジナルアーケードコントローラーとステッカー10名 | 2026-12-20 | X | https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612343521 | 規約未確認 |
+| 145 | 幹事さん応援キャンペーン | 株式会社Rebase（インスタベース） | Amazonギフトカード10,000円分5名 | 2026-12-20 | X | https://prtimes.jp/main/html/rd/p/000000179.000021828.html | 規約未確認 |
+| 146 | "推し仁木"フォトコンテスト2026 | 仁木町観光協会 | 最優秀賞賞金3万円＋仁木産米10kgほか | 2027-01-31 | Web | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
+| 147 | デコラッシュ15周年復刻柄投票キャンペーン | プラス株式会社 | 復刻デコラッシュ全柄各1個10名 | 2027-01-05 | Web | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
+| 148 | うまくいく開運キーホルダープレゼント | 新冠町観光協会 | うまくいく開運キーホルダー（馬蹄チャーム）3名 | 2026-12-31 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
+| 149 | VESTEX Xクリスマスプレゼント | ルームワークス（VESTEX） | ゲーミングチェア・ワイヤレススマホ充電器・ストラップキーホルダー計6名 | 2026-12-25 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
+| 150 | サニパック クリスマスキャンペーン（シナモロール×かもめのサニー） | サニパック | シナモロール×かもめのサニー2027年カレンダーなど400名 | 2026-12-24 | X | https://atari-ba.com/list/open | 規約未確認 |
+| 151 | プランタン100ユーロ分ギフトカードプレゼント | フランス観光開発機構（フランス観光局） | パリ・プランタン100ユーロ分ギフトカード（現地受取）2名 | 2026-12-23 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
+| 152 | ROGワイヤレスゲーミングマウス他プレゼント | 楽天グループ（Rakuten eSports & MCN） | ASUS ROG Harpe II Aceワイヤレスゲーミングマウス1名/AMDマウスパッド10名 | 2026-12-20 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
+| 153 | NMNスキンブースター3STEPセットプレゼント | starlike（STAR LIKE） | NMNスキンブースター3STEPセット10名 | 2026-12-17 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
+| 154 | 麻雀一番街フォロワー10万人突破記念Amazonギフト券プレゼント | 麻雀一番街 | Amazonギフト券1,000円分10名 | 2026-12-21 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
+| 155 | ICHI-VILLA CROSSROAD HAKONE無料宿泊プレゼント | 一の湯グループ | ICHI-VILLA CROSSROAD HAKONE無料宿泊1組（大人4名まで） | 2026-12-25 | X | https://kensho-techo.hibibako.com/no-purchase?sort=deadline-desc | 規約未確認 |
 
 ## 集計
 
-- 総件数：158件
-- 形式内訳：Web 50件, X 106件, X/Web 1件, Web/X 1件
-- 締切範囲：2026-12-13〜2027-03-08
-- 規約未確認：158件（全件）
+- 総件数：155件
+- 形式内訳：X 104件, Web 49件, X/Web 1件, Web/X 1件
+- 締切範囲：2026-12-14〜2027-03-08
+- 規約未確認：155件（全件）
